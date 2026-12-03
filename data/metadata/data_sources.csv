@@ -1,0 +1,7 @@
+dataset_id,dataset_name,source,source_evidence,licence_status
+fuelcast,FuelCast,"Krohnedigital FuelCast dataset","Original README identifies the Hugging Face dataset https://huggingface.co/datasets/krohnedigital/FuelCast","CC-BY-NC-ND-4.0 declared in original README; terms to verify"
+eu_mrv_2024,EU MRV 2024,"To be verified","Workbook filename and sheet names identify an EU MRV 2024 publication; exact publisher/source URL to be verified","To be verified"
+vessel_specifications,Vessel specifications,"To be verified","Original README describes the dataset and cites https://github.com/hchulkim/vessels; exact file-level license to be verified","To be verified"
+unlocode,UN/LOCODE and subdivision reference files,"To be verified","Original release files are present; exact source and release date to be verified","To be verified"
+imo_lifecycle_guidelines,IMO life-cycle GHG intensity guidelines,"To be verified","PDF filename MEPC.391(81).pdf and supplied task description identify the guideline; publisher metadata to be verified","To be verified"
+ais,AIS vessel movement data,"Missing","No AIS data files found in the AIS folder","Not applicable; no dataset present"

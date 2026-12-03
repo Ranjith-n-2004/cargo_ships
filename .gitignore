@@ -1,0 +1,11 @@
+.venv/
+myenv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+/data/raw/
+/data/processed/
+/data/sample/
+/results/

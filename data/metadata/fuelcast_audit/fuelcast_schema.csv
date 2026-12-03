@@ -1,0 +1,174 @@
+﻿vessel,file_name,column_position,column_name,data_type,nullable,documented_unit
+CPS_Poseidon,CPS_Poseidon.parquet,1,Consumer_Boiler1_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,2,Consumer_Boiler1_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,3,Consumer_Boiler2_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,4,Consumer_Boiler2_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,5,Consumer_GeneratorEngine1_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,6,Consumer_GeneratorEngine1_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,7,Consumer_GeneratorEngine1_RotationSpeed,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,8,Consumer_GeneratorEngine1_ShaftPower,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,9,Consumer_GeneratorEngine2_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,10,Consumer_GeneratorEngine2_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,11,Consumer_GeneratorEngine2_RotationSpeed,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,12,Consumer_GeneratorEngine2_ShaftPower,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,13,Consumer_GeneratorEngine3_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,14,Consumer_GeneratorEngine3_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,15,Consumer_GeneratorEngine3_RotationSpeed,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,16,Consumer_GeneratorEngine3_ShaftPower,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,17,Consumer_GeneratorEngine4_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,18,Consumer_GeneratorEngine4_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,19,Consumer_GeneratorEngine4_RotationSpeed,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,20,Consumer_GeneratorEngine4_ShaftPower,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,21,Consumer_GeneratorEngine5_FuelType,large_string,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,22,Consumer_GeneratorEngine5_MomentaryFuel,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,23,Consumer_GeneratorEngine5_RotationSpeed,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,24,Consumer_GeneratorEngine5_ShaftPower,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,25,Consumer_Total_MomentaryFuel,double,True,kg/s
+CPS_Poseidon,CPS_Poseidon.parquet,26,Consumer_Total_ShaftPower,double,True,W
+CPS_Poseidon,CPS_Poseidon.parquet,27,Environment_SeaFloorDepth,double,True,m
+CPS_Poseidon,CPS_Poseidon.parquet,28,Propeller_Port_RotationSpeed,double,True,rpm
+CPS_Poseidon,CPS_Poseidon.parquet,29,Propeller_Port_ShaftPower,double,True,W
+CPS_Poseidon,CPS_Poseidon.parquet,30,Propeller_Port_ShaftTorque,double,True,N m
+CPS_Poseidon,CPS_Poseidon.parquet,31,Propeller_Starboard_RotationSpeed,double,True,rpm
+CPS_Poseidon,CPS_Poseidon.parquet,32,Propeller_Starboard_ShaftPower,double,True,W
+CPS_Poseidon,CPS_Poseidon.parquet,33,Propeller_Starboard_ShaftTorque,double,True,N m
+CPS_Poseidon,CPS_Poseidon.parquet,34,Propeller_Total_ShaftPower,double,True,W
+CPS_Poseidon,CPS_Poseidon.parquet,35,Ship_Bearing,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,36,Ship_Heading,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,37,Ship_SpeedOverGround,double,True,m/s
+CPS_Poseidon,CPS_Poseidon.parquet,38,Ship_SpeedThroughWater,double,True,m/s
+CPS_Poseidon,CPS_Poseidon.parquet,39,Weather_DiffuseRadiation,double,True,W/m^2
+CPS_Poseidon,CPS_Poseidon.parquet,40,Weather_DirectNormalIrradiance,double,True,W/m^2
+CPS_Poseidon,CPS_Poseidon.parquet,41,Weather_DirectRadiation,double,True,W/m^2
+CPS_Poseidon,CPS_Poseidon.parquet,42,Weather_OceanCurrentDirection,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,43,Weather_OceanCurrentVelocity,double,True,m/s
+CPS_Poseidon,CPS_Poseidon.parquet,44,Weather_Precipitation,double,True,mm
+CPS_Poseidon,CPS_Poseidon.parquet,45,Weather_RelativeHumidity2M,double,True,%
+CPS_Poseidon,CPS_Poseidon.parquet,46,Weather_ShortwaveRadiation,double,True,W/m^2
+CPS_Poseidon,CPS_Poseidon.parquet,47,Weather_SunshineDuration,double,True,s
+CPS_Poseidon,CPS_Poseidon.parquet,48,Weather_SurfacePressure,double,True,hPa
+CPS_Poseidon,CPS_Poseidon.parquet,49,Weather_SwellWaveDirection,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,50,Weather_SwellWaveHeight,double,True,m
+CPS_Poseidon,CPS_Poseidon.parquet,51,Weather_SwellWavePeakPeriod,double,True,s
+CPS_Poseidon,CPS_Poseidon.parquet,52,Weather_SwellWavePeriod,double,True,s
+CPS_Poseidon,CPS_Poseidon.parquet,53,Weather_Temperature2M,double,True,degC
+CPS_Poseidon,CPS_Poseidon.parquet,54,Weather_WaveDirection,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,55,Weather_WaveHeight,double,True,m
+CPS_Poseidon,CPS_Poseidon.parquet,56,Weather_WavePeriod,double,True,s
+CPS_Poseidon,CPS_Poseidon.parquet,57,Weather_WeatherCode,double,True,To be verified
+CPS_Poseidon,CPS_Poseidon.parquet,58,Weather_WindDirection10M,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,59,Weather_WindGusts10M,double,True,m/s
+CPS_Poseidon,CPS_Poseidon.parquet,60,Weather_WindSpeed10M,double,True,m/2 (README literal; unresolved discrepancy)
+CPS_Poseidon,CPS_Poseidon.parquet,61,Weather_WindWaveDirection,double,True,degrees
+CPS_Poseidon,CPS_Poseidon.parquet,62,Weather_WindWaveHeight,double,True,m
+CPS_Poseidon,CPS_Poseidon.parquet,63,Weather_WindWavePeakPeriod,double,True,s
+CPS_Poseidon,CPS_Poseidon.parquet,64,Weather_WindWavePeriod,double,True,s
+CPS_Poseidon,CPS_Poseidon.parquet,65,index,int64,True,To be verified
+CPS_Triton,CPS_Triton.parquet,1,Consumer_Boiler_FuelType,large_string,True,To be verified
+CPS_Triton,CPS_Triton.parquet,2,Consumer_Boiler_MomentaryFuel,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,3,Consumer_GeneratorEngine1_FuelType,large_string,True,To be verified
+CPS_Triton,CPS_Triton.parquet,4,Consumer_GeneratorEngine1_MomentaryFuel,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,5,Consumer_GeneratorEngine1_ShaftPower,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,6,Consumer_GeneratorEngine2_FuelType,large_string,True,To be verified
+CPS_Triton,CPS_Triton.parquet,7,Consumer_GeneratorEngine2_MomentaryFuel,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,8,Consumer_GeneratorEngine2_ShaftPower,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,9,Consumer_MainEnginePort_FuelType,large_string,True,To be verified
+CPS_Triton,CPS_Triton.parquet,10,Consumer_MainEnginePort_MomentaryFuel,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,11,Consumer_MainEnginePort_RotationSpeed,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,12,Consumer_MainEnginePort_ShaftPower,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,13,Consumer_MainEngineStarboard_FuelType,large_string,True,To be verified
+CPS_Triton,CPS_Triton.parquet,14,Consumer_MainEngineStarboard_MomentaryFuel,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,15,Consumer_MainEngineStarboard_RotationSpeed,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,16,Consumer_MainEngineStarboard_ShaftPower,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,17,Consumer_Total_MomentaryFuel,double,True,kg/s
+CPS_Triton,CPS_Triton.parquet,18,Consumer_Total_ShaftPower,double,True,W
+CPS_Triton,CPS_Triton.parquet,19,Environment_SeaFloorDepth,double,True,m
+CPS_Triton,CPS_Triton.parquet,20,Propeller_Port_RotationSpeed,double,True,rpm
+CPS_Triton,CPS_Triton.parquet,21,Propeller_Port_ShaftPower,double,True,W
+CPS_Triton,CPS_Triton.parquet,22,Propeller_Port_ShaftTorque,double,True,N m
+CPS_Triton,CPS_Triton.parquet,23,Propeller_Starboard_RotationSpeed,double,True,rpm
+CPS_Triton,CPS_Triton.parquet,24,Propeller_Starboard_ShaftPower,double,True,W
+CPS_Triton,CPS_Triton.parquet,25,Propeller_Starboard_ShaftTorque,double,True,N m
+CPS_Triton,CPS_Triton.parquet,26,Propeller_Total_ShaftPower,double,True,W
+CPS_Triton,CPS_Triton.parquet,27,Ship_AirTemperature,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,28,Ship_AnemometerWindDirection,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,29,Ship_AnemometerWindSpeed,double,True,m/s
+CPS_Triton,CPS_Triton.parquet,30,Ship_Bearing,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,31,Ship_DraftAft,double,True,m
+CPS_Triton,CPS_Triton.parquet,32,Ship_DraftFore,double,True,m
+CPS_Triton,CPS_Triton.parquet,33,Ship_Heading,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,34,Ship_SpeedOverGround,double,True,m/s
+CPS_Triton,CPS_Triton.parquet,35,Ship_SpeedThroughWater,double,True,m/s
+CPS_Triton,CPS_Triton.parquet,36,Weather_DiffuseRadiation,double,True,W/m^2
+CPS_Triton,CPS_Triton.parquet,37,Weather_DirectNormalIrradiance,double,True,W/m^2
+CPS_Triton,CPS_Triton.parquet,38,Weather_DirectRadiation,double,True,W/m^2
+CPS_Triton,CPS_Triton.parquet,39,Weather_OceanCurrentDirection,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,40,Weather_OceanCurrentVelocity,double,True,m/s
+CPS_Triton,CPS_Triton.parquet,41,Weather_Precipitation,double,True,mm
+CPS_Triton,CPS_Triton.parquet,42,Weather_RelativeHumidity2M,double,True,%
+CPS_Triton,CPS_Triton.parquet,43,Weather_ShortwaveRadiation,double,True,W/m^2
+CPS_Triton,CPS_Triton.parquet,44,Weather_SunshineDuration,double,True,s
+CPS_Triton,CPS_Triton.parquet,45,Weather_SurfacePressure,double,True,hPa
+CPS_Triton,CPS_Triton.parquet,46,Weather_SwellWaveDirection,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,47,Weather_SwellWaveHeight,double,True,m
+CPS_Triton,CPS_Triton.parquet,48,Weather_SwellWavePeakPeriod,double,True,s
+CPS_Triton,CPS_Triton.parquet,49,Weather_SwellWavePeriod,double,True,s
+CPS_Triton,CPS_Triton.parquet,50,Weather_Temperature2M,double,True,degC
+CPS_Triton,CPS_Triton.parquet,51,Weather_WaveDirection,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,52,Weather_WaveHeight,double,True,m
+CPS_Triton,CPS_Triton.parquet,53,Weather_WavePeriod,double,True,s
+CPS_Triton,CPS_Triton.parquet,54,Weather_WeatherCode,double,True,To be verified
+CPS_Triton,CPS_Triton.parquet,55,Weather_WindDirection10M,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,56,Weather_WindGusts10M,double,True,m/s
+CPS_Triton,CPS_Triton.parquet,57,Weather_WindSpeed10M,double,True,m/2 (README literal; unresolved discrepancy)
+CPS_Triton,CPS_Triton.parquet,58,Weather_WindWaveDirection,double,True,degrees
+CPS_Triton,CPS_Triton.parquet,59,Weather_WindWaveHeight,double,True,m
+CPS_Triton,CPS_Triton.parquet,60,Weather_WindWavePeakPeriod,double,True,s
+CPS_Triton,CPS_Triton.parquet,61,Weather_WindWavePeriod,double,True,s
+CPS_Triton,CPS_Triton.parquet,62,index,int64,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,1,Consumer_DeckSupply_FuelType,large_string,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,2,Consumer_DeckSupply_MomentaryFuel,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,3,Consumer_EngineRoom1_FuelType,large_string,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,4,Consumer_EngineRoom1_MomentaryFuel,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,5,Consumer_EngineRoom1_RotationSpeed,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,6,Consumer_EngineRoom1_ShaftPower,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,7,Consumer_EngineRoom2_FuelType,large_string,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,8,Consumer_EngineRoom2_MomentaryFuel,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,9,Consumer_EngineRoom2_RotationSpeed,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,10,Consumer_EngineRoom2_ShaftPower,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,11,Consumer_Incinerator_FuelType,large_string,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,12,Consumer_Incinerator_MomentaryFuel,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,13,Consumer_Total_MomentaryFuel,double,True,kg/s
+OSS_Ceto,OSS_Ceto.parquet,14,Consumer_Total_ShaftPower,double,True,W
+OSS_Ceto,OSS_Ceto.parquet,15,Environment_SeaFloorDepth,double,True,m
+OSS_Ceto,OSS_Ceto.parquet,16,Ship_Bearing,double,True,degrees
+OSS_Ceto,OSS_Ceto.parquet,17,Ship_DraftAft,double,True,m
+OSS_Ceto,OSS_Ceto.parquet,18,Ship_DraftFore,double,True,m
+OSS_Ceto,OSS_Ceto.parquet,19,Ship_SpeedOverGround,double,True,m/s
+OSS_Ceto,OSS_Ceto.parquet,20,Weather_DiffuseRadiation,double,True,W/m^2
+OSS_Ceto,OSS_Ceto.parquet,21,Weather_DirectNormalIrradiance,double,True,W/m^2
+OSS_Ceto,OSS_Ceto.parquet,22,Weather_DirectRadiation,double,True,W/m^2
+OSS_Ceto,OSS_Ceto.parquet,23,Weather_OceanCurrentDirection,double,True,degrees
+OSS_Ceto,OSS_Ceto.parquet,24,Weather_OceanCurrentVelocity,double,True,m/s
+OSS_Ceto,OSS_Ceto.parquet,25,Weather_Precipitation,double,True,mm
+OSS_Ceto,OSS_Ceto.parquet,26,Weather_RelativeHumidity2M,double,True,%
+OSS_Ceto,OSS_Ceto.parquet,27,Weather_ShortwaveRadiation,double,True,W/m^2
+OSS_Ceto,OSS_Ceto.parquet,28,Weather_SunshineDuration,double,True,s
+OSS_Ceto,OSS_Ceto.parquet,29,Weather_SurfacePressure,double,True,hPa
+OSS_Ceto,OSS_Ceto.parquet,30,Weather_SwellWaveDirection,double,True,degrees
+OSS_Ceto,OSS_Ceto.parquet,31,Weather_SwellWaveHeight,double,True,m
+OSS_Ceto,OSS_Ceto.parquet,32,Weather_SwellWavePeakPeriod,double,True,s
+OSS_Ceto,OSS_Ceto.parquet,33,Weather_SwellWavePeriod,double,True,s
+OSS_Ceto,OSS_Ceto.parquet,34,Weather_Temperature2M,double,True,degC
+OSS_Ceto,OSS_Ceto.parquet,35,Weather_WaveDirection,double,True,degrees
+OSS_Ceto,OSS_Ceto.parquet,36,Weather_WaveHeight,double,True,m
+OSS_Ceto,OSS_Ceto.parquet,37,Weather_WavePeriod,double,True,s
+OSS_Ceto,OSS_Ceto.parquet,38,Weather_WeatherCode,double,True,To be verified
+OSS_Ceto,OSS_Ceto.parquet,39,Weather_WindDirection10M,double,True,degrees
+OSS_Ceto,OSS_Ceto.parquet,40,Weather_WindGusts10M,double,True,m/s
+OSS_Ceto,OSS_Ceto.parquet,41,Weather_WindSpeed10M,double,True,m/2 (README literal; unresolved discrepancy)
+OSS_Ceto,OSS_Ceto.parquet,42,Weather_WindWaveDirection,double,True,degrees
+OSS_Ceto,OSS_Ceto.parquet,43,Weather_WindWaveHeight,double,True,m
+OSS_Ceto,OSS_Ceto.parquet,44,Weather_WindWavePeakPeriod,double,True,s
+OSS_Ceto,OSS_Ceto.parquet,45,Weather_WindWavePeriod,double,True,s
+OSS_Ceto,OSS_Ceto.parquet,46,index,int64,True,To be verified

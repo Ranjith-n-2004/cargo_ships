@@ -1,0 +1,10 @@
+Dataset,Category,Source
+FuelCast,Fuel consumption,Hugging Face
+EU MRV,Emissions,EMSA
+AIS,Vessel movement,NOAA
+ERA5,Weather,Copernicus
+Copernicus Marine,Ocean conditions,Copernicus
+IMO Fuel Factors,Emission factors,IMO
+Marine Fuel Prices,Fuel prices,IMO
+Ship Particulars,Vessel specifications,IMO
+Port Data,Port information,NGA

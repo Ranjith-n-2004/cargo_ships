@@ -1,0 +1,36 @@
+{
+    "experiment": "EXP-02",
+    "description": "Original features + Draft Trim + Draft Mean + Draft Trim-Speed interaction",
+    "features": [
+        "Ship_SpeedOverGround",
+        "Ship_DraftAft",
+        "Ship_DraftFore",
+        "Weather_WindSpeed10M",
+        "Weather_WindDirection10M",
+        "Weather_WindGusts10M",
+        "Weather_WaveHeight",
+        "Weather_WavePeriod",
+        "Weather_SwellWaveHeight",
+        "Weather_SwellWavePeriod",
+        "Weather_OceanCurrentVelocity",
+        "Weather_OceanCurrentDirection",
+        "Weather_Temperature2M",
+        "Weather_SurfacePressure",
+        "Weather_RelativeHumidity2M",
+        "Weather_Precipitation",
+        "Environment_SeaFloorDepth",
+        "Ship_DraftTrim",
+        "Ship_DraftMean",
+        "Ship_DraftTrim_Speed"
+    ],
+    "best_iteration": 270,
+    "validation_metrics": {
+        "RMSE": 0.07890584873294382,
+        "MAE": 0.04473664198626653,
+        "R2": 0.6300742825422894
+    },
+    "residual_mean": 0.025097812380689845,
+    "residual_std": 0.07481374379675038,
+    "maximum_absolute_error": 0.31287658238410976,
+    "status": "Experimental candidate - not final"
+}

@@ -1,0 +1,39 @@
+{
+    "vessel": "CETO",
+    "model": "XGBoost",
+    "model_type": "Baseline",
+    "target": "Consumer_Total_MomentaryFuel",
+    "target_unit": "kg/s",
+    "feature_count": 17,
+    "features": [
+        "Ship_SpeedOverGround",
+        "Ship_DraftAft",
+        "Ship_DraftFore",
+        "Weather_WindSpeed10M",
+        "Weather_WindDirection10M",
+        "Weather_WindGusts10M",
+        "Weather_WaveHeight",
+        "Weather_WavePeriod",
+        "Weather_SwellWaveHeight",
+        "Weather_SwellWavePeriod",
+        "Weather_OceanCurrentVelocity",
+        "Weather_OceanCurrentDirection",
+        "Weather_Temperature2M",
+        "Weather_SurfacePressure",
+        "Weather_RelativeHumidity2M",
+        "Weather_Precipitation",
+        "Environment_SeaFloorDepth"
+    ],
+    "best_iteration": 268,
+    "best_validation_rmse": 0.08013687814119763,
+    "validation_metrics": {
+        "RMSE": 0.08013687811500776,
+        "MAE": 0.04589265338576339,
+        "R2": 0.6184416404637194
+    },
+    "test_metrics": {
+        "RMSE": 0.0698060206672032,
+        "MAE": 0.039730486823633,
+        "R2": 0.6076679172270032
+    }
+}

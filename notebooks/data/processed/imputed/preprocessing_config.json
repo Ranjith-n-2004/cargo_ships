@@ -1,0 +1,77 @@
+{
+    "target": "Consumer_Total_MomentaryFuel",
+    "imputation_strategy": "median",
+    "fit_data": "training_split_only",
+    "vessels": {
+        "POSEIDON": {
+            "features": [
+                "Ship_SpeedOverGround",
+                "Ship_SpeedThroughWater",
+                "Weather_WindSpeed10M",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_SwellWavePeriod",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_SurfacePressure",
+                "Weather_RelativeHumidity2M",
+                "Weather_Precipitation",
+                "Environment_SeaFloorDepth"
+            ],
+            "feature_count": 16
+        },
+        "TRITON": {
+            "features": [
+                "Ship_SpeedOverGround",
+                "Ship_DraftAft",
+                "Ship_DraftFore",
+                "Weather_WindSpeed10M",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_SwellWavePeriod",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_SurfacePressure",
+                "Weather_RelativeHumidity2M",
+                "Weather_Precipitation",
+                "Environment_SeaFloorDepth"
+            ],
+            "feature_count": 17
+        },
+        "CETO": {
+            "features": [
+                "Ship_SpeedOverGround",
+                "Ship_DraftAft",
+                "Ship_DraftFore",
+                "Weather_WindSpeed10M",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_SwellWavePeriod",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_SurfacePressure",
+                "Weather_RelativeHumidity2M",
+                "Weather_Precipitation",
+                "Environment_SeaFloorDepth"
+            ],
+            "feature_count": 17
+        }
+    },
+    "split_ratio": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    }
+}

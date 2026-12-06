@@ -5,3 +5,6 @@ pyarrow
 openpyxl
 geopandas
 pymupdf
+scikit-learn
+xgboost
+matplotlib

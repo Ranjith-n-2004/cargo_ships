@@ -1,0 +1,18 @@
+{
+    "vessel": "POSEIDON",
+    "model": "XGBoost Regressor",
+    "model_type": "Baseline",
+    "target": "Consumer_Total_MomentaryFuel",
+    "target_unit": "kg/s",
+    "best_iteration": 304,
+    "validation": {
+        "RMSE": 0.09397021588494198,
+        "MAE": 0.05589985536233929,
+        "R2": 0.9705073962254159
+    },
+    "test": {
+        "RMSE": 0.08710757185813005,
+        "MAE": 0.05679194892185867,
+        "R2": 0.969563982796506
+    }
+}

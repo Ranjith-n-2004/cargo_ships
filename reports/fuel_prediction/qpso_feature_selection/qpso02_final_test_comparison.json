@@ -1,0 +1,89 @@
+{
+    "experiment": "QPSO-02 Binary QPSO Feature Selection",
+    "test_evaluation": true,
+    "model_comparison": {
+        "POSEIDON": [
+            {
+                "Vessel": "POSEIDON",
+                "Model": "Baseline",
+                "Features": 16,
+                "Test_RMSE": 0.087108,
+                "Test_MAE": 0.056792,
+                "Test_R2": 0.969564
+            },
+            {
+                "Vessel": "POSEIDON",
+                "Model": "QPSO-01",
+                "Features": 16,
+                "Test_RMSE": 0.092078,
+                "Test_MAE": 0.058848,
+                "Test_R2": 0.965991
+            },
+            {
+                "Vessel": "POSEIDON",
+                "Model": "QPSO-02",
+                "Features": 11,
+                "Test_RMSE": 0.09426624344484737,
+                "Test_MAE": 0.05806798578225887,
+                "Test_R2": 0.9643558382035935
+            }
+        ],
+        "TRITON": [
+            {
+                "Vessel": "TRITON",
+                "Model": "Baseline",
+                "Features": 17,
+                "Test_RMSE": 0.027438,
+                "Test_MAE": 0.021646,
+                "Test_R2": 0.776232
+            },
+            {
+                "Vessel": "TRITON",
+                "Model": "QPSO-01",
+                "Features": 17,
+                "Test_RMSE": 0.02615,
+                "Test_MAE": 0.020357,
+                "Test_R2": 0.796746
+            },
+            {
+                "Vessel": "TRITON",
+                "Model": "QPSO-02",
+                "Features": 9,
+                "Test_RMSE": 0.026541107308553365,
+                "Test_MAE": 0.02073202580712734,
+                "Test_R2": 0.7906269060481008
+            }
+        ],
+        "CETO": [
+            {
+                "Vessel": "CETO",
+                "Model": "Baseline",
+                "Features": 17,
+                "Test_RMSE": 0.069806,
+                "Test_MAE": 0.03973,
+                "Test_R2": 0.607668
+            },
+            {
+                "Vessel": "CETO",
+                "Model": "QPSO-01",
+                "Features": 17,
+                "Test_RMSE": 0.067195,
+                "Test_MAE": 0.041853,
+                "Test_R2": 0.636465
+            },
+            {
+                "Vessel": "CETO",
+                "Model": "QPSO-02",
+                "Features": 7,
+                "Test_RMSE": 0.08059171781314434,
+                "Test_MAE": 0.05490300275235954,
+                "Test_R2": 0.47706358345761557
+            }
+        ]
+    },
+    "selected_models": {
+        "POSEIDON": "XGBoost Baseline",
+        "TRITON": "QPSO-01 XGBoost",
+        "CETO": "QPSO-01 XGBoost"
+    }
+}

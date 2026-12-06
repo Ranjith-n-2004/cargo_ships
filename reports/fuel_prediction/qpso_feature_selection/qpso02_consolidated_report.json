@@ -1,0 +1,415 @@
+{
+    "experiment": "QPSO-02 Binary QPSO Feature Selection",
+    "algorithm": "Sigmoid-transfer Binary QPSO",
+    "target": "Consumer_Total_MomentaryFuel",
+    "configuration": {
+        "n_particles": 8,
+        "iterations": 10,
+        "beta_start": 1.0,
+        "beta_end": 0.5,
+        "position_min": -6.0,
+        "position_max": 6.0,
+        "min_features": 3,
+        "feature_penalty": 0.02,
+        "random_state": 42
+    },
+    "vessels": {
+        "POSEIDON": {
+            "vessel": "POSEIDON",
+            "original_feature_count": 16,
+            "selected_feature_count": 11,
+            "feature_reduction_percent": 31.25,
+            "original_features": [
+                "Ship_SpeedOverGround",
+                "Ship_SpeedThroughWater",
+                "Weather_WindSpeed10M",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_SwellWavePeriod",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_SurfacePressure",
+                "Weather_RelativeHumidity2M",
+                "Weather_Precipitation",
+                "Environment_SeaFloorDepth"
+            ],
+            "selected_features": [
+                "Ship_SpeedOverGround",
+                "Ship_SpeedThroughWater",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_RelativeHumidity2M",
+                "Environment_SeaFloorDepth"
+            ],
+            "selected_mask": [
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "full_feature_validation_rmse": 0.09038029337512933,
+            "selected_validation_rmse": 0.09090733341822929,
+            "selected_validation_mae": 0.05533136813589433,
+            "selected_validation_r2": 0.9723986385321476,
+            "fitness": 1.0195813601717627,
+            "rmse_improvement_percent": -0.5831360171762735,
+            "iteration_history": [
+                {
+                    "iteration": 1,
+                    "beta": 1.0,
+                    "best_fitness": 1.2951287534871367,
+                    "best_rmse": 0.11615031376498168,
+                    "selected_features": 8
+                },
+                {
+                    "iteration": 2,
+                    "beta": 0.9444444444444444,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 3,
+                    "beta": 0.8888888888888888,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 4,
+                    "beta": 0.8333333333333334,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 5,
+                    "beta": 0.7777777777777778,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 6,
+                    "beta": 0.7222222222222222,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 7,
+                    "beta": 0.6666666666666667,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 8,
+                    "beta": 0.6111111111111112,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 9,
+                    "beta": 0.5555555555555556,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 10,
+                    "beta": 0.5,
+                    "best_fitness": 1.0195813601717627,
+                    "best_rmse": 0.09090733341822929,
+                    "selected_features": 11
+                }
+            ]
+        },
+        "TRITON": {
+            "vessel": "TRITON",
+            "original_feature_count": 17,
+            "selected_feature_count": 9,
+            "feature_reduction_percent": 47.05882352941176,
+            "original_features": [
+                "Ship_SpeedOverGround",
+                "Ship_DraftAft",
+                "Ship_DraftFore",
+                "Weather_WindSpeed10M",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_SwellWavePeriod",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_SurfacePressure",
+                "Weather_RelativeHumidity2M",
+                "Weather_Precipitation",
+                "Environment_SeaFloorDepth"
+            ],
+            "selected_features": [
+                "Ship_SpeedOverGround",
+                "Ship_DraftAft",
+                "Ship_DraftFore",
+                "Weather_WindSpeed10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_Temperature2M",
+                "Environment_SeaFloorDepth"
+            ],
+            "selected_mask": [
+                1,
+                1,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "full_feature_validation_rmse": 0.02752317354343557,
+            "selected_validation_rmse": 0.02610494211438884,
+            "selected_validation_mae": 0.01963716855235677,
+            "selected_validation_r2": 0.8367029386387849,
+            "fitness": 0.95905960518144,
+            "rmse_improvement_percent": 5.152863011267768,
+            "iteration_history": [
+                {
+                    "iteration": 1,
+                    "beta": 1.0,
+                    "best_fitness": 0.9893457143377138,
+                    "best_rmse": 0.026873751544314903,
+                    "selected_features": 11
+                },
+                {
+                    "iteration": 2,
+                    "beta": 0.9444444444444444,
+                    "best_fitness": 0.9795995335212738,
+                    "best_rmse": 0.02667026612665582,
+                    "selected_features": 9
+                },
+                {
+                    "iteration": 3,
+                    "beta": 0.8888888888888888,
+                    "best_fitness": 0.9794093450099656,
+                    "best_rmse": 0.02669741173942186,
+                    "selected_features": 8
+                },
+                {
+                    "iteration": 4,
+                    "beta": 0.8333333333333334,
+                    "best_fitness": 0.9794093450099656,
+                    "best_rmse": 0.02669741173942186,
+                    "selected_features": 8
+                },
+                {
+                    "iteration": 5,
+                    "beta": 0.7777777777777778,
+                    "best_fitness": 0.9688397684038766,
+                    "best_rmse": 0.02637412324404309,
+                    "selected_features": 9
+                },
+                {
+                    "iteration": 6,
+                    "beta": 0.7222222222222222,
+                    "best_fitness": 0.9677562264849091,
+                    "best_rmse": 0.026441441344272003,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 7,
+                    "beta": 0.6666666666666667,
+                    "best_fitness": 0.9677562264849091,
+                    "best_rmse": 0.026441441344272003,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 8,
+                    "beta": 0.6111111111111112,
+                    "best_fitness": 0.9677562264849091,
+                    "best_rmse": 0.026441441344272003,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 9,
+                    "beta": 0.5555555555555556,
+                    "best_fitness": 0.9677562264849091,
+                    "best_rmse": 0.026441441344272003,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 10,
+                    "beta": 0.5,
+                    "best_fitness": 0.95905960518144,
+                    "best_rmse": 0.02610494211438884,
+                    "selected_features": 9
+                }
+            ]
+        },
+        "CETO": {
+            "vessel": "CETO",
+            "original_feature_count": 17,
+            "selected_feature_count": 7,
+            "feature_reduction_percent": 58.82352941176471,
+            "original_features": [
+                "Ship_SpeedOverGround",
+                "Ship_DraftAft",
+                "Ship_DraftFore",
+                "Weather_WindSpeed10M",
+                "Weather_WindDirection10M",
+                "Weather_WindGusts10M",
+                "Weather_WaveHeight",
+                "Weather_WavePeriod",
+                "Weather_SwellWaveHeight",
+                "Weather_SwellWavePeriod",
+                "Weather_OceanCurrentVelocity",
+                "Weather_OceanCurrentDirection",
+                "Weather_Temperature2M",
+                "Weather_SurfacePressure",
+                "Weather_RelativeHumidity2M",
+                "Weather_Precipitation",
+                "Environment_SeaFloorDepth"
+            ],
+            "selected_features": [
+                "Ship_SpeedOverGround",
+                "Ship_DraftFore",
+                "Weather_WindSpeed10M",
+                "Weather_WaveHeight",
+                "Weather_SwellWaveHeight",
+                "Weather_OceanCurrentDirection",
+                "Weather_RelativeHumidity2M"
+            ],
+            "selected_mask": [
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "full_feature_validation_rmse": 0.061836872262596904,
+            "selected_validation_rmse": 0.05157816484734139,
+            "selected_validation_mae": 0.03844105353777661,
+            "selected_validation_r2": 0.841937842604464,
+            "fitness": 0.8423357743021749,
+            "rmse_improvement_percent": 16.589951981547216,
+            "iteration_history": [
+                {
+                    "iteration": 1,
+                    "beta": 1.0,
+                    "best_fitness": 1.1341143710489632,
+                    "best_rmse": 0.06962084066333231,
+                    "selected_features": 7
+                },
+                {
+                    "iteration": 2,
+                    "beta": 0.9444444444444444,
+                    "best_fitness": 1.0427900344694339,
+                    "best_rmse": 0.06397362932779754,
+                    "selected_features": 7
+                },
+                {
+                    "iteration": 3,
+                    "beta": 0.8888888888888888,
+                    "best_fitness": 1.0278952207564886,
+                    "best_rmse": 0.06305258063485497,
+                    "selected_features": 7
+                },
+                {
+                    "iteration": 4,
+                    "beta": 0.8333333333333334,
+                    "best_fitness": 0.9377787234031579,
+                    "best_rmse": 0.05755280756074982,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 5,
+                    "beta": 0.7777777777777778,
+                    "best_fitness": 0.8548153641884958,
+                    "best_rmse": 0.05242261291451682,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 6,
+                    "beta": 0.7222222222222222,
+                    "best_fitness": 0.8548153641884958,
+                    "best_rmse": 0.05242261291451682,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 7,
+                    "beta": 0.6666666666666667,
+                    "best_fitness": 0.8548153641884958,
+                    "best_rmse": 0.05242261291451682,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 8,
+                    "beta": 0.6111111111111112,
+                    "best_fitness": 0.8548153641884958,
+                    "best_rmse": 0.05242261291451682,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 9,
+                    "beta": 0.5555555555555556,
+                    "best_fitness": 0.8548153641884958,
+                    "best_rmse": 0.05242261291451682,
+                    "selected_features": 6
+                },
+                {
+                    "iteration": 10,
+                    "beta": 0.5,
+                    "best_fitness": 0.8423357743021749,
+                    "best_rmse": 0.05157816484734139,
+                    "selected_features": 7
+                }
+            ]
+        }
+    }
+}

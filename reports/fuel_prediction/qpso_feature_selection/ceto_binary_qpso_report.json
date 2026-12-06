@@ -1,0 +1,131 @@
+{
+    "vessel": "CETO",
+    "original_feature_count": 17,
+    "selected_feature_count": 7,
+    "feature_reduction_percent": 58.82352941176471,
+    "original_features": [
+        "Ship_SpeedOverGround",
+        "Ship_DraftAft",
+        "Ship_DraftFore",
+        "Weather_WindSpeed10M",
+        "Weather_WindDirection10M",
+        "Weather_WindGusts10M",
+        "Weather_WaveHeight",
+        "Weather_WavePeriod",
+        "Weather_SwellWaveHeight",
+        "Weather_SwellWavePeriod",
+        "Weather_OceanCurrentVelocity",
+        "Weather_OceanCurrentDirection",
+        "Weather_Temperature2M",
+        "Weather_SurfacePressure",
+        "Weather_RelativeHumidity2M",
+        "Weather_Precipitation",
+        "Environment_SeaFloorDepth"
+    ],
+    "selected_features": [
+        "Ship_SpeedOverGround",
+        "Ship_DraftFore",
+        "Weather_WindSpeed10M",
+        "Weather_WaveHeight",
+        "Weather_SwellWaveHeight",
+        "Weather_OceanCurrentDirection",
+        "Weather_RelativeHumidity2M"
+    ],
+    "selected_mask": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+    ],
+    "full_feature_validation_rmse": 0.061836872262596904,
+    "selected_validation_rmse": 0.05157816484734139,
+    "selected_validation_mae": 0.03844105353777661,
+    "selected_validation_r2": 0.841937842604464,
+    "fitness": 0.8423357743021749,
+    "rmse_improvement_percent": 16.589951981547216,
+    "iteration_history": [
+        {
+            "iteration": 1,
+            "beta": 1.0,
+            "best_fitness": 1.1341143710489632,
+            "best_rmse": 0.06962084066333231,
+            "selected_features": 7
+        },
+        {
+            "iteration": 2,
+            "beta": 0.9444444444444444,
+            "best_fitness": 1.0427900344694339,
+            "best_rmse": 0.06397362932779754,
+            "selected_features": 7
+        },
+        {
+            "iteration": 3,
+            "beta": 0.8888888888888888,
+            "best_fitness": 1.0278952207564886,
+            "best_rmse": 0.06305258063485497,
+            "selected_features": 7
+        },
+        {
+            "iteration": 4,
+            "beta": 0.8333333333333334,
+            "best_fitness": 0.9377787234031579,
+            "best_rmse": 0.05755280756074982,
+            "selected_features": 6
+        },
+        {
+            "iteration": 5,
+            "beta": 0.7777777777777778,
+            "best_fitness": 0.8548153641884958,
+            "best_rmse": 0.05242261291451682,
+            "selected_features": 6
+        },
+        {
+            "iteration": 6,
+            "beta": 0.7222222222222222,
+            "best_fitness": 0.8548153641884958,
+            "best_rmse": 0.05242261291451682,
+            "selected_features": 6
+        },
+        {
+            "iteration": 7,
+            "beta": 0.6666666666666667,
+            "best_fitness": 0.8548153641884958,
+            "best_rmse": 0.05242261291451682,
+            "selected_features": 6
+        },
+        {
+            "iteration": 8,
+            "beta": 0.6111111111111112,
+            "best_fitness": 0.8548153641884958,
+            "best_rmse": 0.05242261291451682,
+            "selected_features": 6
+        },
+        {
+            "iteration": 9,
+            "beta": 0.5555555555555556,
+            "best_fitness": 0.8548153641884958,
+            "best_rmse": 0.05242261291451682,
+            "selected_features": 6
+        },
+        {
+            "iteration": 10,
+            "beta": 0.5,
+            "best_fitness": 0.8423357743021749,
+            "best_rmse": 0.05157816484734139,
+            "selected_features": 7
+        }
+    ]
+}

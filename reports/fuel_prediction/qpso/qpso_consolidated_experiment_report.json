@@ -1,0 +1,125 @@
+{
+    "POSEIDON": {
+        "optimization": {
+            "algorithm": "Quantum-behaved Particle Swarm Optimization",
+            "objective": "Minimize validation RMSE",
+            "selected_candidate": "QPSO XGBoost",
+            "best_parameters": {
+                "n_estimators": 377,
+                "max_depth": 3,
+                "learning_rate": 0.16648408936473424,
+                "min_child_weight": 1.056221327133994,
+                "subsample": 0.7024580560015291,
+                "colsample_bytree": 0.9177416838543576,
+                "reg_alpha": 1.8308194109615397,
+                "reg_lambda": 5.4679673327276195
+            }
+        },
+        "validation": {
+            "baseline_rmse": 0.09397021588494198,
+            "qpso_rmse": 0.09038029337512933,
+            "rmse_improvement_percent": 3.8202769632967337,
+            "baseline_mae": 0.05589985536233929,
+            "qpso_mae": 0.05464211997951782,
+            "baseline_r2": 0.9705073962254159,
+            "qpso_r2": 0.9727177514931775
+        },
+        "test": {
+            "baseline_rmse": 0.08710757185813005,
+            "qpso_rmse": 0.0920784365488116,
+            "rmse_improvement_percent": -5.706581626196037,
+            "baseline_mae": 0.05679194892185867,
+            "qpso_mae": 0.05884767984236011,
+            "mae_improvement_percent": -3.6197576584842537,
+            "baseline_r2": 0.969563982796506,
+            "qpso_r2": 0.9659911553507323,
+            "qpso_bias": 0.015985852039516316
+        },
+        "artifacts": {
+            "model": "D:\\Cargo_ships\\notebooks\\models\\fuel_prediction\\qpso\\xgboost_poseidon_qpso.json",
+            "optimization_report": "D:\\Cargo_ships\\reports\\fuel_prediction\\qpso\\poseidon_qpso_optimization.json"
+        }
+    },
+    "TRITON": {
+        "optimization": {
+            "algorithm": "Quantum-behaved Particle Swarm Optimization",
+            "objective": "Minimize validation RMSE",
+            "selected_candidate": "QPSO XGBoost",
+            "best_parameters": {
+                "n_estimators": 706,
+                "max_depth": 3,
+                "learning_rate": 0.03080316525638859,
+                "min_child_weight": 10.0,
+                "subsample": 0.6680020788652369,
+                "colsample_bytree": 0.6131845381103443,
+                "reg_alpha": 0.03545849624911909,
+                "reg_lambda": 5.294725401121398
+            }
+        },
+        "validation": {
+            "baseline_rmse": 0.029030693364432453,
+            "qpso_rmse": 0.02752317354343557,
+            "rmse_improvement_percent": 5.192848142042148,
+            "baseline_mae": 0.021950169229571357,
+            "qpso_mae": 0.02089440324738577,
+            "baseline_r2": 0.7980482050807861,
+            "qpso_r2": 0.8184777285586998
+        },
+        "test": {
+            "baseline_rmse": 0.027438319605082123,
+            "qpso_rmse": 0.026150386183226043,
+            "rmse_improvement_percent": 4.693922369857987,
+            "baseline_mae": 0.02164646350124251,
+            "qpso_mae": 0.020356932782530732,
+            "mae_improvement_percent": 5.9572350866355555,
+            "baseline_r2": 0.7762320846270448,
+            "qpso_r2": 0.796746043327863,
+            "qpso_bias": 0.009724175059328148
+        },
+        "artifacts": {
+            "model": "D:\\Cargo_ships\\notebooks\\models\\fuel_prediction\\qpso\\xgboost_triton_qpso.json",
+            "optimization_report": "D:\\Cargo_ships\\reports\\fuel_prediction\\qpso\\triton_qpso_optimization.json"
+        }
+    },
+    "CETO": {
+        "optimization": {
+            "algorithm": "Quantum-behaved Particle Swarm Optimization",
+            "objective": "Minimize validation RMSE",
+            "selected_candidate": "QPSO XGBoost",
+            "best_parameters": {
+                "n_estimators": 312,
+                "max_depth": 3,
+                "learning_rate": 0.08553449314672748,
+                "min_child_weight": 3.7302257779810852,
+                "subsample": 0.9324735484302753,
+                "colsample_bytree": 0.9982351372402982,
+                "reg_alpha": 0.0032670477357535405,
+                "reg_lambda": 0.1
+            }
+        },
+        "validation": {
+            "baseline_rmse": 0.08013687811500776,
+            "qpso_rmse": 0.061836872262596904,
+            "rmse_improvement_percent": 22.83593556782654,
+            "baseline_mae": 0.04589265338576339,
+            "qpso_mae": 0.04019183689330614,
+            "baseline_r2": 0.6184416404637194,
+            "qpso_r2": 0.7728089791888263
+        },
+        "test": {
+            "baseline_rmse": 0.0698060206672032,
+            "qpso_rmse": 0.06719536171423372,
+            "rmse_improvement_percent": 3.739876486321534,
+            "baseline_mae": 0.039730486823633,
+            "qpso_mae": 0.04185260687566347,
+            "mae_improvement_percent": -5.341288822990633,
+            "baseline_r2": 0.6076679172270032,
+            "qpso_r2": 0.6364646456730182,
+            "qpso_bias": -0.029721342174066648
+        },
+        "artifacts": {
+            "model": "D:\\Cargo_ships\\notebooks\\models\\fuel_prediction\\qpso\\xgboost_ceto_qpso.json",
+            "optimization_report": "D:\\Cargo_ships\\reports\\fuel_prediction\\qpso\\ceto_qpso_optimization.json"
+        }
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "vessel": "CETO",
+    "best_validation_rmse": 0.061836872262596904,
+    "best_parameters": {
+        "n_estimators": 312,
+        "max_depth": 3,
+        "learning_rate": 0.08553449314672748,
+        "min_child_weight": 3.7302257779810852,
+        "subsample": 0.9324735484302753,
+        "colsample_bytree": 0.9982351372402982,
+        "reg_alpha": 0.0032670477357535405,
+        "reg_lambda": 0.1
+    },
+    "best_iteration": 261,
+    "validation_mae": 0.04019183689330614,
+    "validation_r2": 0.7728089791888263,
+    "convergence_history": [
+        {
+            "Iteration": 1,
+            "Beta": 1.0,
+            "Best_RMSE": 0.0845418092298769
+        },
+        {
+            "Iteration": 2,
+            "Beta": 0.9545454545454546,
+            "Best_RMSE": 0.07604063092445988
+        },
+        {
+            "Iteration": 3,
+            "Beta": 0.9090909090909091,
+            "Best_RMSE": 0.07289534238866255
+        },
+        {
+            "Iteration": 4,
+            "Beta": 0.8636363636363636,
+            "Best_RMSE": 0.07289534238866255
+        },
+        {
+            "Iteration": 5,
+            "Beta": 0.8181818181818181,
+            "Best_RMSE": 0.07118910364930786
+        },
+        {
+            "Iteration": 6,
+            "Beta": 0.7727272727272727,
+            "Best_RMSE": 0.06663683269220591
+        },
+        {
+            "Iteration": 7,
+            "Beta": 0.7272727272727273,
+            "Best_RMSE": 0.06663683269220591
+        },
+        {
+            "Iteration": 8,
+            "Beta": 0.6818181818181819,
+            "Best_RMSE": 0.06482618670957513
+        },
+        {
+            "Iteration": 9,
+            "Beta": 0.6363636363636364,
+            "Best_RMSE": 0.06482618670957513
+        },
+        {
+            "Iteration": 10,
+            "Beta": 0.5909090909090908,
+            "Best_RMSE": 0.06482618670957513
+        },
+        {
+            "Iteration": 11,
+            "Beta": 0.5454545454545454,
+            "Best_RMSE": 0.06376604865965244
+        },
+        {
+            "Iteration": 12,
+            "Beta": 0.5,
+            "Best_RMSE": 0.061836872262596904
+        }
+    ]
+}

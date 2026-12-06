@@ -1,0 +1,42 @@
+{
+    "vessel": "CETO",
+    "model_family": "XGBoost",
+    "selected_model": "Original Baseline",
+    "selection_reason": "Original baseline achieved better performance on the untouched chronological test dataset.",
+    "validation": {
+        "original_baseline": {
+            "RMSE": 0.08013687811500776,
+            "MAE": 0.04589265338576339,
+            "R2": 0.6184416404637194
+        },
+        "exp04": {
+            "RMSE": 0.07857970878025106,
+            "MAE": 0.044433216546956755,
+            "R2": 0.6331259757404548
+        }
+    },
+    "test": {
+        "original_baseline": {
+            "RMSE": 0.0698060206672032,
+            "MAE": 0.039730486823633,
+            "R2": 0.6076679172270032
+        },
+        "exp04": {
+            "RMSE": 0.07255211637750918,
+            "MAE": 0.04329900921800058,
+            "R2": 0.5761928963709181
+        }
+    },
+    "decision": {
+        "baseline_selected": true,
+        "exp02_selected": false,
+        "exp03_selected": false,
+        "exp04_selected": false
+    },
+    "notes": [
+        "EXP-04 improved validation metrics but not test metrics.",
+        "Chronological distribution shift remains a concern.",
+        "Experimental models are preserved separately.",
+        "Original baseline remains the selected CETO XGBoost model."
+    ]
+}

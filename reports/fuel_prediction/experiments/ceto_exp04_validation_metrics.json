@@ -1,0 +1,37 @@
+{
+    "experiment": "EXP-04",
+    "description": "Draft interactions with mild high-fuel sample weighting",
+    "selected_candidate": true,
+    "target": "Consumer_Total_MomentaryFuel",
+    "high_fuel_threshold": 0.24255415039062522,
+    "high_fuel_weight": 1.2,
+    "features": [
+        "Ship_SpeedOverGround",
+        "Ship_DraftAft",
+        "Ship_DraftFore",
+        "Weather_WindSpeed10M",
+        "Weather_WindDirection10M",
+        "Weather_WindGusts10M",
+        "Weather_WaveHeight",
+        "Weather_WavePeriod",
+        "Weather_SwellWaveHeight",
+        "Weather_SwellWavePeriod",
+        "Weather_OceanCurrentVelocity",
+        "Weather_OceanCurrentDirection",
+        "Weather_Temperature2M",
+        "Weather_SurfacePressure",
+        "Weather_RelativeHumidity2M",
+        "Weather_Precipitation",
+        "Environment_SeaFloorDepth",
+        "Ship_DraftTrim",
+        "Ship_DraftMean",
+        "Ship_DraftTrim_Speed"
+    ],
+    "best_iteration": 221,
+    "validation_metrics": {
+        "RMSE": 0.07857970878025106,
+        "MAE": 0.044433216546956755,
+        "R2": 0.6331259757404548
+    },
+    "status": "Selected validation candidate - test evaluation pending"
+}

@@ -1,0 +1,78 @@
+{
+    "POSEIDON": {
+        "vessel": "POSEIDON",
+        "observations": 15814,
+        "actual_fuel_kg": 4867449.817227416,
+        "predicted_fuel_kg": 4900175.5,
+        "actual_co2_kg": 15157241.931995267,
+        "predicted_co2_kg": 15257793.137032237,
+        "known_factor_co2_actual_kg": 15157241.931995267,
+        "known_factor_co2_predicted_kg": 15257793.137032237,
+        "unresolved_categories": [],
+        "co2_status": "complete_conditional_estimate",
+        "fuel_categories": {
+            "RM 380": {
+                "factor": 3.114,
+                "factor_status": "conditional_HFO",
+                "actual_fuel_kg": 4867415.022128538,
+                "predicted_fuel_kg": 4899707.2743961755,
+                "actual_co2_kg": 15157130.378908267,
+                "predicted_co2_kg": 15257688.45246969
+            },
+            "DM": {
+                "factor": 3.206,
+                "factor_status": "conditional_ISO_DM",
+                "actual_fuel_kg": 34.795098876953126,
+                "predicted_fuel_kg": 32.65270197958087,
+                "actual_co2_kg": 111.55308699951172,
+                "predicted_co2_kg": 104.68456254653626
+            }
+        }
+    },
+    "TRITON": {
+        "vessel": "TRITON",
+        "observations": 3803,
+        "actual_fuel_kg": 191016.87791689238,
+        "predicted_fuel_kg": 202111.1875,
+        "actual_co2_kg": null,
+        "predicted_co2_kg": null,
+        "known_factor_co2_actual_kg": 0.0,
+        "known_factor_co2_predicted_kg": 0.0,
+        "unresolved_categories": [
+            "HVO 30"
+        ],
+        "co2_status": "incomplete_unresolved_factor",
+        "fuel_categories": {
+            "HVO 30": {
+                "factor": null,
+                "factor_status": "unresolved",
+                "actual_fuel_kg": 191016.87791689238,
+                "predicted_fuel_kg": 202013.31976018846,
+                "actual_co2_kg": null,
+                "predicted_co2_kg": null
+            }
+        }
+    },
+    "CETO": {
+        "vessel": "CETO",
+        "observations": 6482,
+        "actual_fuel_kg": 451854.33983754716,
+        "predicted_fuel_kg": 394058.1875,
+        "actual_co2_kg": 1448645.0135191763,
+        "predicted_co2_kg": 1263198.3780407757,
+        "known_factor_co2_actual_kg": 1448645.0135191763,
+        "known_factor_co2_predicted_kg": 1263198.3780407757,
+        "unresolved_categories": [],
+        "co2_status": "complete_conditional_estimate",
+        "fuel_categories": {
+            "DM": {
+                "factor": 3.206,
+                "factor_status": "conditional_ISO_DM",
+                "actual_fuel_kg": 451854.33983754716,
+                "predicted_fuel_kg": 394010.7230320573,
+                "actual_co2_kg": 1448645.0135191763,
+                "predicted_co2_kg": 1263198.3780407757
+            }
+        }
+    }
+}

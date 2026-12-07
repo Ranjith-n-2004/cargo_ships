@@ -1,0 +1,18 @@
+{
+    "target": "Consumer_Total_MomentaryFuel",
+    "fuel_rate_unit": "kg/s",
+    "fuel_mass_unit": "kg",
+    "sampling_interval_seconds": 300,
+    "fuel_mass_formula": "Fuel rate (kg/s) * 300 seconds",
+    "co2_formula": "Fuel mass (kg) * emission factor (kg CO2/kg fuel)",
+    "co2_scope": "Tank-to-Wake CO2",
+    "sampling_note": "The dataset index is documented as a five-minute timestep equivalent to a timestamp. Terminal index metadata gaps occur in TRITON and CETO, while target observations remain present.",
+    "fuel_allocation_note": "Observed historical fuel-category proportions were used to allocate predicted total fuel for retrospective test evaluation. Future voyage estimates require planned fuel composition or a separate fuel-composition model.",
+    "emission_factor_caveats": {
+        "DM": "3.206 kg CO2/kg fuel, conditional on confirmation of ISO DM distillate.",
+        "RM180": "3.114 kg CO2/kg fuel, conditional on confirmation of HFO classification.",
+        "RM380": "3.114 kg CO2/kg fuel, conditional on confirmation of HFO classification.",
+        "HVO30": "Unresolved; CO2 calculation pending verified emission factor."
+    },
+    "missing_emission_factor_policy": "Do not report missing CO2 estimates as zero."
+}

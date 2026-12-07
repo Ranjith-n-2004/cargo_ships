@@ -1,0 +1,29 @@
+{
+    "POSEIDON": {
+        "imo": null,
+        "deadweight_tonnes": null,
+        "cargo_capacity_tonnes": null,
+        "maximum_speed_knots": null,
+        "default_fuel_type": "RM 380",
+        "fuel_price_per_tonne": null,
+        "specification_status": "unverified"
+    },
+    "TRITON": {
+        "imo": null,
+        "deadweight_tonnes": null,
+        "cargo_capacity_tonnes": null,
+        "maximum_speed_knots": null,
+        "default_fuel_type": "HVO 30",
+        "fuel_price_per_tonne": null,
+        "specification_status": "unverified"
+    },
+    "CETO": {
+        "imo": null,
+        "deadweight_tonnes": null,
+        "cargo_capacity_tonnes": null,
+        "maximum_speed_knots": null,
+        "default_fuel_type": "DM",
+        "fuel_price_per_tonne": null,
+        "specification_status": "unverified"
+    }
+}

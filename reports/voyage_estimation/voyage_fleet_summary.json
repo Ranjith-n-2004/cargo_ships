@@ -1,0 +1,9 @@
+{
+    "total_predicted_fuel_tonnes": 0.8232414342463017,
+    "total_fuel_cost_inr": 65859.31473970413,
+    "known_co2_emissions_kg": 2225.6479421675203,
+    "complete_fleet_co2_available": false,
+    "unresolved_vessels": [
+        "TRITON"
+    ]
+}

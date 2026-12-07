@@ -1,0 +1,52 @@
+{
+    "project": "Green Fleet Management System",
+    "module": "Voyage-Level Estimation",
+    "created_at": "2026-12-07T12:56:41",
+    "vessels": [
+        "POSEIDON",
+        "TRITON",
+        "CETO"
+    ],
+    "fuel_prediction": {
+        "algorithm": "XGBoost",
+        "target": "Consumer_Total_MomentaryFuel",
+        "target_unit": "kg/s",
+        "fuel_mass_formula": "Predicted fuel rate * segment duration",
+        "supported_prediction_levels": [
+            "Route segment",
+            "Total voyage"
+        ]
+    },
+    "voyage_estimation": {
+        "duration_formula": "Route distance (NM) / planned speed (knots)",
+        "segment_fuel_aggregation": "Sum of segment fuel masses",
+        "fuel_mass_unit": "tonnes",
+        "fuel_cost_formula": "Fuel tonnes * fuel price per tonne",
+        "currency": "INR",
+        "co2_formula": "Fuel mass (kg) * emission factor",
+        "co2_scope": "Tank-to-Wake CO2"
+    },
+    "emission_factors": {
+        "HFO": 3.114,
+        "VLSFO": 3.114,
+        "HSHFO": 3.114,
+        "RM180": 3.114,
+        "RM380": 3.114,
+        "MDO": 3.206,
+        "MGO": 3.206,
+        "DM": 3.206
+    },
+    "unresolved_fuel_categories": [
+        "HVO30"
+    ],
+    "important_assumptions": [
+        "Historical functional tests use training observations.",
+        "Each FuelCast observation represents a 300-second interval.",
+        "The 300-second interval is not a compulsory prediction horizon.",
+        "Historical test scenarios are not actual complete voyages.",
+        "Future fuel composition must be provided or predicted.",
+        "Fuel classification must be confirmed before applying conditional emission factors.",
+        "Cargo suitability requires verified vessel capacity data.",
+        "Voyage duration currently assumes constant planned speed."
+    ]
+}

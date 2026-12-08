@@ -1,0 +1,385 @@
+OSM_ID,OSM_Type,OSM_Name,Waterway,Natural,Water,Landuse,Boat,Motorboat,Access,Geometry_Type,Tags_JSON,Segment_Number,Distance_to_Intersection_m,Direct_Geometric_Intersection,Investigation_Category,Corrected_Category
+way/206041251,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,0.0,True,WATERBODY,WATERBODY
+way/206041259,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,0.0,True,WATERBODY,WATERBODY
+way/206041184,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,0.0,True,WATERBODY,WATERBODY
+way/206007624,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,0.0,True,WATERBODY,SMALL_WATERWAY
+way/206007651,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,0.0,True,WATERBODY,SMALL_WATERWAY
+way/206020809,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,0.0,True,WATERBODY,SMALL_WATERWAY
+way/1430382361,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,0.0,True,WATERBODY,SMALL_WATERWAY
+way/206019193,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,0.0,True,WATERBODY,SMALL_WATERWAY
+way/206040207,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,0.0,True,WATERBODY,SMALL_WATERWAY
+way/206019192,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,5.98,False,WATERBODY,SMALL_WATERWAY
+way/206041255,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,15.16,False,WATERBODY,WATERBODY
+way/1430382362,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,15.62,False,WATERBODY,SMALL_WATERWAY
+way/206020818,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,20.97,False,WATERBODY,SMALL_WATERWAY
+way/205833285,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,25.49,False,WATERBODY,SMALL_WATERWAY
+way/206019182,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,30.84,False,WATERBODY,SMALL_WATERWAY
+way/147603516,way,,stream,,,,no,,,LineString,"{""boat"": ""no"", ""waterway"": ""stream""}",4,42.16,False,WATERBODY,SMALL_WATERWAY
+way/206040282,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,44.66,False,WATERBODY,SMALL_WATERWAY
+way/206012148,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,46.37,False,WATERBODY,SMALL_WATERWAY
+way/206020805,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,52.55,False,WATERBODY,SMALL_WATERWAY
+way/206040348,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,60.95,False,WATERBODY,WATERBODY
+way/206020814,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,70.58,False,WATERBODY,SMALL_WATERWAY
+way/206040291,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,70.62,False,WATERBODY,SMALL_WATERWAY
+way/206007607,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,85.3,False,WATERBODY,SMALL_WATERWAY
+way/206007635,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,85.3,False,WATERBODY,SMALL_WATERWAY
+way/206007583,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,92.32,False,WATERBODY,SMALL_WATERWAY
+way/206007609,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,92.32,False,WATERBODY,SMALL_WATERWAY
+way/206012162,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,94.28,False,WATERBODY,SMALL_WATERWAY
+way/206007620,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,97.01,False,WATERBODY,SMALL_WATERWAY
+way/572948692,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,121.18,False,WATERBODY,SMALL_WATERWAY
+way/206007643,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,122.79,False,WATERBODY,SMALL_WATERWAY
+way/206040279,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,127.79,False,WATERBODY,SMALL_WATERWAY
+way/206019198,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,130.36,False,WATERBODY,SMALL_WATERWAY
+way/206007611,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,162.19,False,WATERBODY,SMALL_WATERWAY
+way/206007608,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,162.58,False,WATERBODY,SMALL_WATERWAY
+way/206019203,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,164.0,False,WATERBODY,SMALL_WATERWAY
+way/206012171,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,186.57,False,WATERBODY,SMALL_WATERWAY
+way/206040262,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,187.36,False,WATERBODY,SMALL_WATERWAY
+way/206007614,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,193.98,False,WATERBODY,SMALL_WATERWAY
+way/206020810,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,197.64,False,WATERBODY,SMALL_WATERWAY
+way/206019186,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,199.27,False,WATERBODY,SMALL_WATERWAY
+way/1466802966,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",4,215.56,False,WATERBODY,WATERBODY
+way/1202581602,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,221.86,False,WATERBODY,WATERBODY
+way/206019181,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,258.64,False,WATERBODY,SMALL_WATERWAY
+way/206007616,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,259.5,False,WATERBODY,SMALL_WATERWAY
+way/206007631,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,262.98,False,WATERBODY,SMALL_WATERWAY
+way/206007641,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,271.38,False,WATERBODY,SMALL_WATERWAY
+way/206007649,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,277.91,False,WATERBODY,SMALL_WATERWAY
+way/206019225,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,279.75,False,WATERBODY,SMALL_WATERWAY
+way/206007579,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,288.74,False,WATERBODY,SMALL_WATERWAY
+way/206012228,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,289.43,False,WATERBODY,SMALL_WATERWAY
+way/206012169,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,325.83,False,WATERBODY,SMALL_WATERWAY
+way/206007627,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,325.85,False,WATERBODY,SMALL_WATERWAY
+way/206019206,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,329.85,False,WATERBODY,SMALL_WATERWAY
+way/206007580,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,332.36,False,WATERBODY,SMALL_WATERWAY
+way/206040233,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,334.37,False,WATERBODY,SMALL_WATERWAY
+way/206040325,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,336.15,False,WATERBODY,WATERBODY
+way/206019199,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,340.65,False,WATERBODY,SMALL_WATERWAY
+way/1202581603,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,353.92,False,WATERBODY,WATERBODY
+way/206020807,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,379.72,False,WATERBODY,SMALL_WATERWAY
+way/206007645,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,383.62,False,WATERBODY,SMALL_WATERWAY
+way/206019229,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,394.23,False,WATERBODY,SMALL_WATERWAY
+way/1202107694,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,395.07,False,WATERBODY,WATERBODY
+way/206020804,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,400.17,False,WATERBODY,SMALL_WATERWAY
+way/206041043,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,404.05,False,WATERBODY,WATERBODY
+way/206007634,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,411.26,False,WATERBODY,SMALL_WATERWAY
+way/206040230,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,414.2,False,WATERBODY,SMALL_WATERWAY
+way/206040278,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,414.2,False,WATERBODY,SMALL_WATERWAY
+way/206024216,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,420.24,False,WATERBODY,SMALL_WATERWAY
+way/206177691,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,429.61,False,WATERBODY,WATERBODY
+way/206019195,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,432.78,False,WATERBODY,SMALL_WATERWAY
+way/206040255,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,434.55,False,WATERBODY,SMALL_WATERWAY
+way/206041319,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,435.88,False,WATERBODY,WATERBODY
+way/206007621,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,439.24,False,WATERBODY,SMALL_WATERWAY
+way/206007610,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,439.24,False,WATERBODY,SMALL_WATERWAY
+way/206041375,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,457.12,False,WATERBODY,WATERBODY
+way/206019194,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,462.43,False,WATERBODY,SMALL_WATERWAY
+way/206019213,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,466.06,False,WATERBODY,SMALL_WATERWAY
+way/206040269,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,473.25,False,WATERBODY,SMALL_WATERWAY
+way/206020820,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,484.23,False,WATERBODY,SMALL_WATERWAY
+way/1424238629,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,486.7,False,WATERBODY,SMALL_WATERWAY
+way/206177815,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,488.35,False,WATERBODY,WATERBODY
+way/206019207,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,489.33,False,WATERBODY,SMALL_WATERWAY
+way/643469199,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",4,492.42,False,WATERBODY,WATERBODY
+way/206012200,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,496.98,False,WATERBODY,SMALL_WATERWAY
+way/206007648,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,498.4,False,WATERBODY,SMALL_WATERWAY
+way/206177858,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,505.9,False,WATERBODY,WATERBODY
+way/1466802965,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,518.79,False,WATERBODY,SMALL_WATERWAY
+way/206040303,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,537.98,False,WATERBODY,SMALL_WATERWAY
+way/206177686,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,542.85,False,WATERBODY,WATERBODY
+way/206040222,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,545.77,False,WATERBODY,SMALL_WATERWAY
+way/206176848,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,557.78,False,WATERBODY,SMALL_WATERWAY
+way/206040277,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,560.88,False,WATERBODY,SMALL_WATERWAY
+way/1202244802,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,564.99,False,WATERBODY,WATERBODY
+way/488481959,way,,,water,basin,,,,,Polygon,"{""basin"": ""retention"", ""natural"": ""water"", ""water"": ""basin""}",4,565.31,False,WATERBODY,WATERBODY
+way/206176815,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,567.43,False,WATERBODY,SMALL_WATERWAY
+way/206040275,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,574.73,False,WATERBODY,SMALL_WATERWAY
+way/206177328,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,579.6,False,WATERBODY,WATERBODY
+way/206040249,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,582.95,False,WATERBODY,SMALL_WATERWAY
+way/206177121,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,585.12,False,WATERBODY,SMALL_WATERWAY
+way/1466802968,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,587.34,False,WATERBODY,SMALL_WATERWAY
+way/206177795,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,592.61,False,WATERBODY,WATERBODY
+way/1466802967,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,599.83,False,WATERBODY,SMALL_WATERWAY
+way/206041324,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,608.39,False,WATERBODY,WATERBODY
+way/206177809,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,621.81,False,WATERBODY,WATERBODY
+way/206177697,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,632.27,False,WATERBODY,WATERBODY
+way/206040056,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,634.55,False,WATERBODY,SMALL_WATERWAY
+way/206020816,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,639.7,False,WATERBODY,SMALL_WATERWAY
+way/206177392,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,643.36,False,WATERBODY,WATERBODY
+way/1466802969,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,645.87,False,WATERBODY,SMALL_WATERWAY
+way/205857151,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,659.72,False,WATERBODY,SMALL_WATERWAY
+way/1066511686,way,,,water,,,,,,Polygon,"{""intermittent"": ""no"", ""natural"": ""water""}",4,669.39,False,WATERBODY,WATERBODY
+way/738177429,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,672.24,False,WATERBODY,SMALL_WATERWAY
+way/206040050,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,674.03,False,WATERBODY,SMALL_WATERWAY
+way/206040364,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,677.95,False,WATERBODY,WATERBODY
+way/206041187,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,688.65,False,WATERBODY,WATERBODY
+way/206049864,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,698.86,False,WATERBODY,SMALL_WATERWAY
+way/206020803,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,700.57,False,WATERBODY,SMALL_WATERWAY
+way/206040305,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,707.14,False,WATERBODY,SMALL_WATERWAY
+way/205833268,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,714.77,False,WATERBODY,SMALL_WATERWAY
+way/206020813,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,717.88,False,WATERBODY,SMALL_WATERWAY
+way/206177013,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,718.69,False,WATERBODY,SMALL_WATERWAY
+way/738177428,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,719.89,False,WATERBODY,SMALL_WATERWAY
+way/206176984,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,727.85,False,WATERBODY,SMALL_WATERWAY
+way/206176782,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,729.37,False,WATERBODY,SMALL_WATERWAY
+way/206007630,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,760.06,False,WATERBODY,SMALL_WATERWAY
+way/206177115,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,761.74,False,WATERBODY,SMALL_WATERWAY
+way/206007642,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,766.35,False,WATERBODY,SMALL_WATERWAY
+way/206007625,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,776.02,False,WATERBODY,SMALL_WATERWAY
+way/572953859,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,786.26,False,WATERBODY,SMALL_WATERWAY
+way/206040273,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,792.94,False,WATERBODY,SMALL_WATERWAY
+way/206007606,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,806.36,False,WATERBODY,SMALL_WATERWAY
+way/1466802957,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",4,810.71,False,WATERBODY,WATERBODY
+way/572953858,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,813.57,False,WATERBODY,SMALL_WATERWAY
+way/206020821,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,816.85,False,WATERBODY,SMALL_WATERWAY
+way/206020831,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,825.28,False,WATERBODY,SMALL_WATERWAY
+way/1580546110,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,835.33,False,WATERBODY,SMALL_WATERWAY
+way/1580546109,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,837.87,False,WATERBODY,SMALL_WATERWAY
+way/206050092,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,839.88,False,WATERBODY,SMALL_WATERWAY
+way/206177794,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,841.89,False,WATERBODY,WATERBODY
+way/206040058,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,847.18,False,WATERBODY,SMALL_WATERWAY
+way/206040209,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,847.18,False,WATERBODY,SMALL_WATERWAY
+way/206040062,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,856.43,False,WATERBODY,SMALL_WATERWAY
+way/206177747,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,857.32,False,WATERBODY,WATERBODY
+way/206041039,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,858.37,False,WATERBODY,WATERBODY
+way/206040375,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,876.63,False,WATERBODY,WATERBODY
+way/206007618,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,877.21,False,WATERBODY,SMALL_WATERWAY
+way/206040219,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,888.51,False,WATERBODY,SMALL_WATERWAY
+way/206040226,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,903.6,False,WATERBODY,SMALL_WATERWAY
+way/205833266,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,904.91,False,WATERBODY,SMALL_WATERWAY
+way/206007652,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,914.22,False,WATERBODY,SMALL_WATERWAY
+way/206019220,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,919.69,False,WATERBODY,SMALL_WATERWAY
+way/206040057,way,Big Creek,stream,,,,,,,LineString,"{""layer"": ""-1"", ""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,921.71,False,WATERBODY,SMALL_WATERWAY
+way/206012146,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,928.9,False,WATERBODY,SMALL_WATERWAY
+way/206040212,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,930.01,False,WATERBODY,SMALL_WATERWAY
+way/206019197,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,933.31,False,WATERBODY,SMALL_WATERWAY
+way/206177761,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,934.84,False,WATERBODY,WATERBODY
+way/206177275,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,936.12,False,WATERBODY,WATERBODY
+way/206040061,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,944.71,False,WATERBODY,SMALL_WATERWAY
+way/1202581601,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,945.07,False,WATERBODY,WATERBODY
+way/206019208,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,950.11,False,WATERBODY,SMALL_WATERWAY
+way/206012560,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,955.23,False,WATERBODY,WATERBODY
+way/206012176,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,955.29,False,WATERBODY,SMALL_WATERWAY
+way/1429643223,way,,,water,basin,,,,,Polygon,"{""natural"": ""water"", ""water"": ""basin""}",4,955.57,False,WATERBODY,WATERBODY
+way/206040053,way,Big Creek,stream,,,,,,,LineString,"{""layer"": ""-1"", ""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,958.95,False,WATERBODY,SMALL_WATERWAY
+way/206012186,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,962.5,False,WATERBODY,SMALL_WATERWAY
+way/206177688,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,969.77,False,WATERBODY,WATERBODY
+way/205833267,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,969.98,False,WATERBODY,SMALL_WATERWAY
+way/206019200,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,973.27,False,WATERBODY,SMALL_WATERWAY
+way/206040051,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,975.81,False,WATERBODY,SMALL_WATERWAY
+way/205833270,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,982.21,False,WATERBODY,SMALL_WATERWAY
+way/206176856,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,986.19,False,WATERBODY,SMALL_WATERWAY
+way/206177012,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,987.39,False,WATERBODY,SMALL_WATERWAY
+way/205833278,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,989.4,False,WATERBODY,SMALL_WATERWAY
+way/206040059,way,Big Creek,stream,,,,,,,LineString,"{""layer"": ""-1"", ""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,989.69,False,WATERBODY,SMALL_WATERWAY
+way/1466802958,way,,,water,reservoir,,,,,Polygon,"{""natural"": ""water"", ""water"": ""reservoir""}",4,989.79,False,WATERBODY,WATERBODY
+way/206019228,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,992.35,False,WATERBODY,SMALL_WATERWAY
+way/1332905696,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,997.84,False,WATERBODY,SMALL_WATERWAY
+way/1332905695,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,999.61,False,WATERBODY,SMALL_WATERWAY
+way/205833275,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,999.61,False,WATERBODY,SMALL_WATERWAY
+way/206041179,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,999.65,False,WATERBODY,WATERBODY
+way/206177692,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1002.96,False,WATERBODY,WATERBODY
+way/206019222,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1007.32,False,WATERBODY,SMALL_WATERWAY
+way/206041022,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1007.51,False,WATERBODY,WATERBODY
+way/206176843,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1009.02,False,WATERBODY,SMALL_WATERWAY
+way/206019184,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1013.74,False,WATERBODY,SMALL_WATERWAY
+way/1364594226,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1019.29,False,WATERBODY,SMALL_WATERWAY
+way/206040063,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1029.02,False,WATERBODY,SMALL_WATERWAY
+way/785158386,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1031.67,False,WATERBODY,SMALL_WATERWAY
+way/785158388,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1037.18,False,WATERBODY,SMALL_WATERWAY
+way/206019183,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1042.9,False,WATERBODY,SMALL_WATERWAY
+way/572948693,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1043.37,False,WATERBODY,SMALL_WATERWAY
+way/1352366205,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1052.24,False,WATERBODY,SMALL_WATERWAY
+way/785158382,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1054.72,False,WATERBODY,SMALL_WATERWAY
+way/206007584,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1056.5,False,WATERBODY,SMALL_WATERWAY
+way/206040176,way,,,,,reservoir,,,,Polygon,"{""landuse"": ""reservoir"", ""source"": ""NRCan-CanVec-10.0""}",4,1058.24,False,WATERBODY,WATERBODY
+way/1352369269,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1060.76,False,WATERBODY,SMALL_WATERWAY
+way/206040228,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1062.41,False,WATERBODY,SMALL_WATERWAY
+way/206020802,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1069.71,False,WATERBODY,SMALL_WATERWAY
+way/206020834,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1069.71,False,WATERBODY,SMALL_WATERWAY
+way/206019209,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1073.63,False,WATERBODY,SMALL_WATERWAY
+way/206176872,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1082.12,False,WATERBODY,SMALL_WATERWAY
+way/206019180,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1089.71,False,WATERBODY,SMALL_WATERWAY
+way/785158389,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1092.97,False,WATERBODY,SMALL_WATERWAY
+way/785158390,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1096.47,False,WATERBODY,SMALL_WATERWAY
+way/206019177,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1096.85,False,WATERBODY,SMALL_WATERWAY
+way/206040285,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1098.23,False,WATERBODY,SMALL_WATERWAY
+way/206019223,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1099.62,False,WATERBODY,SMALL_WATERWAY
+way/206040055,way,Big Creek,,water,river,,,,,Polygon,"{""name"": ""Big Creek"", ""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0"", ""water"": ""river""}",4,1100.31,False,WATERBODY,WATERBODY
+way/785158380,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1107.69,False,WATERBODY,SMALL_WATERWAY
+way/785158387,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1108.17,False,WATERBODY,SMALL_WATERWAY
+way/206019210,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1109.65,False,WATERBODY,SMALL_WATERWAY
+way/1314152410,way,Detroit River,river,,,,,,,LineString,"{""intermittent"": ""no"", ""name"": ""Detroit River"", ""name:ar"": ""نهر ديترويت"", ""name:bn"": ""ডেট্রয়েট নদী"", ""name:br"": ""Stêr Detroit"", ""name:en"": ""Detroit River"", ""name:es"": ""Río Detroit"", ""name:fr"": ""Rivière Détroit"", ""name:ja"": ""デトロイト川"", ""name:ko"": ""디트로이트강"", ""name:sv"": ""Detroitfloden"", ""name:vi"": ""Sông Detroit"", ""name:zh"": ""底特律河"", ""tidal"": ""no"", ""waterway"": ""river""}",4,1127.12,False,MAJOR_WATERWAY,MAJOR_WATERWAY
+way/206019212,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1127.62,False,WATERBODY,SMALL_WATERWAY
+way/785158381,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1128.39,False,WATERBODY,SMALL_WATERWAY
+way/206176768,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1129.21,False,WATERBODY,SMALL_WATERWAY
+way/206177762,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1131.64,False,WATERBODY,WATERBODY
+way/206019189,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1134.79,False,WATERBODY,SMALL_WATERWAY
+way/206040060,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1142.99,False,WATERBODY,SMALL_WATERWAY
+way/1429093135,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1151.36,False,WATERBODY,SMALL_WATERWAY
+way/785158385,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1160.42,False,WATERBODY,SMALL_WATERWAY
+way/206177117,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1166.62,False,WATERBODY,SMALL_WATERWAY
+way/206040251,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1170.24,False,WATERBODY,SMALL_WATERWAY
+way/206040294,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1174.74,False,WATERBODY,SMALL_WATERWAY
+way/206024188,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1191.58,False,WATERBODY,SMALL_WATERWAY
+way/206040213,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1193.81,False,WATERBODY,SMALL_WATERWAY
+way/1429093136,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1195.44,False,WATERBODY,SMALL_WATERWAY
+way/206177860,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1215.52,False,WATERBODY,WATERBODY
+way/206177058,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1217.53,False,WATERBODY,SMALL_WATERWAY
+way/206176828,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1224.12,False,WATERBODY,SMALL_WATERWAY
+way/205833288,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1230.32,False,WATERBODY,SMALL_WATERWAY
+way/205833265,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1230.32,False,WATERBODY,SMALL_WATERWAY
+way/206177119,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1230.7,False,WATERBODY,SMALL_WATERWAY
+way/206177662,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1261.44,False,WATERBODY,WATERBODY
+way/206040253,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1273.59,False,WATERBODY,SMALL_WATERWAY
+way/206019171,way,,,water,reservoir,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0"", ""water"": ""reservoir""}",4,1279.98,False,WATERBODY,WATERBODY
+way/163761470,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1288.53,False,WATERBODY,SMALL_WATERWAY
+way/1364594227,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1292.82,False,WATERBODY,SMALL_WATERWAY
+way/206012190,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1305.08,False,WATERBODY,SMALL_WATERWAY
+way/206030168,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1307.07,False,WATERBODY,SMALL_WATERWAY
+way/785158384,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1307.99,False,WATERBODY,SMALL_WATERWAY
+way/206024103,way,,,,,reservoir,,,,Polygon,"{""landuse"": ""reservoir"", ""source"": ""NRCan-CanVec-10.0""}",4,1310.45,False,WATERBODY,WATERBODY
+way/1364594225,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1315.14,False,WATERBODY,SMALL_WATERWAY
+way/785158383,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1316.29,False,WATERBODY,SMALL_WATERWAY
+way/206024278,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1332.33,False,WATERBODY,WATERBODY
+way/206020839,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1334.86,False,WATERBODY,WATERBODY
+way/206041041,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1339.05,False,WATERBODY,WATERBODY
+way/206024164,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1354.75,False,WATERBODY,SMALL_WATERWAY
+way/206040208,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1384.63,False,WATERBODY,SMALL_WATERWAY
+way/206040202,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1385.9,False,WATERBODY,SMALL_WATERWAY
+way/1199520073,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,1421.25,False,WATERBODY,WATERBODY
+way/206041040,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1422.35,False,WATERBODY,WATERBODY
+way/126258412,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-7.0""}",4,1428.8,False,WATERBODY,WATERBODY
+way/206019214,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1433.03,False,WATERBODY,SMALL_WATERWAY
+way/206040378,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1434.96,False,WATERBODY,WATERBODY
+way/206040261,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1439.94,False,WATERBODY,SMALL_WATERWAY
+way/206019217,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1442.81,False,WATERBODY,SMALL_WATERWAY
+way/205297538,way,,stream,,,,no,,,LineString,"{""boat"": ""no"", ""waterway"": ""stream""}",4,1445.16,False,WATERBODY,SMALL_WATERWAY
+way/206040235,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1454.71,False,WATERBODY,SMALL_WATERWAY
+way/206176788,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1455.31,False,WATERBODY,SMALL_WATERWAY
+way/206024479,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1456.45,False,WATERBODY,WATERBODY
+way/217507788,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1467.3,False,WATERBODY,SMALL_WATERWAY
+way/206024148,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1467.5,False,WATERBODY,SMALL_WATERWAY
+way/206041030,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1471.0,False,WATERBODY,WATERBODY
+way/206040295,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1479.03,False,WATERBODY,SMALL_WATERWAY
+way/206040307,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1479.57,False,WATERBODY,SMALL_WATERWAY
+way/206040243,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1481.4,False,WATERBODY,SMALL_WATERWAY
+way/205833284,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1482.32,False,WATERBODY,SMALL_WATERWAY
+way/205833279,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1482.92,False,WATERBODY,SMALL_WATERWAY
+way/23860094,way,,stream,,,,no,,,LineString,"{""boat"": ""no"", ""waterway"": ""stream""}",4,1483.61,False,WATERBODY,SMALL_WATERWAY
+way/206030120,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1487.26,False,WATERBODY,SMALL_WATERWAY
+way/1466494693,way,Detroit River,river,,,,,,,LineString,"{""intermittent"": ""no"", ""name"": ""Detroit River"", ""name:ar"": ""نهر ديترويت"", ""name:bn"": ""ডেট্রয়েট নদী"", ""name:br"": ""Stêr Detroit"", ""name:en"": ""Detroit River"", ""name:es"": ""Río Detroit"", ""name:fr"": ""Rivière Détroit"", ""name:ja"": ""デトロイト川"", ""name:ko"": ""디트로이트강"", ""name:sv"": ""Detroitfloden"", ""name:vi"": ""Sông Detroit"", ""name:zh"": ""底特律河"", ""tidal"": ""no"", ""waterway"": ""river""}",4,1488.45,False,MAJOR_WATERWAY,MAJOR_WATERWAY
+way/206040310,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1493.78,False,WATERBODY,SMALL_WATERWAY
+way/206012151,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1497.64,False,WATERBODY,SMALL_WATERWAY
+way/206019172,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1503.26,False,WATERBODY,WATERBODY
+way/206040266,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1512.06,False,WATERBODY,SMALL_WATERWAY
+way/206177033,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1512.5,False,WATERBODY,SMALL_WATERWAY
+way/205297557,way,,stream,,,,no,,,LineString,"{""boat"": ""no"", ""layer"": ""-1"", ""waterway"": ""stream""}",4,1516.71,False,WATERBODY,SMALL_WATERWAY
+way/206007577,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1518.21,False,WATERBODY,SMALL_WATERWAY
+way/206019190,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1525.11,False,WATERBODY,SMALL_WATERWAY
+way/382931283,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",4,1530.72,False,WATERBODY,WATERBODY
+way/494337819,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",4,1531.07,False,WATERBODY,WATERBODY
+way/206030179,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1533.84,False,WATERBODY,SMALL_WATERWAY
+way/206040260,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1542.14,False,WATERBODY,SMALL_WATERWAY
+way/205833281,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1543.06,False,WATERBODY,SMALL_WATERWAY
+way/205833283,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1543.06,False,WATERBODY,SMALL_WATERWAY
+way/382931287,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1544.64,False,WATERBODY,SMALL_WATERWAY
+way/934776250,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1546.6,False,WATERBODY,SMALL_WATERWAY
+way/934776249,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1550.95,False,WATERBODY,SMALL_WATERWAY
+way/206177037,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1551.77,False,WATERBODY,SMALL_WATERWAY
+way/206040286,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1552.13,False,WATERBODY,SMALL_WATERWAY
+way/382931292,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1555.29,False,WATERBODY,SMALL_WATERWAY
+way/382931285,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1555.33,False,WATERBODY,SMALL_WATERWAY
+way/382931290,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1556.43,False,WATERBODY,SMALL_WATERWAY
+way/1455772995,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1557.45,False,WATERBODY,SMALL_WATERWAY
+way/494337818,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",4,1557.86,False,WATERBODY,WATERBODY
+way/382931291,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1557.86,False,WATERBODY,SMALL_WATERWAY
+way/1455772994,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1560.21,False,WATERBODY,SMALL_WATERWAY
+way/382931288,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1560.92,False,WATERBODY,SMALL_WATERWAY
+way/206020819,way,,,water,river,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0"", ""water"": ""river""}",4,1561.55,False,WATERBODY,WATERBODY
+way/382931293,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1562.07,False,WATERBODY,SMALL_WATERWAY
+way/1455772996,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1565.88,False,WATERBODY,SMALL_WATERWAY
+way/205857105,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1588.97,False,WATERBODY,SMALL_WATERWAY
+way/206177767,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1591.1,False,WATERBODY,WATERBODY
+way/206012180,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1595.41,False,WATERBODY,SMALL_WATERWAY
+way/205833272,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1600.39,False,WATERBODY,SMALL_WATERWAY
+way/1565051583,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1603.63,False,WATERBODY,SMALL_WATERWAY
+way/206040376,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1604.66,False,WATERBODY,WATERBODY
+way/206176887,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1613.06,False,WATERBODY,SMALL_WATERWAY
+way/205833269,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1624.02,False,WATERBODY,SMALL_WATERWAY
+way/206177046,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1626.99,False,WATERBODY,SMALL_WATERWAY
+way/206041035,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1631.11,False,WATERBODY,WATERBODY
+way/1364594229,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1636.57,False,WATERBODY,SMALL_WATERWAY
+way/206019204,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1645.79,False,WATERBODY,SMALL_WATERWAY
+way/205857197,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1653.2,False,WATERBODY,SMALL_WATERWAY
+way/205857131,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1656.65,False,WATERBODY,SMALL_WATERWAY
+way/1364594228,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1659.66,False,WATERBODY,SMALL_WATERWAY
+way/206020919,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1661.3,False,WATERBODY,WATERBODY
+way/205857069,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1665.4,False,WATERBODY,SMALL_WATERWAY
+way/206177061,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1667.14,False,WATERBODY,SMALL_WATERWAY
+way/206019219,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1667.5,False,WATERBODY,SMALL_WATERWAY
+way/206020832,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1669.17,False,WATERBODY,SMALL_WATERWAY
+way/206030171,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1671.89,False,WATERBODY,SMALL_WATERWAY
+way/206020836,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1677.27,False,WATERBODY,SMALL_WATERWAY
+way/206020833,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1682.69,False,WATERBODY,SMALL_WATERWAY
+way/206020815,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1685.71,False,WATERBODY,SMALL_WATERWAY
+way/205833273,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1702.01,False,WATERBODY,SMALL_WATERWAY
+way/206177750,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1702.5,False,WATERBODY,WATERBODY
+way/205857088,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1707.08,False,WATERBODY,SMALL_WATERWAY
+way/1332905697,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1717.1,False,WATERBODY,SMALL_WATERWAY
+way/205833271,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1718.03,False,WATERBODY,SMALL_WATERWAY
+way/1565051582,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1723.08,False,WATERBODY,SMALL_WATERWAY
+way/205857110,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1726.2,False,WATERBODY,SMALL_WATERWAY
+way/205833282,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1727.19,False,WATERBODY,SMALL_WATERWAY
+way/205833289,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1727.71,False,WATERBODY,SMALL_WATERWAY
+way/206040234,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1729.62,False,WATERBODY,SMALL_WATERWAY
+way/206019173,way,,,water,reservoir,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0"", ""water"": ""reservoir""}",4,1731.06,False,WATERBODY,WATERBODY
+way/206007654,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1736.72,False,WATERBODY,SMALL_WATERWAY
+way/206040054,way,Big Creek,stream,,,,,,,LineString,"{""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1739.89,False,WATERBODY,SMALL_WATERWAY
+way/105519127,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",4,1746.15,False,WATERBODY,WATERBODY
+way/206177063,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1751.08,False,WATERBODY,SMALL_WATERWAY
+way/206040299,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1753.52,False,WATERBODY,SMALL_WATERWAY
+way/206177810,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1775.15,False,WATERBODY,WATERBODY
+way/206019224,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1775.53,False,WATERBODY,SMALL_WATERWAY
+way/1444622170,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1781.63,False,WATERBODY,SMALL_WATERWAY
+way/206019215,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1788.41,False,WATERBODY,SMALL_WATERWAY
+way/206040052,way,Big Creek,stream,,,,,,,LineString,"{""layer"": ""-1"", ""name"": ""Big Creek"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1795.18,False,WATERBODY,SMALL_WATERWAY
+way/205857195,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1815.78,False,WATERBODY,SMALL_WATERWAY
+way/206040215,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1820.71,False,WATERBODY,SMALL_WATERWAY
+way/206019218,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1825.71,False,WATERBODY,SMALL_WATERWAY
+way/205857060,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1829.09,False,WATERBODY,SMALL_WATERWAY
+way/206030130,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1833.57,False,WATERBODY,SMALL_WATERWAY
+way/206041038,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1836.43,False,WATERBODY,WATERBODY
+way/206040241,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1837.49,False,WATERBODY,SMALL_WATERWAY
+way/205856973,way,Turkey Creek,stream,,,,no,,,LineString,"{""boat"": ""no"", ""name"": ""Turkey Creek"", ""waterway"": ""stream""}",4,1838.17,False,WATERBODY,SMALL_WATERWAY
+way/205857027,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1841.04,False,WATERBODY,SMALL_WATERWAY
+way/1546047725,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1842.87,False,WATERBODY,SMALL_WATERWAY
+way/206041036,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1846.89,False,WATERBODY,WATERBODY
+way/205858606,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1849.37,False,WATERBODY,WATERBODY
+way/206007575,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1855.04,False,WATERBODY,SMALL_WATERWAY
+way/206176948,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1858.01,False,WATERBODY,SMALL_WATERWAY
+way/205857162,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1864.13,False,WATERBODY,SMALL_WATERWAY
+way/205857024,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1871.2,False,WATERBODY,SMALL_WATERWAY
+way/1202244807,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,1883.63,False,WATERBODY,WATERBODY
+way/205857153,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1884.63,False,WATERBODY,SMALL_WATERWAY
+way/1364594222,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",4,1884.73,False,WATERBODY,WATERBODY
+way/206040203,way,,stream,,,,,,,LineString,"{""intermittent"": ""yes"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1887.44,False,WATERBODY,SMALL_WATERWAY
+way/1444394988,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",4,1889.69,False,WATERBODY,SMALL_WATERWAY
+way/205857068,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1890.32,False,WATERBODY,SMALL_WATERWAY
+way/206040354,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-10.0""}",4,1891.5,False,WATERBODY,WATERBODY
+way/206020811,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1892.52,False,WATERBODY,SMALL_WATERWAY
+way/206020817,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1892.66,False,WATERBODY,SMALL_WATERWAY
+way/1444394987,way,,stream,,,,,,,LineString,"{""waterway"": ""stream""}",4,1894.69,False,WATERBODY,SMALL_WATERWAY
+way/206019170,way,,,,,reservoir,,,,Polygon,"{""landuse"": ""reservoir"", ""note"": ""underground reservoir"", ""source"": ""NRCan-CanVec-10.0""}",4,1900.59,False,WATERBODY,WATERBODY
+way/205857127,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1900.66,False,WATERBODY,SMALL_WATERWAY
+way/206040287,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1915.08,False,WATERBODY,SMALL_WATERWAY
+way/206040239,way,,stream,,,,,,,LineString,"{""layer"": ""-1"", ""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1915.19,False,WATERBODY,SMALL_WATERWAY
+way/1442707564,way,,,water,basin,,,,,Polygon,"{""intermittent"": ""yes"", ""natural"": ""water"", ""water"": ""basin""}",4,1933.23,False,WATERBODY,WATERBODY
+way/126258854,way,,,water,,,,,,Polygon,"{""natural"": ""water"", ""source"": ""NRCan-CanVec-7.0""}",4,1956.13,False,WATERBODY,WATERBODY
+way/206030177,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1959.72,False,WATERBODY,SMALL_WATERWAY
+way/206007622,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1969.73,False,WATERBODY,SMALL_WATERWAY
+way/206012229,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1976.9,False,WATERBODY,SMALL_WATERWAY
+way/206012223,way,,stream,,,,,,,LineString,"{""source"": ""NRCan-CanVec-10.0"", ""waterway"": ""stream""}",4,1976.9,False,WATERBODY,SMALL_WATERWAY
+way/1227905774,way,,,water,,,,,,Polygon,"{""golf"": ""lateral_water_hazard"", ""natural"": ""water""}",4,1986.61,False,WATERBODY,WATERBODY
+way/721768325,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",4,1990.13,False,WATERBODY,WATERBODY

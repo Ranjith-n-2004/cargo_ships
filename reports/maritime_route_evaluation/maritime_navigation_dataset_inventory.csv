@@ -1,0 +1,5 @@
+File,Extension,Size_MB,Path
+maritime_ports.parquet,.parquet,0.55,D:\Cargo_ships\data\processed\ports\processed\maritime_ports.parquet
+provisional_port_inventory.parquet,.parquet,0.64,D:\Cargo_ships\data\processed\ports\processed\provisional_port_inventory.parquet
+waterborne_ports.parquet,.parquet,0.62,D:\Cargo_ships\data\processed\ports\waterborne_ports.parquet
+ne_10m_coastline.shp,.shp,6.49,D:\Cargo_ships\data\raw\geographic\natural_earth\coastline\ne_10m_coastline.shp

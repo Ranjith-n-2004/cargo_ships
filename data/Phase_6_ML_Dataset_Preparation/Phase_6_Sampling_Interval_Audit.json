@@ -1,0 +1,23 @@
+[
+    {
+        "Dataset":"CPS_Poseidon",
+        "index_type":"numeric",
+        "minimum":0.0,
+        "maximum":105421.0,
+        "median_difference":1.0
+    },
+    {
+        "Dataset":"CPS_Triton",
+        "index_type":"numeric",
+        "minimum":0.0,
+        "maximum":25346.0,
+        "median_difference":1.0
+    },
+    {
+        "Dataset":"OSS_Ceto",
+        "index_type":"numeric",
+        "minimum":0.0,
+        "maximum":43204.0,
+        "median_difference":1.0
+    }
+]

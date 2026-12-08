@@ -1,0 +1,4 @@
+Dataset,Total_Records,Valid_Timestep_Records,Invalid_Timestep_Records,Duplicate_Timestep_Records,Unique_Valid_Timesteps,Missing_Timestep_Count,Chronological_Order_Preserved,Strictly_Increasing_Timesteps,Minimum_Timestep,Maximum_Timestep
+CPS_Poseidon,105422,105422,0,0,105422,0,True,True,0,105421
+CPS_Triton,25351,25347,4,0,25347,0,True,True,0,25346
+OSS_Ceto,43213,43205,8,0,43205,0,True,True,0,43204

@@ -1,0 +1,6 @@
+Segment_Number,OSM_ID,OSM_Name,Waterway,Natural,Water,Boat,Motorboat,Access,Distance_to_Intersection_m,Direct_Geometric_Intersection,Tags_JSON
+1,way/44468612,,canal,,,,,,0.0,True,"{""source"": ""Yahoo"", ""waterway"": ""canal""}"
+1,way/157092283,Black River,river,,,,,,0.0,True,"{""canoe"": ""yes"", ""name"": ""Black River"", ""oneway:canoe"": ""no"", ""source"": ""bing"", ""tidal"": ""no"", ""waterway"": ""river""}"
+1,way/314693685,Saint Clair River,river,,,,,,0.0,True,"{""canoe"": ""discouraged"", ""intermittent"": ""no"", ""name"": ""Saint Clair River"", ""tidal"": ""no"", ""waterway"": ""river"", ""wikidata"": ""Q1054325"", ""wikipedia"": ""en:St. Clair River""}"
+1,way/947073129,North Channel,river,,,,,,0.0,True,"{""canoe"": ""yes"", ""intermittent"": ""no"", ""name"": ""North Channel"", ""tidal"": ""no"", ""waterway"": ""river""}"
+1,way/1316739028,Chenail Ecarté (The Snye),river,,,,,,0.0,True,"{""alt_name"": ""The Snye"", ""name"": ""Chenail Ecarté (The Snye)"", ""waterway"": ""river""}"

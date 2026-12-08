@@ -1,0 +1,4 @@
+Route_A,Route_B,Route_A_Length_km,Route_B_Length_km,Exact_Same_Geometry,Exact_Reversed_Geometry,Hausdorff_Distance_m,Minimum_Endpoint_Distance_m,Geometry_Comparison
+ROUTE_00020,ROUTE_00059,1.8465,1.8465,True,True,0.0,0.0,EXACT_DUPLICATE
+ROUTE_00041,ROUTE_00046,5.3444,5.3444,True,True,0.0,0.0,EXACT_DUPLICATE
+ROUTE_00050,ROUTE_00107,631.8091,631.8091,True,True,0.0,0.0,EXACT_DUPLICATE

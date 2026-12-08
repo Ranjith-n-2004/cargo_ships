@@ -1,0 +1,8 @@
+Metric,Value
+Accepted AIS transitions,502
+Unique directed routes,114
+Unique graph ports,47
+Routes with reverse counterpart,74
+Repeated multi-vessel routes,12
+Repeated routes,23
+Limited-observation routes,79

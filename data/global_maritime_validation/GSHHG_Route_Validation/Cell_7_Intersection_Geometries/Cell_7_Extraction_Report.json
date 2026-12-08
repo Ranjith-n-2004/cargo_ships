@@ -1,0 +1,11 @@
+{
+    "total_flagged_routes": 52,
+    "matched_route_geometries": 52,
+    "successfully_processed": 52,
+    "failed_routes": 0,
+    "routes_with_extracted_intersections": 52,
+    "routes_without_extracted_intersections": 0,
+    "intersection_features": 52,
+    "crs": "EPSG:4326",
+    "interpretation": "Extracted geometries represent intersections between candidate route lines and GSHHG land polygons. They require geographic review and do not independently establish vessel navigability."
+}

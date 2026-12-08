@@ -1,0 +1,13 @@
+{
+    "collection_date": "2026-12-07 23:44:59",
+    "selected_source": "UN_OCHA_SECONDARY_SEAPORT_INDEX",
+    "source_status": {
+        "NGA": "FAILED",
+        "NGA_ERROR": "HTTPSConnectionPool(host='vcps.nga.mil', port=443): Max retries exceeded with url: /nauticalpubs-feature/rest/services/WPI/World_Port_Index_Viewer/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='vcps.nga.mil', port=443) at 0x19cb8bbfa90>, 'Connection to vcps.nga.mil timed out. (connect timeout=15)'))",
+        "UN_OCHA": "SUCCESS"
+    },
+    "record_count": 3689,
+    "identified_records": 3689,
+    "data_directory": "D:\\Cargo_ships\\data\\global_maritime_validation\\NGA_World_Port_Index",
+    "note": "Secondary source records must not be represented as authoritative NGA records."
+}

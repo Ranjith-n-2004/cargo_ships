@@ -1,0 +1,8 @@
+Metric,Value
+Input endpoint events,28623
+Consolidated port visits,4662
+Candidate transitions,1644
+Accepted transitions,502
+Rejected transitions,1142
+Unique vessels in accepted transitions,249
+Unique accepted OD pairs,114

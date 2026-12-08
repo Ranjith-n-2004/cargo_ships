@@ -1,0 +1,56 @@
+{
+    "target": "Consumer_Total_MomentaryFuel",
+    "target_unit": "kg/s",
+    "feature_count": 28,
+    "features": [
+        "Consumer_Total_ShaftPower",
+        "Environment_SeaFloorDepth",
+        "Ship_Bearing",
+        "Ship_SpeedOverGround",
+        "Weather_DiffuseRadiation",
+        "Weather_DirectNormalIrradiance",
+        "Weather_DirectRadiation",
+        "Weather_OceanCurrentDirection",
+        "Weather_OceanCurrentVelocity",
+        "Weather_Precipitation",
+        "Weather_RelativeHumidity2M",
+        "Weather_ShortwaveRadiation",
+        "Weather_SunshineDuration",
+        "Weather_SurfacePressure",
+        "Weather_SwellWaveDirection",
+        "Weather_SwellWaveHeight",
+        "Weather_SwellWavePeriod",
+        "Weather_Temperature2M",
+        "Weather_WaveDirection",
+        "Weather_WaveHeight",
+        "Weather_WavePeriod",
+        "Weather_WeatherCode",
+        "Weather_WindDirection10M",
+        "Weather_WindGusts10M",
+        "Weather_WindSpeed10M",
+        "Weather_WindWaveDirection",
+        "Weather_WindWaveHeight",
+        "Weather_WindWavePeriod"
+    ],
+    "xgboost": {
+        "imputation": false,
+        "scaling": false,
+        "native_missing_values_preserved": true
+    },
+    "mlp": {
+        "imputation": "Median",
+        "scaling": "StandardScaler",
+        "target_scaling": "StandardScaler",
+        "preprocessing_fit_partition": "Training only"
+    },
+    "training_records": 121730,
+    "validation_records": 26085,
+    "testing_records": 26087,
+    "infinite_values": {
+        "Train": 0,
+        "Validation": 0,
+        "Test": 0
+    },
+    "all_missing_training_features": [],
+    "status": "PREPROCESSING_COMPLETED"
+}

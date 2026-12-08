@@ -1,0 +1,3 @@
+Dataset,Original_Row_Position,Original_Index_Value,Numeric_Index_Value,Target_Value,Index_Valid,Missing_Common_Feature_Count,Available_Common_Feature_Count,Feature_Completeness_Class,Consumer_Total_ShaftPower,Ship_SpeedOverGround
+CPS_Triton,25350,,,0.0,False,27,1,PARTIALLY_MISSING,0.0,
+OSS_Ceto,43212,,,0.0,False,27,1,PARTIALLY_MISSING,0.0,

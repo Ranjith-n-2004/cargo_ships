@@ -1,0 +1,7 @@
+Route_ID,Child_Level,Parent_Level,Local_Child_Features,Parent_ID_Matches_Global,Containment_Validated
+ROUTE_00050,2,1,2,2,False
+ROUTE_00050,3,2,19,19,False
+ROUTE_00050,4,3,3,3,False
+ROUTE_00107,2,1,2,2,False
+ROUTE_00107,3,2,19,19,False
+ROUTE_00107,4,3,3,3,False

@@ -1,0 +1,9 @@
+Metric,Value
+Total directed routes,114.0
+Mean geodesic distance (NM),387.81812372801664
+Median geodesic distance (NM),161.80912143337952
+Maximum geodesic distance (NM),2331.597334154375
+Mean preliminary duration (hours),64.66252465204626
+Median preliminary duration (hours),52.246105284456576
+Valid duration estimates,114.0
+Invalid duration estimates,0.0

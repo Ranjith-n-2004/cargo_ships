@@ -1,0 +1,85 @@
+{
+    "Audit": "Phase 6 Cell 25 - Zero-Target and Invalid-Index Reconciliation",
+    "Common_Feature_Count": 28,
+    "Original_Datasets_Modified": false,
+    "Records_Deleted": false,
+    "Dataset_Summaries": [
+        {
+            "Dataset": "CPS_Poseidon",
+            "Total_Records": 105422,
+            "Raw_Zero_Target_Records": 27,
+            "Zero_Target_Valid_Index": 27,
+            "Zero_Target_Invalid_Index": 0,
+            "Raw_Positive_Target_Records": 105395,
+            "Positive_Target_Valid_Index": 105395,
+            "Positive_Target_Invalid_Index": 0,
+            "Zero_Target_All_28_Features_Missing": 0,
+            "Zero_Target_Partial_Feature_Missing": 27,
+            "Zero_Target_All_28_Features_Complete": 0,
+            "Positive_Target_All_28_Features_Missing": 0
+        },
+        {
+            "Dataset": "CPS_Triton",
+            "Total_Records": 25351,
+            "Raw_Zero_Target_Records": 20,
+            "Zero_Target_Valid_Index": 19,
+            "Zero_Target_Invalid_Index": 1,
+            "Raw_Positive_Target_Records": 25331,
+            "Positive_Target_Valid_Index": 25328,
+            "Positive_Target_Invalid_Index": 3,
+            "Zero_Target_All_28_Features_Missing": 0,
+            "Zero_Target_Partial_Feature_Missing": 11,
+            "Zero_Target_All_28_Features_Complete": 9,
+            "Positive_Target_All_28_Features_Missing": 0
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Total_Records": 43213,
+            "Raw_Zero_Target_Records": 27,
+            "Zero_Target_Valid_Index": 26,
+            "Zero_Target_Invalid_Index": 1,
+            "Raw_Positive_Target_Records": 43186,
+            "Positive_Target_Valid_Index": 43179,
+            "Positive_Target_Invalid_Index": 7,
+            "Zero_Target_All_28_Features_Missing": 0,
+            "Zero_Target_Partial_Feature_Missing": 9,
+            "Zero_Target_All_28_Features_Complete": 18,
+            "Positive_Target_All_28_Features_Missing": 0
+        }
+    ],
+    "Invalid_Index_Zero_Target_Records": [
+        {
+            "Dataset": "CPS_Triton",
+            "Original_Row_Position": 25350,
+            "Original_Index_Value": NaN,
+            "Numeric_Index_Value": NaN,
+            "Target_Value": 0.0,
+            "Index_Valid": false,
+            "Missing_Common_Feature_Count": 27,
+            "Available_Common_Feature_Count": 1,
+            "Feature_Completeness_Class": "PARTIALLY_MISSING",
+            "Consumer_Total_ShaftPower": 0.0,
+            "Ship_SpeedOverGround": NaN
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Original_Row_Position": 43212,
+            "Original_Index_Value": NaN,
+            "Numeric_Index_Value": NaN,
+            "Target_Value": 0.0,
+            "Index_Valid": false,
+            "Missing_Common_Feature_Count": 27,
+            "Available_Common_Feature_Count": 1,
+            "Feature_Completeness_Class": "PARTIALLY_MISSING",
+            "Consumer_Total_ShaftPower": 0.0,
+            "Ship_SpeedOverGround": NaN
+        }
+    ],
+    "Interpretation": [
+        "Raw zero-target counts include records with invalid indices.",
+        "Temporal analyses exclude records without valid indices.",
+        "Feature completeness is assessed across the 28 common features.",
+        "Zero-target records are not automatically treated as errors.",
+        "No imputation or record deletion was performed."
+    ]
+}

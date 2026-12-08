@@ -1,0 +1,15 @@
+{
+    "Fuel_Consumption": "FuelRate_kg_per_second * Duration_seconds",
+    "Fuel_Cost": "(Fuel_kg / 1000) * Fuel_Price_per_Tonne",
+    "CO2": "Fuel_kg * Emission_Factor",
+    "CO2_Scope": "Tank-to-Wake",
+    "Emission_Factors": {
+        "HFO": 3.114,
+        "VLSFO": 3.114,
+        "MGO": 3.206,
+        "MDO": 3.206
+    },
+    "Calculation_Functions_Validated": true,
+    "Actual_Route_Prediction_Performed": false,
+    "Reason": "Route fuel model inputs and navigable duration are incomplete"
+}

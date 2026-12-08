@@ -1,0 +1,112 @@
+{
+    "cell": 26,
+    "routes_tested": 2,
+    "total_intersection_segments": 8,
+    "route_summary": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Route_Length_km": 631.809125,
+            "Intersection_Components": 4,
+            "Total_Land_Overlap_km": 101.634301,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Route_Length_km": 631.809125,
+            "Intersection_Components": 4,
+            "Total_Land_Overlap_km": 101.634301,
+            "Navigability_Confirmed": false
+        }
+    ],
+    "segment_records": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Segment_Number": 1,
+            "Intersection_Length_km": 54.613171,
+            "Start_Longitude": -82.41967339540543,
+            "Start_Latitude": 43.01816163077523,
+            "End_Longitude": -82.61000221070032,
+            "End_Latitude": 42.57332836721511,
+            "Coordinate_Count": 4,
+            "Coordinates": "[[-82.4196734, 43.0181616], [-82.428223, 43.002304], [-82.498535, 42.633105], [-82.6100022, 42.5733284]]"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Segment_Number": 2,
+            "Intersection_Length_km": 2.993117,
+            "Start_Longitude": -82.617756437945,
+            "Start_Latitude": 42.56917,
+            "End_Longitude": -82.64725964631899,
+            "End_Latitude": 42.55334828487976,
+            "Coordinate_Count": 2,
+            "Coordinates": "[[-82.6177564, 42.56917], [-82.6472596, 42.5533483]]"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Segment_Number": 3,
+            "Intersection_Length_km": 13.957985,
+            "Start_Longitude": -82.88008053309697,
+            "Start_Latitude": 42.42849319461472,
+            "End_Longitude": -83.00962840728958,
+            "End_Latitude": 42.35088621632996,
+            "Coordinate_Count": 3,
+            "Coordinates": "[[-82.8800805, 42.4284932], [-83.006103, 42.360911], [-83.0096284, 42.3508862]]"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Segment_Number": 4,
+            "Intersection_Length_km": 30.070028,
+            "Start_Longitude": -83.0210110347804,
+            "Start_Latitude": 42.3185187850464,
+            "End_Longitude": -83.1131148154776,
+            "End_Latitude": 42.056614159328156,
+            "Coordinate_Count": 2,
+            "Coordinates": "[[-83.021011, 42.3185188], [-83.1131148, 42.0566142]]"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Segment_Number": 1,
+            "Intersection_Length_km": 30.070028,
+            "Start_Longitude": -83.1131148154776,
+            "Start_Latitude": 42.056614159328156,
+            "End_Longitude": -83.0210110347804,
+            "End_Latitude": 42.3185187850464,
+            "Coordinate_Count": 2,
+            "Coordinates": "[[-83.1131148, 42.0566142], [-83.021011, 42.3185188]]"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Segment_Number": 2,
+            "Intersection_Length_km": 13.957985,
+            "Start_Longitude": -83.00962840728958,
+            "Start_Latitude": 42.35088621632996,
+            "End_Longitude": -82.88008053309697,
+            "End_Latitude": 42.42849319461472,
+            "Coordinate_Count": 3,
+            "Coordinates": "[[-83.0096284, 42.3508862], [-83.006103, 42.360911], [-82.8800805, 42.4284932]]"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Segment_Number": 3,
+            "Intersection_Length_km": 2.993117,
+            "Start_Longitude": -82.64725964631899,
+            "Start_Latitude": 42.55334828487976,
+            "End_Longitude": -82.617756437945,
+            "End_Latitude": 42.56917,
+            "Coordinate_Count": 2,
+            "Coordinates": "[[-82.6472596, 42.5533483], [-82.6177564, 42.56917]]"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Segment_Number": 4,
+            "Intersection_Length_km": 54.613171,
+            "Start_Longitude": -82.61000221070032,
+            "Start_Latitude": 42.57332836721511,
+            "End_Longitude": -82.41967339540543,
+            "End_Latitude": 43.01816163077523,
+            "Coordinate_Count": 4,
+            "Coordinates": "[[-82.6100022, 42.5733284], [-82.498535, 42.633105], [-82.428223, 43.002304], [-82.4196734, 43.0181616]]"
+        }
+    ],
+    "interpretation": "Extracted geometries represent intersections with the constructed nested GSHHG land mask. They do not independently establish grounding, navigability, or charted channel boundaries."
+}

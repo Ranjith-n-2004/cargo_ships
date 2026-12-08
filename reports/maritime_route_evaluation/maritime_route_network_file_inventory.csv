@@ -1,0 +1,7 @@
+File,Exists,Rows,Columns
+green_fleet_route_network.parquet,True,114,73
+green_fleet_optimization_candidates.parquet,True,5,73
+ais_maritime_route_feasibility.parquet,True,114,62
+ais_candidate_maritime_routes.parquet,True,15,62
+ais_validated_directed_route_graph_edges.parquet,True,114,32
+ais_route_land_crossing_audit.parquet,True,114,15

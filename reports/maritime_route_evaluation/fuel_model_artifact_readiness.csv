@@ -1,0 +1,4 @@
+Vessel_Model,Selected_Model,Model_Exists,Imputer_Path,Imputer_Exists
+POSEIDON,D:\Cargo_ships\notebooks\models\fuel_prediction\xgboost\xgboost_poseidon_baseline.json,True,D:\Cargo_ships\notebooks\models\preprocessing\poseidon_median_imputer.joblib,True
+TRITON,D:\Cargo_ships\notebooks\models\fuel_prediction\qpso\xgboost_triton_qpso.json,True,D:\Cargo_ships\notebooks\models\preprocessing\triton_median_imputer.joblib,True
+CETO,D:\Cargo_ships\notebooks\models\fuel_prediction\qpso\xgboost_ceto_qpso.json,True,D:\Cargo_ships\notebooks\models\preprocessing\ceto_median_imputer.joblib,True

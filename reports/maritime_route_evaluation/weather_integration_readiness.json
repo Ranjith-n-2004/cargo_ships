@@ -1,0 +1,13 @@
+{
+    "Historical_Endpoint_Weather": "AVAILABLE",
+    "Wave_Conditions": "AVAILABLE",
+    "Wind_Wave_Conditions": "AVAILABLE",
+    "Swell_Conditions": "AVAILABLE",
+    "Origin_Destination_Comparison": "AVAILABLE",
+    "Route_Intermediate_Weather": "NOT_AVAILABLE",
+    "Continuous_Voyage_Weather": "NOT_AVAILABLE",
+    "Atmospheric_Wind_Data": "NOT_AVAILABLE_FROM_CURRENT_MARINE_DATASET",
+    "Ocean_Current_Data": "NOT_AVAILABLE_FROM_CURRENT_MARINE_DATASET",
+    "Future_Weather_Forecast": "NOT_VALIDATED",
+    "Fuel_Model_Weather_Alignment": "NOT_ESTABLISHED"
+}

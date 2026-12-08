@@ -1,0 +1,8 @@
+Weather_Category,Variables,Available
+Wave,"Height, direction, period",True
+Wind waves,"Height, direction, period",True
+Swell,"Height, direction, period",True
+Atmospheric wind,"Wind speed, direction, gusts",False
+Ocean currents,Current velocity and direction,False
+Temperature and pressure,Air/sea temperature and pressure,False
+Precipitation,Rainfall and precipitation,False

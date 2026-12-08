@@ -1,0 +1,11 @@
+{
+    "original_records": 3689,
+    "original_valid_geometry_coordinates": 1051,
+    "additional_coordinates_recovered": 2635,
+    "invalid_or_unresolved_records": 3,
+    "final_valid_coordinates": 3686,
+    "final_coordinate_coverage_percent": 99.92,
+    "output_csv": "D:\\Cargo_ships\\data\\global_maritime_validation\\NGA_World_Port_Index\\Global_Port_Index_Enhanced.csv",
+    "output_geojson": "D:\\Cargo_ships\\data\\global_maritime_validation\\NGA_World_Port_Index\\Global_Port_Index_Enhanced.geojson",
+    "coordinate_method": "Existing geometry coordinates preferred; missing coordinates reconstructed from degrees, minutes and hemisphere attributes."
+}

@@ -1,0 +1,10 @@
+Vessel,Dataset_Type,Explicit_Time_Columns,Explicit_Spatial_Columns,Index_Name,Index_Type
+POSEIDON,QC,,,None,RangeIndex
+POSEIDON,CURRENT,,,None,RangeIndex
+POSEIDON,FORECAST,,,None,RangeIndex
+TRITON,QC,,,None,RangeIndex
+TRITON,CURRENT,,,None,RangeIndex
+TRITON,FORECAST,,,None,RangeIndex
+CETO,QC,,,None,RangeIndex
+CETO,CURRENT,,,None,RangeIndex
+CETO,FORECAST,,,None,RangeIndex

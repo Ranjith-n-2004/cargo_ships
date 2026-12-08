@@ -10,3 +10,5 @@ __pycache__/
 /data/sample/
 /results/
 /AISVesselTracks2025.gpkg
+/data/global_maritime_validation/GSHHG/GSHHS_shp/f/GSHHS_f_L1.shp
+/data/global_maritime_validation/GSHHG/gshhg-shp-2.3.7.zip

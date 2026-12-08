@@ -1,0 +1,8 @@
+Fuel_Model_Feature_Family,Marine_API_Coverage
+Wind speed and direction,Partial: wind-wave direction only
+Wind gusts,Unavailable
+Wave height and period,Available
+Swell height and period,Available
+Ocean current,Unavailable
+Temperature and pressure,Unavailable
+Humidity and precipitation,Unavailable

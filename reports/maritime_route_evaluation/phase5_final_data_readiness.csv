@@ -1,0 +1,21 @@
+Component,Evidence,Status
+AIS route network,114 network records,AVAILABLE
+Optimization candidate routes,5 candidate routes,AVAILABLE
+Final route selection,5 assessed routes,COMPLETED
+Fully navigable selected routes,0,NOT_ESTABLISHED
+Historical marine weather,720 observations across candidate routes,AVAILABLE
+Selected route weather profile,9 variables,COMPLETED
+Continuous route weather,Not available,NOT_AVAILABLE
+Validated forecast integration,Not established,NOT_AVAILABLE
+POSEIDON XGBoost model,Selected model artifact exists,AVAILABLE
+TRITON XGBoost model,Selected model artifact exists,AVAILABLE
+CETO XGBoost model,Selected model artifact exists,AVAILABLE
+Route-specific fuel prediction,Required features incomplete,NOT_READY
+Fuel expenditure,Requires fuel estimate and fuel price,NOT_READY
+Tank-to-Wake CO2,Emission factors and calculation method established,METHOD_AVAILABLE_DATA_PENDING
+QIEA,Approved architecture,IMPLEMENTATION_PENDING
+Multi-objective QPSO,Approved architecture,IMPLEMENTATION_PENDING
+NSGA-II benchmark,Approved benchmark,IMPLEMENTATION_PENDING
+GA benchmark,Approved benchmark,IMPLEMENTATION_PENDING
+PSO benchmark,Approved benchmark,IMPLEMENTATION_PENDING
+Real voyage optimization,No route has all required objective inputs,NOT_READY

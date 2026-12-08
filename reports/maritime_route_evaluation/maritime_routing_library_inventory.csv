@@ -1,0 +1,12 @@
+Library,Installed
+geopandas,True
+shapely,True
+pyproj,True
+networkx,True
+scipy,True
+xarray,False
+rasterio,False
+osmnx,False
+geopy,False
+searoute,False
+pysearoute,False

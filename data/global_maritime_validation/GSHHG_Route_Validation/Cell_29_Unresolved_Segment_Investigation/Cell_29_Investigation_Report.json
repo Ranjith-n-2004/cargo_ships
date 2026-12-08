@@ -1,0 +1,35 @@
+{
+    "cell": 29,
+    "segments_investigated": [
+        2,
+        3,
+        4
+    ],
+    "summary": [
+        {
+            "Segment_Number": 2,
+            "Total_Features": 81,
+            "Direct_Intersections": 0,
+            "Major_Waterway_Features": 17,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Nearest_Feature_Distance_m": 82.72
+        },
+        {
+            "Segment_Number": 3,
+            "Total_Features": 40,
+            "Direct_Intersections": 0,
+            "Major_Waterway_Features": 3,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Nearest_Feature_Distance_m": 659.61
+        },
+        {
+            "Segment_Number": 4,
+            "Total_Features": 384,
+            "Direct_Intersections": 9,
+            "Major_Waterway_Features": 2,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Nearest_Feature_Distance_m": 0.0
+        }
+    ],
+    "interpretation": "This is a proximity and feature-tag investigation. It does not independently prove navigability."
+}

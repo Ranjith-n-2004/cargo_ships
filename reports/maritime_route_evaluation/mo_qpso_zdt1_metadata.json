@@ -1,0 +1,20 @@
+{
+    "Algorithm": "Multi-objective QPSO",
+    "Benchmark": "ZDT1",
+    "Particles": 60,
+    "Dimensions": 10,
+    "Iterations": 150,
+    "Archive_Size": 100,
+    "F1_Valid_Range": [
+        0,
+        1
+    ],
+    "F2_Valid_Range": [
+        0,
+        10
+    ],
+    "Dominated_Archive_Solutions": 0,
+    "Mean_Theoretical_Front_Deviation": 0.00873238983591626,
+    "Validation_Status": "PASSED",
+    "Real_Maritime_Optimization": false
+}

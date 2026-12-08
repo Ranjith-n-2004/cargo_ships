@@ -1,0 +1,12 @@
+Artifact,File,Exists,Size_KB
+AIS route readiness,phase5_final_data_readiness.csv,True,1.25
+Provisional route evaluation,final_provisional_route_evaluation.csv,True,1.14
+Candidate route selection,final_candidate_route_selection.csv,True,0.94
+Weather impact assessment,route_00057_weather_impact_assessment.csv,True,0.34
+Fuel-cost-CO2 framework,co2_emission_factors_reference.csv,True,0.15
+QIEA convergence,qiea_onemax_convergence.csv,True,0.81
+QIEA solution,qiea_onemax_solution.json,True,0.59
+Multi-objective QPSO Pareto,mo_qpso_zdt1_pareto_front.csv,True,3.86
+Multi-objective QPSO convergence,mo_qpso_zdt1_convergence.csv,True,10.49
+Algorithm comparison,multiobjective_algorithm_comparison.csv,True,0.37
+Algorithm Pareto solutions,multiobjective_algorithm_pareto_solutions.csv,True,19.87

@@ -1,0 +1,20 @@
+{
+    "target_routes": 10,
+    "target_route_ids": [
+        "ROUTE_00003",
+        "ROUTE_00012",
+        "ROUTE_00020",
+        "ROUTE_00028",
+        "ROUTE_00038",
+        "ROUTE_00041",
+        "ROUTE_00046",
+        "ROUTE_00050",
+        "ROUTE_00059",
+        "ROUTE_00107"
+    ],
+    "nearby_osm_feature_records_within_5km": 649,
+    "target_intersection_geometries": 10,
+    "target_osm_corridor_features": 11717,
+    "distance_threshold_m": 5000,
+    "interpretation": "These routes require visual and geographic investigation. OSM proximity does not prove route connectivity, canal navigability, water depth, vessel suitability, or safe access."
+}

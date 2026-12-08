@@ -1,0 +1,13 @@
+{
+    "Input_File": "D:\\Cargo_ships\\reports\\maritime_route_evaluation\\ais_route_distance_duration_estimates.parquet",
+    "Input_Route_Count": 114,
+    "Generated_Geometries": 114,
+    "Failed_Geometries": 0,
+    "Total_GeoJSON_Features": 114,
+    "Geometry_Source": "SeaRoute",
+    "Geometry_Type": "LineString",
+    "Navigability_Confirmed": false,
+    "Elapsed_Seconds": 0.1,
+    "GeoJSON_Output": "D:\\Cargo_ships\\data\\global_maritime_validation\\Candidate_Route_Geometries\\AIS_Candidate_SeaRoute_Geometries.geojson",
+    "Summary_Output": "D:\\Cargo_ships\\data\\global_maritime_validation\\Candidate_Route_Geometries\\AIS_Candidate_SeaRoute_Geometry_Summary.csv"
+}

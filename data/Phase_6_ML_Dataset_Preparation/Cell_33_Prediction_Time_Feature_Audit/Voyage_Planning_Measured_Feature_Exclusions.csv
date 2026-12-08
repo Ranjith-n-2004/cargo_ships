@@ -1,0 +1,2 @@
+Feature,Feature_Type,Operational_Model,Voyage_Planning_Model,Availability_Requirement,Leakage_Risk,Verification_Status
+Consumer_Total_ShaftPower,Measured_Vessel_Operating_State,CONDITIONAL_INCLUDE,EXCLUDE_MEASURED_VALUE,"Measured shaft power must be available at prediction time. For planning, use a separately estimated shaft-power input.",HIGH,PREDICTION_TIME_CHECK_REQUIRED

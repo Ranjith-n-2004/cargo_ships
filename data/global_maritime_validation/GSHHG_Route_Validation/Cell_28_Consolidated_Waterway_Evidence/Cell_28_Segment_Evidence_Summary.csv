@@ -1,0 +1,5 @@
+Segment_Number,Total_Features_Within_2km,Direct_Intersections,Major_Waterway_Features,Direct_Major_Waterway_Intersections,Named_Features,Explicit_Boat_Access_Features,Explicit_Boat_Prohibition_Features,Features_Within_100m,Features_Within_500m,Features_Within_1000m,Minimum_Feature_Distance_m
+1,620,29,61,5,72,0,0,52,182,307,0.0
+2,81,0,17,0,10,0,0,1,14,26,82.72
+3,40,0,3,0,12,0,0,0,0,10,659.61
+4,384,9,2,0,17,0,5,28,85,180,0.0

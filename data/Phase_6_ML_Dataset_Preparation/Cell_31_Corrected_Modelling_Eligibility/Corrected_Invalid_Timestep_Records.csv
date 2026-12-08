@@ -1,0 +1,13 @@
+Dataset,Original_Row_Position,Original_Timestep,Fuel_Target,Timestep_Valid,Target_Valid_Nonnegative,Positive_Fuel_Target,Available_Feature_Count,Missing_Feature_Count,Has_At_Least_One_Feature,Has_All_28_Features,Scenario_1_Positive_Any_Feature,Scenario_2_Nonnegative_Any_Feature,Scenario_3_Positive_All_28_Features,Scenario_4_Nonnegative_All_28_Features,Eligibility_Status
+CPS_Triton,25347,,0.19323147583007808,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+CPS_Triton,25348,,0.1912576700846354,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+CPS_Triton,25349,,0.19212338935004344,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+CPS_Triton,25350,,0.0,False,True,False,1,27,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43205,,0.20047612847222218,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43206,,0.20723063151041665,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43207,,0.2136535915798611,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43208,,0.23562426757812502,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43209,,0.20531640625000003,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43210,,0.21121698676215284,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43211,,0.22935240342881935,False,True,True,4,24,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP
+OSS_Ceto,43212,,0.0,False,True,False,1,27,True,False,False,False,False,False,EXCLUDED_INVALID_TIMESTEP

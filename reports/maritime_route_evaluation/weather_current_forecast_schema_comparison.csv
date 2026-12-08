@@ -1,0 +1,4 @@
+Vessel,QC_Columns,Current_Columns,Forecast_Columns,QC_Current_Intersection,QC_Forecast_Intersection,Current_Forecast_Intersection,Current_Only_Columns,Forecast_Only_Columns
+POSEIDON,65,65,65,65,65,65,,
+TRITON,62,62,62,62,62,62,,
+CETO,46,46,46,46,46,46,,

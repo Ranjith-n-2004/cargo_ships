@@ -1,0 +1,3 @@
+Dataset,Full_Path,Rows,Columns,Memory_MB
+Ceto_current.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Ceto_current.parquet,43212,46,15.495
+Ceto_forecast.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Ceto_forecast.parquet,43205,46,15.493

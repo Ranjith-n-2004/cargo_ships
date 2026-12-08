@@ -1,0 +1,3 @@
+Route_ID,Start_Displacement_Without_Append_km,Start_Displacement_With_Append_km,End_Displacement_Without_Append_km,End_Displacement_With_Append_km,Append_Changes_Start,Append_Changes_End
+ROUTE_00050,56.5592,0.0,3.7026,0.0,True,True
+ROUTE_00107,3.7026,0.0,56.5592,0.0,True,True

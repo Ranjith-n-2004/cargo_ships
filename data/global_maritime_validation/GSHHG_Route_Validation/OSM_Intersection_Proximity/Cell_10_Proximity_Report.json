@@ -1,0 +1,13 @@
+{
+    "intersection_geometries_processed": 52,
+    "flagged_routes_in_original_audit": 52,
+    "routes_with_proximity_results": 52,
+    "routes_without_extracted_intersection_geometry": 0,
+    "osm_feature_distance_records": 24575,
+    "distance_thresholds_m": [
+        250,
+        1000,
+        5000
+    ],
+    "interpretation": "Proximity indicates geographic closeness only. It does not establish that the route follows a canal, that the canal is connected to the route, or that a cargo vessel can navigate it."
+}

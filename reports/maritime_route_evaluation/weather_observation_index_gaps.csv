@@ -1,0 +1,4 @@
+Vessel,Observation_Count,Consecutive_Index_Gaps,Missing_Index_Count,Minimum_Index_Step,Maximum_Index_Step
+POSEIDON,105422,0,0,1.0,1.0
+TRITON,25347,0,0,1.0,1.0
+CETO,43205,0,0,1.0,1.0

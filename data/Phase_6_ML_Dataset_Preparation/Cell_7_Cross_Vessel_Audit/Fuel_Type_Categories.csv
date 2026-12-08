@@ -1,0 +1,17 @@
+Dataset,Fuel_Type_Column,Category_Count,Categories
+CPS_Poseidon,Consumer_Boiler1_FuelType,2,"DM, RM 380"
+CPS_Poseidon,Consumer_Boiler2_FuelType,2,"DM, RM 380"
+CPS_Poseidon,Consumer_GeneratorEngine1_FuelType,3,"RM 380, DM, RM 180"
+CPS_Poseidon,Consumer_GeneratorEngine2_FuelType,3,"RM 380, DM, RM 180"
+CPS_Poseidon,Consumer_GeneratorEngine3_FuelType,3,"RM 380, DM, RM 180"
+CPS_Poseidon,Consumer_GeneratorEngine4_FuelType,3,"RM 380, DM, RM 180"
+CPS_Poseidon,Consumer_GeneratorEngine5_FuelType,3,"RM 380, DM, RM 180"
+CPS_Triton,Consumer_Boiler_FuelType,1,HVO 30
+CPS_Triton,Consumer_GeneratorEngine1_FuelType,1,HVO 30
+CPS_Triton,Consumer_GeneratorEngine2_FuelType,1,HVO 30
+CPS_Triton,Consumer_MainEnginePort_FuelType,1,HVO 30
+CPS_Triton,Consumer_MainEngineStarboard_FuelType,1,HVO 30
+OSS_Ceto,Consumer_DeckSupply_FuelType,1,DM
+OSS_Ceto,Consumer_EngineRoom1_FuelType,1,DM
+OSS_Ceto,Consumer_EngineRoom2_FuelType,1,DM
+OSS_Ceto,Consumer_Incinerator_FuelType,1,DM

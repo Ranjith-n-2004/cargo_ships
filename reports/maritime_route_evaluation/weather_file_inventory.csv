@@ -1,0 +1,17 @@
+File_Name,Extension,File_Path,Size_MB
+Ceto_current.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Ceto_current.parquet,4.660162925720215
+Ceto_forecast.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Ceto_forecast.parquet,4.659641265869141
+Poseidon_current.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Poseidon_current.parquet,14.763777732849121
+Poseidon_forecast.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Poseidon_forecast.parquet,14.763777732849121
+Triton_current.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Triton_current.parquet,4.251276016235352
+Triton_forecast.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\Triton_forecast.parquet,4.250979423522949
+Ceto_weather_code_qc.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\Ceto_weather_code_qc.parquet,4.003767013549805
+Poseidon_weather_code_qc.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\Poseidon_weather_code_qc.parquet,12.872292518615723
+Triton_weather_code_qc.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\Triton_weather_code_qc.parquet,3.5951900482177734
+weather_code_correction_audit.csv,.csv,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\weather_code_correction_audit.csv,4.263297080993652
+weather_code_correction_summary.csv,.csv,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\weather_code_correction_summary.csv,0.000301361083984375
+Ceto_weather_qc.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\Ceto_weather_qc.parquet,4.005890846252441
+Poseidon_weather_qc.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\Poseidon_weather_qc.parquet,12.881719589233398
+Triton_weather_qc.parquet,.parquet,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\Triton_weather_qc.parquet,3.5981454849243164
+weather_correction_audit.csv,.csv,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\weather_correction_audit.csv,0.23441696166992188
+weather_correction_summary.csv,.csv,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\weather_correction_summary.csv,0.00032329559326171875

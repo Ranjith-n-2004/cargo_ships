@@ -1,0 +1,94 @@
+{
+    "cell": 19,
+    "title": "SeaRoute Port-Snapping Behaviour Investigation",
+    "searoute_version": "1.6.2",
+    "function_signature": "(origin, destination, units='km', speed_knot=24, append_orig_dest=False, restrictions=['northwest'], include_ports=False, port_params={}, M: searoute.classes.marnet.Marnet = None, P: searoute.classes.ports.Ports = None, return_passages: bool = False, algorithm=None, backend='networkx')",
+    "routes_tested": [
+        "ROUTE_00050",
+        "ROUTE_00107"
+    ],
+    "results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin_Port": "Calcite",
+            "Destination_Port": "Cleveland",
+            "Append_Orig_Dest": false,
+            "Geometry_Coordinate_Count": 9,
+            "Geometry_Start_Longitude": -83.898468,
+            "Geometry_Start_Latitude": 45.902433,
+            "Geometry_End_Longitude": -81.701202,
+            "Geometry_End_Latitude": 41.520917,
+            "Start_Displacement_km": 56.5592,
+            "End_Displacement_km": 3.7026,
+            "SeaRoute_Reported_Length_km": 631.5706624092854,
+            "Status": "SUCCESS"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin_Port": "Calcite",
+            "Destination_Port": "Cleveland",
+            "Append_Orig_Dest": true,
+            "Geometry_Coordinate_Count": 11,
+            "Geometry_Start_Longitude": -83.783333,
+            "Geometry_Start_Latitude": 45.4,
+            "Geometry_End_Longitude": -81.666667,
+            "Geometry_End_Latitude": 41.5,
+            "Start_Displacement_km": 0.0,
+            "End_Displacement_km": 0.0,
+            "SeaRoute_Reported_Length_km": 691.849436924544,
+            "Status": "SUCCESS"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin_Port": "Cleveland",
+            "Destination_Port": "Calcite",
+            "Append_Orig_Dest": false,
+            "Geometry_Coordinate_Count": 9,
+            "Geometry_Start_Longitude": -81.701202,
+            "Geometry_Start_Latitude": 41.520917,
+            "Geometry_End_Longitude": -83.898468,
+            "Geometry_End_Latitude": 45.902433,
+            "Start_Displacement_km": 3.7026,
+            "End_Displacement_km": 56.5592,
+            "SeaRoute_Reported_Length_km": 631.5706624092854,
+            "Status": "SUCCESS"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin_Port": "Cleveland",
+            "Destination_Port": "Calcite",
+            "Append_Orig_Dest": true,
+            "Geometry_Coordinate_Count": 11,
+            "Geometry_Start_Longitude": -81.666667,
+            "Geometry_Start_Latitude": 41.5,
+            "Geometry_End_Longitude": -83.783333,
+            "Geometry_End_Latitude": 45.4,
+            "Start_Displacement_km": 0.0,
+            "End_Displacement_km": 0.0,
+            "SeaRoute_Reported_Length_km": 691.8494369245441,
+            "Status": "SUCCESS"
+        }
+    ],
+    "append_parameter_comparison": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Start_Displacement_Without_Append_km": 56.5592,
+            "Start_Displacement_With_Append_km": 0.0,
+            "End_Displacement_Without_Append_km": 3.7026,
+            "End_Displacement_With_Append_km": 0.0,
+            "Append_Changes_Start": true,
+            "Append_Changes_End": true
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Start_Displacement_Without_Append_km": 3.7026,
+            "Start_Displacement_With_Append_km": 0.0,
+            "End_Displacement_Without_Append_km": 56.5592,
+            "End_Displacement_With_Append_km": 0.0,
+            "Append_Changes_Start": true,
+            "Append_Changes_End": true
+        }
+    ],
+    "navigability_confirmed": false,
+    "interpretation_limit": "Endpoint displacement measures the difference between the supplied port coordinate and the generated route endpoint. It does not independently establish the correctness of the underlying maritime network or port accessibility."
+}

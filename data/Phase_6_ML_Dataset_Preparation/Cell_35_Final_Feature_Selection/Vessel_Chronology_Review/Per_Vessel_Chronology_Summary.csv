@@ -1,0 +1,4 @@
+Vessel,Record_Count,Valid_Timestep_Count,Missing_Timestep_Count,Unique_Timesteps,Duplicate_Timestep_Rows,Minimum_Timestep,Maximum_Timestep,Chronology_Split_Ready
+CPS_Poseidon,105395,105395,0,105395,0,0.0,105421.0,True
+CPS_Triton,25328,25328,0,25328,0,0.0,25346.0,True
+OSS_Ceto,43179,43179,0,43179,0,0.0,43204.0,True

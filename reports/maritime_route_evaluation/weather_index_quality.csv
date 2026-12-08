@@ -1,0 +1,4 @@
+Vessel,Weather_Rows,Valid_Indices,Missing_Indices,Invalid_Indices,Unique_Indices
+POSEIDON,105422,105422,0,0,105422
+TRITON,25351,25347,4,0,25347
+CETO,43213,43205,8,0,43205

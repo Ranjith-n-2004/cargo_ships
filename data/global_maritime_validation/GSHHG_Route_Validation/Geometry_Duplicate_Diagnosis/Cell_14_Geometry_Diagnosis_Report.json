@@ -1,0 +1,142 @@
+{
+    "cell": 14,
+    "title": "Duplicate and Short-Route Geometry Diagnosis",
+    "created_at": "2026-12-08T08:47:06.075915",
+    "routes_examined": 6,
+    "pairs_examined": 3,
+    "method": [
+        "Geodesic route length calculation",
+        "Endpoint coordinate comparison",
+        "Exact geometry equality",
+        "Exact reversed geometry equality",
+        "Projected Hausdorff distance comparison"
+    ],
+    "individual_route_results": [
+        {
+            "Route_ID": "ROUTE_00020",
+            "Geometry_Type": "LineString",
+            "Coordinate_Count": 2,
+            "Route_Length_km": 1.8465,
+            "GSHHG_Overlap_km": 1.8465,
+            "Overlap_Percentage": 100.0,
+            "Start_Longitude": -80.133333,
+            "Start_Latitude": 26.116667,
+            "End_Longitude": -80.133333,
+            "End_Latitude": 26.1,
+            "Bounds": "(-80.133333, 26.1, -80.133333, 26.116667)",
+            "Overlap_Length_Ratio": 1.0,
+            "Diagnostic_Flag": "SHORT_ROUTE_REQUIRES_ENDPOINT_REVIEW"
+        },
+        {
+            "Route_ID": "ROUTE_00059",
+            "Geometry_Type": "LineString",
+            "Coordinate_Count": 2,
+            "Route_Length_km": 1.8465,
+            "GSHHG_Overlap_km": 1.8465,
+            "Overlap_Percentage": 100.0,
+            "Start_Longitude": -80.133333,
+            "Start_Latitude": 26.1,
+            "End_Longitude": -80.133333,
+            "End_Latitude": 26.116667,
+            "Bounds": "(-80.133333, 26.1, -80.133333, 26.116667)",
+            "Overlap_Length_Ratio": 1.0,
+            "Diagnostic_Flag": "SHORT_ROUTE_REQUIRES_ENDPOINT_REVIEW"
+        },
+        {
+            "Route_ID": "ROUTE_00041",
+            "Geometry_Type": "LineString",
+            "Coordinate_Count": 2,
+            "Route_Length_km": 5.3444,
+            "GSHHG_Overlap_km": 2.3461,
+            "Overlap_Percentage": 43.8976,
+            "Start_Longitude": -80.183333,
+            "Start_Latitude": 25.766667,
+            "End_Longitude": -80.133333,
+            "End_Latitude": 25.783333,
+            "Bounds": "(-80.183333, 25.766667, -80.133333, 25.783333)",
+            "Overlap_Length_Ratio": 0.43898286056432895,
+            "Diagnostic_Flag": "STANDARD_GEOMETRY_REVIEW"
+        },
+        {
+            "Route_ID": "ROUTE_00046",
+            "Geometry_Type": "LineString",
+            "Coordinate_Count": 2,
+            "Route_Length_km": 5.3444,
+            "GSHHG_Overlap_km": 2.3461,
+            "Overlap_Percentage": 43.8976,
+            "Start_Longitude": -80.133333,
+            "Start_Latitude": 25.783333,
+            "End_Longitude": -80.183333,
+            "End_Latitude": 25.766667,
+            "Bounds": "(-80.183333, 25.766667, -80.133333, 25.783333)",
+            "Overlap_Length_Ratio": 0.43898286056432895,
+            "Diagnostic_Flag": "STANDARD_GEOMETRY_REVIEW"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Geometry_Type": "LineString",
+            "Coordinate_Count": 9,
+            "Route_Length_km": 631.8091,
+            "GSHHG_Overlap_km": 631.8091,
+            "Overlap_Percentage": 100.0,
+            "Start_Longitude": -83.898468,
+            "Start_Latitude": 45.902433,
+            "End_Longitude": -81.701202,
+            "End_Latitude": 41.520917,
+            "Bounds": "(-83.898468, 41.520917, -81.701202, 45.902433)",
+            "Overlap_Length_Ratio": 1.0,
+            "Diagnostic_Flag": "STANDARD_GEOMETRY_REVIEW"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Geometry_Type": "LineString",
+            "Coordinate_Count": 9,
+            "Route_Length_km": 631.8091,
+            "GSHHG_Overlap_km": 631.8091,
+            "Overlap_Percentage": 100.0,
+            "Start_Longitude": -81.701202,
+            "Start_Latitude": 41.520917,
+            "End_Longitude": -83.898468,
+            "End_Latitude": 45.902433,
+            "Bounds": "(-83.898468, 41.520917, -81.701202, 45.902433)",
+            "Overlap_Length_Ratio": 1.0,
+            "Diagnostic_Flag": "STANDARD_GEOMETRY_REVIEW"
+        }
+    ],
+    "pairwise_comparisons": [
+        {
+            "Route_A": "ROUTE_00020",
+            "Route_B": "ROUTE_00059",
+            "Route_A_Length_km": 1.8465,
+            "Route_B_Length_km": 1.8465,
+            "Exact_Same_Geometry": true,
+            "Exact_Reversed_Geometry": true,
+            "Hausdorff_Distance_m": 0.0,
+            "Minimum_Endpoint_Distance_m": 0.0,
+            "Geometry_Comparison": "EXACT_DUPLICATE"
+        },
+        {
+            "Route_A": "ROUTE_00041",
+            "Route_B": "ROUTE_00046",
+            "Route_A_Length_km": 5.3444,
+            "Route_B_Length_km": 5.3444,
+            "Exact_Same_Geometry": true,
+            "Exact_Reversed_Geometry": true,
+            "Hausdorff_Distance_m": 0.0,
+            "Minimum_Endpoint_Distance_m": 0.0,
+            "Geometry_Comparison": "EXACT_DUPLICATE"
+        },
+        {
+            "Route_A": "ROUTE_00050",
+            "Route_B": "ROUTE_00107",
+            "Route_A_Length_km": 631.8091,
+            "Route_B_Length_km": 631.8091,
+            "Exact_Same_Geometry": true,
+            "Exact_Reversed_Geometry": true,
+            "Hausdorff_Distance_m": 0.0,
+            "Minimum_Endpoint_Distance_m": 0.0,
+            "Geometry_Comparison": "EXACT_DUPLICATE"
+        }
+    ],
+    "navigability_confirmed": false
+}

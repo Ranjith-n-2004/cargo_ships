@@ -1,0 +1,4 @@
+Segment_Number,Total_Features_Within_2km,Major_Waterways,Small_Waterways,Waterbodies,Reservoirs,Direct_Intersections,Direct_Major_Waterway_Intersections,Nearest_Feature_Distance_m
+2,81,17,4,60,0,0,0,82.72
+3,40,3,8,29,0,0,0,659.61
+4,384,2,298,84,0,9,0,0.0

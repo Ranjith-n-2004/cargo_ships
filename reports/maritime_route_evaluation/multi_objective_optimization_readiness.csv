@@ -1,0 +1,6 @@
+Route_ID,Origin,Destination,AIS_Transition_Count,Route_Selection_Decision,Navigability_Ready,Fuel_Objective_Ready,CO2_Objective_Ready,Cost_Objective_Ready,Travel_Time_Objective_Ready,Objectives_Ready_Count,Optimization_Eligible
+ROUTE_00032,Port Laudania,Port Everglades,21,REJECT_LAND_INTERSECTION,False,False,False,False,False,0,False
+ROUTE_00041,Miami River,Miami Beach,19,REJECT_ZERO_DISTANCE_GRAPH_PATH,False,False,False,False,False,0,False
+ROUTE_00046,Miami Beach,Miami River,17,REJECT_ZERO_DISTANCE_GRAPH_PATH,False,False,False,False,False,0,False
+ROUTE_00057,Port Everglades,Nassau,4,PROVISIONAL_PORT_ACCESS_UNRESOLVED,False,False,False,False,False,0,False
+ROUTE_00061,Port Everglades,Port Laudania,15,REJECT_LAND_INTERSECTION,False,False,False,False,False,0,False

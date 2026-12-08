@@ -1,0 +1,8 @@
+{
+    "Network_File": "d:\\Cargo_ships\\myenv\\Lib\\site-packages\\searoute\\data\\marnet_searoute.geojson",
+    "Node_Count": 9726,
+    "Edge_Count": 15959,
+    "Connected_Components": 1,
+    "Largest_Component": 9726,
+    "Valid_Coordinate_Nodes": 9719
+}

@@ -1,0 +1,180 @@
+{
+    "common_feature_count": 28,
+    "datasets_processed": [
+        "CPS_Poseidon",
+        "CPS_Triton",
+        "OSS_Ceto"
+    ],
+    "record_class_summary": [
+        {
+            "Dataset": "CPS_Poseidon",
+            "Record_Class": "ZERO_TARGET_VALID_INDEX",
+            "Record_Count": 27,
+            "Mean_Available_Features": 1.0,
+            "Median_Available_Features": 1.0,
+            "Minimum_Available_Features": 1.0,
+            "Maximum_Available_Features": 1.0,
+            "Records_With_At_Least_One_Feature": 27,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "CPS_Poseidon",
+            "Record_Class": "ZERO_TARGET_INVALID_INDEX",
+            "Record_Count": 0,
+            "Mean_Available_Features": NaN,
+            "Median_Available_Features": NaN,
+            "Minimum_Available_Features": NaN,
+            "Maximum_Available_Features": NaN,
+            "Records_With_At_Least_One_Feature": 0,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "CPS_Poseidon",
+            "Record_Class": "POSITIVE_TARGET_VALID_INDEX",
+            "Record_Count": 105395,
+            "Mean_Available_Features": 27.896380283694672,
+            "Median_Available_Features": 28.0,
+            "Minimum_Available_Features": 4.0,
+            "Maximum_Available_Features": 28.0,
+            "Records_With_At_Least_One_Feature": 105395,
+            "Records_With_All_28_Features": 102508
+        },
+        {
+            "Dataset": "CPS_Poseidon",
+            "Record_Class": "POSITIVE_TARGET_INVALID_INDEX",
+            "Record_Count": 0,
+            "Mean_Available_Features": NaN,
+            "Median_Available_Features": NaN,
+            "Minimum_Available_Features": NaN,
+            "Maximum_Available_Features": NaN,
+            "Records_With_At_Least_One_Feature": 0,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "CPS_Poseidon",
+            "Record_Class": "INVALID_OR_MISSING_TARGET",
+            "Record_Count": 0,
+            "Mean_Available_Features": NaN,
+            "Median_Available_Features": NaN,
+            "Minimum_Available_Features": NaN,
+            "Maximum_Available_Features": NaN,
+            "Records_With_At_Least_One_Feature": 0,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "CPS_Triton",
+            "Record_Class": "ZERO_TARGET_VALID_INDEX",
+            "Record_Count": 19,
+            "Mean_Available_Features": 21.473684210526315,
+            "Median_Available_Features": 27.0,
+            "Minimum_Available_Features": 1.0,
+            "Maximum_Available_Features": 28.0,
+            "Records_With_At_Least_One_Feature": 19,
+            "Records_With_All_28_Features": 9
+        },
+        {
+            "Dataset": "CPS_Triton",
+            "Record_Class": "ZERO_TARGET_INVALID_INDEX",
+            "Record_Count": 1,
+            "Mean_Available_Features": 1.0,
+            "Median_Available_Features": 1.0,
+            "Minimum_Available_Features": 1.0,
+            "Maximum_Available_Features": 1.0,
+            "Records_With_At_Least_One_Feature": 1,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "CPS_Triton",
+            "Record_Class": "POSITIVE_TARGET_VALID_INDEX",
+            "Record_Count": 25328,
+            "Mean_Available_Features": 27.970230574857865,
+            "Median_Available_Features": 28.0,
+            "Minimum_Available_Features": 4.0,
+            "Maximum_Available_Features": 28.0,
+            "Records_With_At_Least_One_Feature": 25328,
+            "Records_With_All_28_Features": 25264
+        },
+        {
+            "Dataset": "CPS_Triton",
+            "Record_Class": "POSITIVE_TARGET_INVALID_INDEX",
+            "Record_Count": 3,
+            "Mean_Available_Features": 4.0,
+            "Median_Available_Features": 4.0,
+            "Minimum_Available_Features": 4.0,
+            "Maximum_Available_Features": 4.0,
+            "Records_With_At_Least_One_Feature": 3,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "CPS_Triton",
+            "Record_Class": "INVALID_OR_MISSING_TARGET",
+            "Record_Count": 0,
+            "Mean_Available_Features": NaN,
+            "Median_Available_Features": NaN,
+            "Minimum_Available_Features": NaN,
+            "Maximum_Available_Features": NaN,
+            "Records_With_At_Least_One_Feature": 0,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Record_Class": "ZERO_TARGET_VALID_INDEX",
+            "Record_Count": 26,
+            "Mean_Available_Features": 19.692307692307693,
+            "Median_Available_Features": 28.0,
+            "Minimum_Available_Features": 1.0,
+            "Maximum_Available_Features": 28.0,
+            "Records_With_At_Least_One_Feature": 26,
+            "Records_With_All_28_Features": 18
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Record_Class": "ZERO_TARGET_INVALID_INDEX",
+            "Record_Count": 1,
+            "Mean_Available_Features": 1.0,
+            "Median_Available_Features": 1.0,
+            "Minimum_Available_Features": 1.0,
+            "Maximum_Available_Features": 1.0,
+            "Records_With_At_Least_One_Feature": 1,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Record_Class": "POSITIVE_TARGET_VALID_INDEX",
+            "Record_Count": 43179,
+            "Mean_Available_Features": 27.972926654160588,
+            "Median_Available_Features": 28.0,
+            "Minimum_Available_Features": 4.0,
+            "Maximum_Available_Features": 28.0,
+            "Records_With_At_Least_One_Feature": 43179,
+            "Records_With_All_28_Features": 43114
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Record_Class": "POSITIVE_TARGET_INVALID_INDEX",
+            "Record_Count": 7,
+            "Mean_Available_Features": 4.0,
+            "Median_Available_Features": 4.0,
+            "Minimum_Available_Features": 4.0,
+            "Maximum_Available_Features": 4.0,
+            "Records_With_At_Least_One_Feature": 7,
+            "Records_With_All_28_Features": 0
+        },
+        {
+            "Dataset": "OSS_Ceto",
+            "Record_Class": "INVALID_OR_MISSING_TARGET",
+            "Record_Count": 0,
+            "Mean_Available_Features": NaN,
+            "Median_Available_Features": NaN,
+            "Minimum_Available_Features": NaN,
+            "Maximum_Available_Features": NaN,
+            "Records_With_At_Least_One_Feature": 0,
+            "Records_With_All_28_Features": 0
+        }
+    ],
+    "processing_errors": [],
+    "source_data_modified": false,
+    "imputation_performed": false,
+    "records_deleted": false,
+    "eligibility_threshold_applied": false
+}

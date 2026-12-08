@@ -1,0 +1,16 @@
+{
+    "Phase": 5,
+    "Assessment_Date_UTC": "2026-12-07T17:21:23.713302+00:00",
+    "Route_Network_Status": "INTERMEDIATE_NETWORK_AVAILABLE",
+    "Fully_Navigable_Routes": 0,
+    "Historical_Weather_Status": "AVAILABLE",
+    "Continuous_Route_Weather_Status": "NOT_AVAILABLE",
+    "Fuel_Models_Status": "TRAINED_AND_SAVED",
+    "Route_Fuel_Prediction_Status": "NOT_READY",
+    "CO2_Method_Status": "ESTABLISHED",
+    "Real_Voyage_Optimization_Status": "NOT_READY",
+    "Optimization_Algorithms_Status": "IMPLEMENTATION_PENDING",
+    "Candidate_Route_Count": 5,
+    "Optimization_Eligible_Route_Count": 0,
+    "Overall_Status": "PROTOTYPE_DATA_READINESS_ASSESSED"
+}

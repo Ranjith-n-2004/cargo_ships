@@ -1,0 +1,10 @@
+Metric,Value
+Directed routes,114
+Unique graph ports,47
+Duplicate directed edges,0
+Self-loop edges,0
+Duplicate route IDs,0
+Distance-consistent edges,114
+Edges with reverse counterparts,74
+Weakly connected components,5
+Largest component port count,22

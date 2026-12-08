@@ -1,0 +1,24 @@
+{
+    "total_candidate_routes": 114,
+    "gshhg_routes_with_detected_overlap": 52,
+    "routes_without_detected_overlap": 62,
+    "consolidated_classification_distribution": {
+        "NO_DETECTED_GSHHG_LAND_OVERLAP": 62,
+        "LAND_OVERLAP_OSM_EVIDENCE_UNAVAILABLE": 32,
+        "LAND_OVERLAP_NO_NEARBY_RELEVANT_OSM_FEATURE": 9,
+        "CANAL_EVIDENCE_NEAR_LAND_INTERSECTION": 5,
+        "POTENTIAL_HARBOUR_CONTEXT_WITHIN_1KM": 3,
+        "HARBOUR_OR_CHANNEL_EVIDENCE_NEAR_INTERSECTION": 2,
+        "LAND_OVERLAP_REQUIRES_MANUAL_INVESTIGATION": 1
+    },
+    "investigation_priority_distribution": {
+        "NO_DETECTED_OVERLAP": 62,
+        "DATA_COMPLETENESS_REVIEW": 25,
+        "CRITICAL": 11,
+        "LAND_INTERSECTION_REVIEW": 10,
+        "MEDIUM_WATERWAY_REVIEW": 3,
+        "HIGH_WATERWAY_REVIEW": 3
+    },
+    "navigability_confirmed": 0,
+    "interpretation": "This classification combines GSHHG land intersections and OSM feature proximity. Nearby OSM features are investigation evidence only. No route is declared navigable from these datasets."
+}

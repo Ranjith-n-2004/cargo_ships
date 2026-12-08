@@ -1,0 +1,3 @@
+Route_ID,Origin,Destination,Route_Length_KM,Line_Intersects_Land,Line_Within_Land,Land_Intersection_Length_KM
+ROUTE_00032,Port Laudania,Port Everglades,5.784993027888601,True,True,5.784993027888601
+ROUTE_00061,Port Everglades,Port Laudania,5.784993027888601,True,True,5.784993027888601

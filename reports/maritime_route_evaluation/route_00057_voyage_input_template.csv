@@ -1,0 +1,2 @@
+Route_ID,Origin,Destination,Graph_Path_Distance_KM,Validated_Navigable_Distance_KM,Vessel_Model,Planned_Speed_Knots,Draft_Fore_M,Draft_Aft_M,Cargo_Load_Tonnes,Fuel_Type,Fuel_Price_Per_Tonne,Departure_Time_UTC,Arrival_Deadline_UTC,Operational_Input_Status,Route_Validation_Status
+ROUTE_00057,Port Everglades,Nassau,327.9637446021309,,,,,,,,,,,PENDING,PROVISIONAL

@@ -1,0 +1,33 @@
+{
+    "Algorithm": "Quantum-Inspired Evolutionary Algorithm",
+    "Benchmark": "OneMax",
+    "Population_Size": 20,
+    "Dimensions": 20,
+    "Iterations": 50,
+    "Best_Fitness": 20,
+    "Maximum_Fitness": 20,
+    "Best_Solution": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+    ],
+    "Validation_Status": "OPTIMAL_BENCHMARK_SOLUTION_FOUND",
+    "Maritime_Fleet_Optimization_Performed": false
+}

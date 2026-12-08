@@ -1,0 +1,26 @@
+{
+    "Route_ID": "ROUTE_00057",
+    "Assessment_Date_UTC": "2026-12-07T17:22:56.001228+00:00",
+    "Historical_Observations": 144,
+    "Weather_Variables": [
+        "wave_height",
+        "wind_wave_height",
+        "swell_wave_height",
+        "wave_period",
+        "wind_wave_period",
+        "swell_wave_period"
+    ],
+    "Mean_Wave_Height_M": 0.35083333333333333,
+    "Maximum_Wave_Height_M": 0.82,
+    "Historical_Max_Wave_Category": "LOW",
+    "Screening_Thresholds": {
+        "LOW": "Below 1 m",
+        "MODERATE": "1 m to below 2 m",
+        "ELEVATED": "2 m to below 3 m",
+        "HIGH": "3 m or greater"
+    },
+    "Thresholds_Are_Official_Safety_Limits": false,
+    "Continuous_Route_Weather": false,
+    "Forecast_Validated": false,
+    "Navigation_Safety_Approved": false
+}

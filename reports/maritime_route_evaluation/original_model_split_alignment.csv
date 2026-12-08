@@ -1,0 +1,4 @@
+Vessel,Train_Rows,Validation_Rows,Test_Rows,Combined_Unique_Indices,Weather_Unique_Indices,Missing_Weather_Indices,Extra_Model_Indices,Train_Validation_Overlap,Train_Test_Overlap,Validation_Test_Overlap,Exact_Weather_Coverage
+POSEIDON,73795,15813,15814,105422,105422,0,0,0,0,0,True
+TRITON,17745,3803,3803,25347,25347,0,0,0,0,0,True
+CETO,30249,6482,6482,43205,43205,0,0,0,0,0,True

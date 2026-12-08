@@ -1,0 +1,4 @@
+Vessel,Train_Max_Index,Validation_Min_Index,Validation_Max_Index,Test_Min_Index,Train_Before_Validation,Validation_Before_Test
+POSEIDON,73794.0,73795.0,89607.0,89608.0,True,True
+TRITON,17744.0,17745.0,21547.0,21548.0,True,True
+CETO,30248.0,30249.0,36730.0,36731.0,True,True

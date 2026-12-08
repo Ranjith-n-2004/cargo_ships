@@ -1,0 +1,11 @@
+File_Number,File_Name,Extension,Size_MB,Full_Path
+1,ais_track_endpoints.parquet,.parquet,154.9,D:\Cargo_ships\data\processed\ais\deduplicated\ais_track_endpoints.parquet
+2,combined_ais_deduplicated.parquet,.parquet,2616.21,D:\Cargo_ships\data\processed\ais\deduplicated\combined_ais_deduplicated.parquet
+3,ais_layer_summary.csv,.csv,0.0,D:\Cargo_ships\data\processed\ais\metadata\ais_layer_summary.csv
+4,ais_cleaning_test.parquet,.parquet,3.95,D:\Cargo_ships\data\processed\ais\validation_test\ais_cleaning_test.parquet
+5,candidate_route_endpoint_weather_features.parquet,.parquet,0.02,D:\Cargo_ships\data\processed\marine_weather\candidate_route_endpoint_weather_features.parquet
+6,candidate_route_weather_comparison.parquet,.parquet,0.01,D:\Cargo_ships\data\processed\marine_weather\candidate_route_weather_comparison.parquet
+7,candidate_routes_historical_marine_weather.parquet,.parquet,0.02,D:\Cargo_ships\data\processed\marine_weather\candidate_routes_historical_marine_weather.parquet
+8,route_00057_endpoint_weather.parquet,.parquet,0.02,D:\Cargo_ships\data\processed\marine_weather\route_00057_endpoint_weather.parquet
+9,route_00057_weather_comparison.parquet,.parquet,0.01,D:\Cargo_ships\data\processed\marine_weather\route_00057_weather_comparison.parquet
+10,maritime_ports.parquet,.parquet,0.55,D:\Cargo_ships\data\processed\ports\processed\maritime_ports.parquet

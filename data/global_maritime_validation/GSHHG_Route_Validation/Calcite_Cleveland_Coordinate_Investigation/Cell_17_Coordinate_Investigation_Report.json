@@ -1,0 +1,351 @@
+{
+    "cell": 17,
+    "title": "Calcite Cleveland Port Coordinate Investigation",
+    "created_at": "2026-12-08T08:49:03.514861",
+    "routes_investigated": [
+        "ROUTE_00050",
+        "ROUTE_00107"
+    ],
+    "ais_port_coordinates": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Port_ID": "PORT_007233",
+            "Port_Name": "Calcite",
+            "Country": "US",
+            "Longitude": -83.78333333333333,
+            "Latitude": 45.4,
+            "Role": "ORIGIN"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Port_ID": "PORT_011534",
+            "Port_Name": "Cleveland",
+            "Country": "US",
+            "Longitude": -81.66666666666667,
+            "Latitude": 41.5,
+            "Role": "DESTINATION"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Port_ID": "PORT_011534",
+            "Port_Name": "Cleveland",
+            "Country": "US",
+            "Longitude": -81.66666666666667,
+            "Latitude": 41.5,
+            "Role": "ORIGIN"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Port_ID": "PORT_007233",
+            "Port_Name": "Calcite",
+            "Country": "US",
+            "Longitude": -83.78333333333333,
+            "Latitude": 45.4,
+            "Role": "DESTINATION"
+        }
+    ],
+    "searoute_geometry_endpoints": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Coordinate_Count": 9,
+            "Start_Longitude": -83.898468,
+            "Start_Latitude": 45.902433,
+            "End_Longitude": -81.701202,
+            "End_Latitude": 41.520917
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Coordinate_Count": 9,
+            "Start_Longitude": -81.701202,
+            "Start_Latitude": 41.520917,
+            "End_Longitude": -83.898468,
+            "End_Latitude": 45.902433
+        }
+    ],
+    "endpoint_comparisons": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Comparison": "GENERATED_START_TO_AIS_ORIGIN",
+            "Generated_Longitude": -83.898468,
+            "Generated_Latitude": 45.902433,
+            "AIS_Longitude": -83.78333333333333,
+            "AIS_Latitude": 45.4,
+            "Distance_km": 56.5592
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Comparison": "GENERATED_START_TO_AIS_DESTINATION",
+            "Generated_Longitude": -83.898468,
+            "Generated_Latitude": 45.902433,
+            "AIS_Longitude": -81.66666666666667,
+            "AIS_Latitude": 41.5,
+            "Distance_km": 521.1133
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Comparison": "GENERATED_END_TO_AIS_ORIGIN",
+            "Generated_Longitude": -81.701202,
+            "Generated_Latitude": 41.520917,
+            "AIS_Longitude": -83.78333333333333,
+            "AIS_Latitude": 45.4,
+            "Distance_km": 462.6988
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Comparison": "GENERATED_END_TO_AIS_DESTINATION",
+            "Generated_Longitude": -81.701202,
+            "Generated_Latitude": 41.520917,
+            "AIS_Longitude": -81.66666666666667,
+            "AIS_Latitude": 41.5,
+            "Distance_km": 3.7026
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Comparison": "GENERATED_START_TO_AIS_ORIGIN",
+            "Generated_Longitude": -81.701202,
+            "Generated_Latitude": 41.520917,
+            "AIS_Longitude": -81.66666666666667,
+            "AIS_Latitude": 41.5,
+            "Distance_km": 3.7026
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Comparison": "GENERATED_START_TO_AIS_DESTINATION",
+            "Generated_Longitude": -81.701202,
+            "Generated_Latitude": 41.520917,
+            "AIS_Longitude": -83.78333333333333,
+            "AIS_Latitude": 45.4,
+            "Distance_km": 462.6988
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Comparison": "GENERATED_END_TO_AIS_ORIGIN",
+            "Generated_Longitude": -83.898468,
+            "Generated_Latitude": 45.902433,
+            "AIS_Longitude": -81.66666666666667,
+            "AIS_Latitude": 41.5,
+            "Distance_km": 521.1133
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Comparison": "GENERATED_END_TO_AIS_DESTINATION",
+            "Generated_Longitude": -83.898468,
+            "Generated_Latitude": 45.902433,
+            "AIS_Longitude": -83.78333333333333,
+            "AIS_Latitude": 45.4,
+            "Distance_km": 56.5592
+        }
+    ],
+    "nearest_ports": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_007233",
+            "Nearest_Port_Name": "Calcite",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -83.78333333333333,
+            "Nearest_Port_Latitude": 45.4,
+            "Distance_km": 56.55921124695396
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_009077",
+            "Nearest_Port_Name": "Sandusky, Erie",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -82.7,
+            "Nearest_Port_Latitude": 41.43333333333333,
+            "Distance_km": 505.8457345440179
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_011534",
+            "Nearest_Port_Name": "Cleveland",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -81.66666666666667,
+            "Nearest_Port_Latitude": 41.5,
+            "Distance_km": 521.1132913965754
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_005380",
+            "Nearest_Port_Name": "Newport News",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -76.41666666666667,
+            "Nearest_Port_Latitude": 36.96666666666667,
+            "Distance_km": 1171.7754644999984
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_004810",
+            "Nearest_Port_Name": "Camden",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -69.05,
+            "Nearest_Port_Latitude": 44.2,
+            "Distance_km": 1183.1192026496299
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_011534",
+            "Nearest_Port_Name": "Cleveland",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -81.66666666666667,
+            "Nearest_Port_Latitude": 41.5,
+            "Distance_km": 3.7025910932705535
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_009077",
+            "Nearest_Port_Name": "Sandusky, Erie",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -82.7,
+            "Nearest_Port_Latitude": 41.43333333333333,
+            "Distance_km": 83.98984322340567
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_007233",
+            "Nearest_Port_Name": "Calcite",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -83.78333333333333,
+            "Nearest_Port_Latitude": 45.4,
+            "Distance_km": 462.69878975449313
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_005380",
+            "Nearest_Port_Name": "Newport News",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -76.41666666666667,
+            "Nearest_Port_Latitude": 36.96666666666667,
+            "Distance_km": 680.7203435042563
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_004810",
+            "Nearest_Port_Name": "Camden",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -69.05,
+            "Nearest_Port_Latitude": 44.2,
+            "Distance_km": 1074.6445556724252
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_011534",
+            "Nearest_Port_Name": "Cleveland",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -81.66666666666667,
+            "Nearest_Port_Latitude": 41.5,
+            "Distance_km": 3.7025910932705535
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_009077",
+            "Nearest_Port_Name": "Sandusky, Erie",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -82.7,
+            "Nearest_Port_Latitude": 41.43333333333333,
+            "Distance_km": 83.98984322340567
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_007233",
+            "Nearest_Port_Name": "Calcite",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -83.78333333333333,
+            "Nearest_Port_Latitude": 45.4,
+            "Distance_km": 462.69878975449313
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_005380",
+            "Nearest_Port_Name": "Newport News",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -76.41666666666667,
+            "Nearest_Port_Latitude": 36.96666666666667,
+            "Distance_km": 680.7203435042563
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "START",
+            "Nearest_Port_ID": "PORT_004810",
+            "Nearest_Port_Name": "Camden",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -69.05,
+            "Nearest_Port_Latitude": 44.2,
+            "Distance_km": 1074.6445556724252
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_007233",
+            "Nearest_Port_Name": "Calcite",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -83.78333333333333,
+            "Nearest_Port_Latitude": 45.4,
+            "Distance_km": 56.55921124695396
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_009077",
+            "Nearest_Port_Name": "Sandusky, Erie",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -82.7,
+            "Nearest_Port_Latitude": 41.43333333333333,
+            "Distance_km": 505.8457345440179
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_011534",
+            "Nearest_Port_Name": "Cleveland",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -81.66666666666667,
+            "Nearest_Port_Latitude": 41.5,
+            "Distance_km": 521.1132913965754
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_005380",
+            "Nearest_Port_Name": "Newport News",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -76.41666666666667,
+            "Nearest_Port_Latitude": 36.96666666666667,
+            "Distance_km": 1171.7754644999984
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Generated_Endpoint": "END",
+            "Nearest_Port_ID": "PORT_004810",
+            "Nearest_Port_Name": "Camden",
+            "Nearest_Port_Country": "US",
+            "Nearest_Port_Longitude": -69.05,
+            "Nearest_Port_Latitude": 44.2,
+            "Distance_km": 1183.1192026496299
+        }
+    ],
+    "exact_same_geometry": true,
+    "exact_reverse_coordinate_sequence": true,
+    "navigability_confirmed": false,
+    "limitation": "Nearest ports are searched only within the existing 114-route AIS-derived port inventory. They are not an independent global port reference dataset.",
+    "outputs": {
+        "port_coordinates": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Calcite_Cleveland_Coordinate_Investigation\\Cell_17_AIS_Port_Coordinates.csv",
+        "geometry_vertices": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Calcite_Cleveland_Coordinate_Investigation\\Cell_17_SeaRoute_Geometry_Vertices.csv",
+        "endpoint_comparison": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Calcite_Cleveland_Coordinate_Investigation\\Cell_17_Endpoint_Coordinate_Comparison.csv",
+        "nearest_ports": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Calcite_Cleveland_Coordinate_Investigation\\Cell_17_Nearest_Port_Analysis.csv"
+    }
+}

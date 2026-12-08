@@ -1,0 +1,10 @@
+{
+    "Model": "XGBoost Baseline",
+    "Validation_MAE_kg_per_s": 0.03912790041307155,
+    "Validation_RMSE_kg_per_s": 0.07679564295915389,
+    "Validation_R2": 0.9806667926380825,
+    "Validation_WAPE_Percent": 6.091905864243921,
+    "Best_Iteration": 211,
+    "Best_Validation_Score": 0.0767956430515632,
+    "Training_Time_Seconds": 6.453784942626953
+}

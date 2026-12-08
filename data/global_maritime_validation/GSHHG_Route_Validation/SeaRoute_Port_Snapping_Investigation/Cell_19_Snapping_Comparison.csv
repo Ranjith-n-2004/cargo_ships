@@ -1,0 +1,5 @@
+Route_ID,Origin_Port,Destination_Port,Append_Orig_Dest,Geometry_Coordinate_Count,Geometry_Start_Longitude,Geometry_Start_Latitude,Geometry_End_Longitude,Geometry_End_Latitude,Start_Displacement_km,End_Displacement_km,SeaRoute_Reported_Length_km,Status
+ROUTE_00050,Calcite,Cleveland,False,9,-83.898468,45.902433,-81.701202,41.520917,56.5592,3.7026,631.5706624092854,SUCCESS
+ROUTE_00050,Calcite,Cleveland,True,11,-83.783333,45.4,-81.666667,41.5,0.0,0.0,691.849436924544,SUCCESS
+ROUTE_00107,Cleveland,Calcite,False,9,-81.701202,41.520917,-83.898468,45.902433,3.7026,56.5592,631.5706624092854,SUCCESS
+ROUTE_00107,Cleveland,Calcite,True,11,-81.666667,41.5,-83.783333,45.4,0.0,0.0,691.8494369245441,SUCCESS

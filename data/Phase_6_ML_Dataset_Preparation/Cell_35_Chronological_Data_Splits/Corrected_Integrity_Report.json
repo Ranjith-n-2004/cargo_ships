@@ -1,0 +1,26 @@
+{
+    "Original_Records": 173902,
+    "Train_Records": 121730,
+    "Validation_Records": 26085,
+    "Test_Records": 26087,
+    "Combined_Records": 173902,
+    "Unique_Original_Composite_Keys": 173902,
+    "Unique_Split_Composite_Keys": 173902,
+    "Duplicate_Identity_Counts": {
+        "Original": 0,
+        "Train": 0,
+        "Validation": 0,
+        "Test": 0
+    },
+    "Train_Validation_Overlap": 0,
+    "Train_Test_Overlap": 0,
+    "Validation_Test_Overlap": 0,
+    "Missing_Original_Records": 0,
+    "Unexpected_Records": 0,
+    "Composite_Identity": [
+        "Dataset",
+        "Original_Row_Position"
+    ],
+    "Chronological_Boundaries_Preserved": true,
+    "Validation_Status": "PASSED"
+}

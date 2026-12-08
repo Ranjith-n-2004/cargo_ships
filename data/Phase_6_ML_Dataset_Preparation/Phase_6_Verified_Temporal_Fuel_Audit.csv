@@ -1,0 +1,4 @@
+Dataset,Total_Records,Valid_Index_Records,Missing_Index_Records,Duplicate_Index_Records,Unique_Index_Count,First_Index,Last_Index,Missing_Timestep_Count,Non_5_Minute_Index_Gap_Count,Valid_Fuel_Target_Records,Fuel_Target_Records_With_Missing_Index,Fuel_Rate_Unit,Sampling_Interval_Seconds,Nominal_Interval_Fuel_Unit,Mean_Fuel_Rate_kg_per_s,Mean_Nominal_5min_Fuel_kg,Mean_Equivalent_Hourly_Rate_kg,Maximum_Nominal_5min_Fuel_kg
+CPS_Poseidon,105422,105422,0,0,105422,0.0,105421.0,0,0,105422,0,kg/s,300,kg/5-minute interval,0.782055215225369,234.6165645676107,2815.3987748113286,717.478847249349
+CPS_Triton,25351,25347,4,0,25347,0.0,25346.0,0,0,25351,4,kg/s,300,kg/5-minute interval,0.17642173394367117,52.92652018310135,635.1182421972162,105.48398946126302
+OSS_Ceto,43213,43205,8,0,43205,0.0,43204.0,0,0,43213,8,kg/s,300,kg/5-minute interval,0.18765854578709873,56.29756373612962,675.5707648335555,224.99440104166666

@@ -1,0 +1,107 @@
+{
+    "cell": 21,
+    "gshhg_levels_used": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "routes_tested": 2,
+    "segments_tested": 8,
+    "results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "ORIGIN_CONNECTOR",
+            "Segment_Length_km": 56.559215,
+            "Land_Overlap_km": 2.703806,
+            "Land_Overlap_Percentage": 4.7805,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "SEAROUTE_NETWORK_CORE",
+            "Segment_Length_km": 631.809125,
+            "Land_Overlap_km": 101.634301,
+            "Land_Overlap_Percentage": 16.0862,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "DESTINATION_CONNECTOR",
+            "Segment_Length_km": 3.702569,
+            "Land_Overlap_km": 2.56479,
+            "Land_Overlap_Percentage": 69.2705,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "COMPLETE_APPENDED_ROUTE",
+            "Segment_Length_km": 692.07091,
+            "Land_Overlap_km": 106.902896,
+            "Land_Overlap_Percentage": 15.4468,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "ORIGIN_CONNECTOR",
+            "Segment_Length_km": 3.702569,
+            "Land_Overlap_km": 2.56479,
+            "Land_Overlap_Percentage": 69.2705,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "SEAROUTE_NETWORK_CORE",
+            "Segment_Length_km": 631.809125,
+            "Land_Overlap_km": 101.634301,
+            "Land_Overlap_Percentage": 16.0862,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "DESTINATION_CONNECTOR",
+            "Segment_Length_km": 56.559215,
+            "Land_Overlap_km": 2.703806,
+            "Land_Overlap_Percentage": 4.7805,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "COMPLETE_APPENDED_ROUTE",
+            "Segment_Length_km": 692.07091,
+            "Land_Overlap_km": 106.902896,
+            "Land_Overlap_Percentage": 15.4468,
+            "Status": "LAND_INTERSECTION_REQUIRES_REVIEW",
+            "Navigability_Confirmed": false
+        }
+    ],
+    "method": "L1 - L2 + L3 - L4",
+    "limitations": [
+        "GSHHG is a geographic coastline dataset, not an ENC navigation chart.",
+        "No land intersection does not prove navigability.",
+        "Channel width, depth, hazards, port access and vessel restrictions remain unvalidated."
+    ]
+}

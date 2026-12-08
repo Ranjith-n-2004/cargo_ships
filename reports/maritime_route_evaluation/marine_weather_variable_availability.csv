@@ -1,0 +1,13 @@
+Vessel,Weather_Group,Expected_Variables,Available_Variables,Missing_Variables,Available_Column_Names
+POSEIDON,Wind,3,3,0,"Weather_WindSpeed10M, Weather_WindDirection10M, Weather_WindGusts10M"
+POSEIDON,Waves,6,6,0,"Weather_WaveHeight, Weather_WavePeriod, Weather_WaveDirection, Weather_SwellWaveHeight, Weather_SwellWavePeriod, Weather_SwellWaveDirection"
+POSEIDON,Ocean_Current,2,2,0,"Weather_OceanCurrentVelocity, Weather_OceanCurrentDirection"
+POSEIDON,Atmosphere,4,4,0,"Weather_Temperature2M, Weather_SurfacePressure, Weather_RelativeHumidity2M, Weather_Precipitation"
+TRITON,Wind,3,3,0,"Weather_WindSpeed10M, Weather_WindDirection10M, Weather_WindGusts10M"
+TRITON,Waves,6,6,0,"Weather_WaveHeight, Weather_WavePeriod, Weather_WaveDirection, Weather_SwellWaveHeight, Weather_SwellWavePeriod, Weather_SwellWaveDirection"
+TRITON,Ocean_Current,2,2,0,"Weather_OceanCurrentVelocity, Weather_OceanCurrentDirection"
+TRITON,Atmosphere,4,4,0,"Weather_Temperature2M, Weather_SurfacePressure, Weather_RelativeHumidity2M, Weather_Precipitation"
+CETO,Wind,3,3,0,"Weather_WindSpeed10M, Weather_WindDirection10M, Weather_WindGusts10M"
+CETO,Waves,6,6,0,"Weather_WaveHeight, Weather_WavePeriod, Weather_WaveDirection, Weather_SwellWaveHeight, Weather_SwellWavePeriod, Weather_SwellWaveDirection"
+CETO,Ocean_Current,2,2,0,"Weather_OceanCurrentVelocity, Weather_OceanCurrentDirection"
+CETO,Atmosphere,4,4,0,"Weather_Temperature2M, Weather_SurfacePressure, Weather_RelativeHumidity2M, Weather_Precipitation"

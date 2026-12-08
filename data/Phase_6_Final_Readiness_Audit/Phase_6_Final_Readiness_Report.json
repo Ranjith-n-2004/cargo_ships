@@ -1,0 +1,48 @@
+{
+    "Phase": "Phase 6 \u2014 ML Dataset Preparation",
+    "Audit_Date": "2026-12-08T10:56:55.573844",
+    "Overall_Status": "OPERATIONAL_ML_DATA_PREPARATION_COMPLETED",
+    "Original_Record_Count": 173902,
+    "Training_Records": 121730,
+    "Validation_Records": 26085,
+    "Testing_Records": 26087,
+    "Feature_Count": 28,
+    "Vessel_Count": 3,
+    "XGBoost_Missing_Values_Preserved": true,
+    "MLP_Missing_Values_Eliminated": true,
+    "MLP_Feature_Transformation_Reproduced": true,
+    "MLP_Target_Transformation_Reproduced": true,
+    "MLP_Training_Features_Standardized": true,
+    "Chronological_Split": true,
+    "Voyage_Planning_Dataset": "DEFERRED_PENDING_ADDITIONAL_FEATURES",
+    "Cargo_Ship_Generalization": "NOT_ESTABLISHED",
+    "Audit_Results": [
+        {
+            "Dataset": "Train",
+            "Records": 121730,
+            "Features": 28,
+            "Vessels": 3,
+            "XGBoost_Missing_Values": 8103,
+            "MLP_Missing_Values": 0,
+            "MLP_Infinite_Values": 0
+        },
+        {
+            "Dataset": "Validation",
+            "Records": 26085,
+            "Features": 28,
+            "Vessels": 3,
+            "XGBoost_Missing_Values": 2817,
+            "MLP_Missing_Values": 0,
+            "MLP_Infinite_Values": 0
+        },
+        {
+            "Dataset": "Test",
+            "Records": 26087,
+            "Features": 28,
+            "Vessels": 3,
+            "XGBoost_Missing_Values": 1924,
+            "MLP_Missing_Values": 0,
+            "MLP_Infinite_Values": 0
+        }
+    ]
+}

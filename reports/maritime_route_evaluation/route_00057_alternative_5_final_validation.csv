@@ -1,0 +1,2 @@
+Route_ID,Alternative,Sampling_Interval_M,Path_Nodes,Geodesic_Distance_KM,Land_Samples,Water_Samples,Origin_Snap_KM,Destination_Snap_KM,Validation_Status
+ROUTE_00057,5,50,7,327.9637446021309,0,6557,19.490554528442313,7.222356912388919,WATER_PATH_FOUND_ENDPOINT_ACCESS_UNRESOLVED

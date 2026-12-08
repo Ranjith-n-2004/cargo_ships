@@ -1,0 +1,1926 @@
+==========================================================================================
+PHASE 5 - COMPLETE ROUTE ARTIFACT SOURCE REFERENCES
+==========================================================================================
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 3
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 34: files = sorted(category_dir.rglob("*.parquet"))
+  LINE 48: # Exclude geometry to avoid huge output
+  LINE 51: if col.lower() != "geometry"
+  LINE 54: sample = pd.read_parquet(
+  LINE 73: port_files = sorted(PORT_DIR.rglob("*.parquet"))
+  LINE 84: sample = pd.read_parquet(file_path).head(5)
+FILES REFERENCED:
+  *.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 4
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 16: files = sorted(standardized_dir.rglob("*.parquet"))
+  LINE 31: if c.lower() != "geometry"
+  LINE 34: df = pd.read_parquet(file_path, columns=columns)
+  LINE 62: port_files = sorted(PORT_DIR.rglob("*.parquet"))
+  LINE 73: df = pd.read_parquet(file_path)
+  LINE 86: ["lat", "lon", "long", "coord", "geometry"])
+FILES REFERENCED:
+  *.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 7
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: print("PHASE 5 - CELL 8: PORT AND AIS GEOMETRY VALIDATION")
+  LINE 15: PORT_FILE = PORT_DIR / "waterborne_ports.parquet"
+  LINE 17: ports = pd.read_parquet(PORT_FILE)
+  LINE 145: # 5. Inspect AIS WKB geometry
+  LINE 148: print("\n5. AIS GEOMETRY VALIDATION")
+  LINE 151: (AIS_DIR / "standardized").rglob("*.parquet")
+  LINE 154: ais_sample = pd.read_parquet(
+  LINE 156: columns=["MMSI", "TrackStartTime", "TrackEndTime", "geometry"]
+  LINE 162: geometry = wkb.loads(row["geometry"])
+  LINE 168: print("Geometry type:", geometry.geom_type)
+  LINE 169: print("Bounds:", geometry.bounds)
+  LINE 170: print("Coordinate count:", len(geometry.geoms[0].coords)
+  LINE 171: if geometry.geom_type == "MultiLineString"
+  LINE 172: else len(geometry.coords))
+  LINE 175: print("Geometry decoding error:", repr(error))
+FILES REFERENCED:
+  *.parquet
+  waterborne_ports.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 8
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 15: ports = pd.read_parquet(PORT_DIR / "waterborne_ports.parquet")
+  LINE 110: # 4. AIS geometry validation
+  LINE 113: print("\nAIS GEOMETRY SUMMARY")
+  LINE 115: ais_files = sorted((AIS_DIR / "standardized").rglob("*.parquet"))
+  LINE 121: ais = pd.read_parquet(
+  LINE 123: columns=["MMSI", "TrackStartTime", "TrackEndTime", "geometry"]
+  LINE 126: valid_geometry = 0
+  LINE 127: invalid_geometry = 0
+  LINE 131: geom = wkb.loads(row["geometry"])
+  LINE 143: valid_geometry += 1
+  LINE 145: invalid_geometry += 1
+  LINE 157: invalid_geometry += 1
+  LINE 158: print("Invalid geometry for MMSI:", row["MMSI"])
+  LINE 160: print("\nValid sample geometries:", valid_geometry)
+  LINE 161: print("Invalid sample geometries:", invalid_geometry)
+FILES REFERENCED:
+  *.parquet
+  waterborne_ports.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 9
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 14: ports = pd.read_parquet(PORT_DIR / "waterborne_ports.parquet")
+  LINE 65: ais_files = sorted((AIS_DIR / "standardized").rglob("*.parquet"))
+  LINE 69: geometry_results = []
+  LINE 74: df = pd.read_parquet(
+  LINE 78: "VesselGroup", "geometry"
+  LINE 85: geom = wkb.loads(row["geometry"])
+  LINE 97: geometry_results.append({
+  LINE 115: geometry_results.append({
+  LINE 121: geometry_df = pd.DataFrame(geometry_results)
+  LINE 124: print("\n5. AIS GEOMETRY VALIDATION")
+  LINE 126: print("Records sampled:", len(geometry_df))
+  LINE 127: print("Valid geometries:", int(geometry_df["valid"].sum()))
+  LINE 128: print("Invalid geometries:", int((~geometry_df["valid"]).sum()))
+  LINE 130: print("\nGeometry types:")
+  LINE 131: print(geometry_df["type"].value_counts().to_string())
+FILES REFERENCED:
+  *.parquet
+  waterborne_ports.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 10
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: ports = pd.read_parquet(PORT_DIR / "waterborne_ports.parquet")
+  LINE 62: ais_files = sorted((AIS_DIR / "standardized").rglob("*.parquet"))
+  LINE 70: df = pd.read_parquet(
+  LINE 74: "VesselGroup", "geometry"
+  LINE 85: print("Missing geometry:", df["geometry"].isna().sum())
+FILES REFERENCED:
+  *.parquet
+  waterborne_ports.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 14
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 25: "geometry",
+  LINE 41: df = pd.read_parquet(
+  LINE 63: "Geometry": row["geometry"],
+  LINE 64: "Metadata": row.drop(labels=["geometry"]).to_dict()
+  LINE 71: reference_geometry = copies[0]["Geometry"]
+  LINE 74: geometry_identical = all(
+  LINE 75: item["Geometry"] == reference_geometry
+  LINE 84: print("Geometry identical:", geometry_identical)
+  LINE 98: "Geometry_Identical": geometry_identical,
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 16
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 10: / "Atlantic_01" / "batch_00000.tmp.parquet"
+  LINE 13: regular_file = temp_file.with_name("batch_00000.parquet")
+  LINE 25: temp_df = pd.read_parquet(temp_file)
+  LINE 26: regular_df = pd.read_parquet(regular_file)
+  LINE 74: print("\n5. GEOMETRY COMPARISON")
+  LINE 78: "Identical geometry sequence:",
+  LINE 79: temp_df["geometry"].reset_index(drop=True).equals(
+  LINE 80: regular_df["geometry"].reset_index(drop=True)
+  LINE 84: print("Geometry sequence comparison skipped: row counts differ.")
+FILES REFERENCED:
+  batch_00000.parquet
+  batch_00000.tmp.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 25
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 58: # 6. Geometry availability
+  LINE 59: print("\n6. GEOMETRY")
+  LINE 60: print("Missing geometry:", ais_df["geometry"].isna().sum())
+  LINE 61: print("Geometry data types:")
+  LINE 62: print(ais_df["geometry"].map(type).value_counts().to_string())
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 26
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: print("PHASE 5 - CELL 27: DURATION AND GEOMETRY VALIDATION")
+  LINE 41: # 2. GEOMETRY TYPE AND VALIDITY
+  LINE 44: print("\n2. GEOMETRY SAMPLE VALIDATION")
+  LINE 46: geometry_sample = ais_df["geometry"].dropna().sample(
+  LINE 47: n=min(1000, ais_df["geometry"].notna().sum()),
+  LINE 51: geometry_types = Counter()
+  LINE 57: for geometry_value in geometry_sample:
+  LINE 60: geom = wkb.loads(bytes(geometry_value))
+  LINE 62: geometry_types[geom.geom_type] += 1
+  LINE 81: print("Sample size:", len(geometry_sample))
+  LINE 82: print("Geometry types:", dict(geometry_types))
+  LINE 90: # 3. GEOMETRY AVAILABILITY
+  LINE 93: print("\n3. GEOMETRY AVAILABILITY")
+  LINE 95: print("Missing geometry:", ais_df["geometry"].isna().sum())
+  LINE 96: print("Available geometry:", ais_df["geometry"].notna().sum())
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 27
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 6: print("PHASE 5 - CELL 28: AIS TRACK GEOMETRY INSPECTION")
+  LINE 13: geom = wkb.loads(bytes(row["geometry"]))
+  LINE 22: print("Geometry type:", geom.geom_type)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 28
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: print("PHASE 5 - CELL 29: GEOMETRY STRUCTURE ANALYSIS")
+  LINE 12: geometry_sample = ais_df.sample(
+  LINE 15: )["geometry"]
+  LINE 19: geometry_errors = 0
+  LINE 22: for geometry_value in geometry_sample:
+  LINE 25: geom = wkb.loads(bytes(geometry_value))
+  LINE 41: geometry_errors += 1
+  LINE 63: print("\n4. GEOMETRY ERRORS")
+  LINE 64: print("Decode errors:", geometry_errors)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 29
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 13: geom = wkb.loads(bytes(row["geometry"]))
+  LINE 45: OUTPUT_FILE = (
+  LINE 47: / "ais_track_endpoints.parquet"
+  LINE 50: endpoints_df.to_parquet(
+  LINE 51: OUTPUT_FILE,
+  LINE 79: print("Saved:", OUTPUT_FILE)
+  LINE 80: print("File size (MB):", round(OUTPUT_FILE.stat().st_size / (1024 ** 2), 2))
+FILES REFERENCED:
+  ais_track_endpoints.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 38
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 32: print("Geometry:", wpi_metadata.get("geometryType"))
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 39
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: print("Geometry:", wpi_metadata.get("geometryType"))
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 43
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 66: "returnGeometry": "false",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 45
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 71: "returnGeometry": "false",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 63
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 46: shapefile_path = extract_dir / "ne_10m_coastline.shp"
+  LINE 58: coastline_gdf = gpd.read_file(shapefile_path)
+  LINE 62: print("Geometry types:")
+  LINE 65: print("\n4. GEOMETRY VALIDATION")
+  LINE 67: print("Missing geometries:", coastline_gdf.geometry.isna().sum())
+  LINE 68: print("Empty geometries:", coastline_gdf.geometry.is_empty.sum())
+  LINE 69: print("Invalid geometries:", (~coastline_gdf.geometry.is_valid).sum())
+FILES REFERENCED:
+  ne_10m_coastline.shp
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 64
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 10: from shapely.geometry import Point
+  LINE 26: coast_geometries = list(coastline_gdf.geometry)
+  LINE 40: # Find nearest coastline geometry
+  LINE 44: # Find nearest point on coastline geometry
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 67
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 47: country_dir / "ne_10m_admin_0_countries.shp"
+  LINE 54: country_gdf = gpd.read_file(shapefile_path)
+  LINE 75: print("\n5. GEOMETRY VALIDATION")
+  LINE 77: print("Missing geometries:", country_gdf.geometry.isna().sum())
+  LINE 78: print("Empty geometries:", country_gdf.geometry.is_empty.sum())
+  LINE 79: print("Invalid geometries:", (~country_gdf.geometry.is_valid).sum())
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 69
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 46: country_dir / "ne_10m_admin_0_countries.shp"
+  LINE 54: country_gdf = gpd.read_file(shapefile_path)
+  LINE 78: # 5. Geometry validation
+  LINE 79: print("\n5. GEOMETRY VALIDATION")
+  LINE 83: country_gdf.geometry.isna().sum()
+  LINE 88: country_gdf.geometry.is_empty.sum()
+  LINE 93: (~country_gdf.geometry.is_valid).sum()
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 70
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: print("PHASE 5 - CELL 66: COUNTRY GEOMETRY REPAIR")
+  LINE 16: print("\n1. INVALID GEOMETRY DIAGNOSTICS")
+  LINE 18: invalid_mask = ~country_gdf_valid.geometry.is_valid
+  LINE 20: print("Invalid geometry count:", invalid_mask.sum())
+  LINE 26: ["ADMIN", "NAME", "ISO_A2", "ISO_A3", "geometry"]
+  LINE 32: invalid_records.geometry.apply(explain_validity)
+  LINE 35: invalid_records["Geometry_Type"] = (
+  LINE 36: invalid_records.geometry.geom_type
+  LINE 43: "ISO_A3", "Geometry_Type", "Invalid_Reason"
+  LINE 52: country_gdf_valid.at[idx, "geometry"] = make_valid(
+  LINE 53: country_gdf_valid.at[idx, "geometry"]
+  LINE 56: print("Geometry repair completed.")
+  LINE 66: country_gdf_valid.geometry.isna().sum())
+  LINE 68: country_gdf_valid.geometry.is_empty.sum())
+  LINE 70: (~country_gdf_valid.geometry.is_valid).sum())
+  LINE 72: print("\n4. GEOMETRY TYPE DISTRIBUTION")
+  LINE 75: country_gdf_valid.geometry.geom_type.value_counts().to_string()
+  LINE 83: (~country_gdf_original.geometry.is_valid).sum()
+  LINE 88: (~country_gdf_valid.geometry.is_valid).sum()
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 71
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: from shapely.geometry import Point
+  LINE 16: ["ISO_A2", "ISO_A2_EH", "ADMIN", "geometry"]
+  LINE 25: # 2. Create country geometry lookup
+  LINE 31: country_geometries[str(code).strip()] = row["geometry"]
+  LINE 42: geometry = country_geometries.get(country_code)
+  LINE 44: if geometry is None:
+  LINE 50: if geometry.covers(point):
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 72
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: print("PHASE 5 - CELL 68: COUNTRY GEOMETRY LOOKUP DIAGNOSTICS")
+  LINE 7: from shapely.geometry import Point
+  LINE 99: print("\n3. KNOWN PORT GEOMETRY TEST")
+  LINE 129: matching_geometry_count = 0
+  LINE 133: if country.geometry.covers(point):
+  LINE 134: matching_geometry_count += 1
+  LINE 143: "Containing_Geometries": matching_geometry_count,
+  LINE 155: print("\n4. COUNTRY GEOMETRY METADATA")
+  LINE 169: ["ADMIN", "ISO_A2", "ISO_A2_EH", "ISO_A3", "geometry"]
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 73
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: print("PHASE 5 - CELL 69: COUNTRY GEOMETRY AND COORDINATE AUDIT")
+  LINE 6: from shapely.geometry import Point
+  LINE 10: # 1. COUNTRY GEOMETRY METADATA
+  LINE 17: print("Geometry types:")
+  LINE 24: print("\n2. EXPECTED COUNTRY GEOMETRY BOUNDS")
+  LINE 39: minx, miny, maxx, maxy = country.geometry.bounds
+  LINE 44: "Geometry_Type": country.geometry.geom_type,
+  LINE 49: "Is_Valid": country.geometry.is_valid
+  LINE 92: geometry = country.geometry
+  LINE 97: "Country_Geometry": country["ADMIN"],
+  LINE 98: "Normal_Covers": geometry.covers(normal_point),
+  LINE 99: "Reversed_Covers": geometry.covers(reversed_point),
+  LINE 100: "Normal_Distance_Degrees": geometry.distance(normal_point),
+  LINE 101: "Reversed_Distance_Degrees": geometry.distance(reversed_point),
+  LINE 109: # 4. INSPECT INDIA AND SINGAPORE GEOMETRY DETAILS
+  LINE 112: print("\n4. INDIA AND SINGAPORE GEOMETRY DETAILS")
+  LINE 123: geom = country.geometry
+  LINE 126: print("Geometry type:", geom.geom_type)
+  LINE 127: print("Geometry valid:", geom.is_valid)
+  LINE 128: print("Geometry area:", geom.area)
+  LINE 129: print("Geometry bounds:", geom.bounds)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 74
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import Point
+  LINE 26: # 2. FIND NEAREST DECLARED COUNTRY GEOMETRY
+  LINE 52: geometry = country.geometry
+  LINE 54: if geometry.covers(point):
+  LINE 60: nearest_geom_point, _ = nearest_points(geometry, point)
+  LINE 84: "Nearest_Country_Geometry": None,
+  LINE 87: "Inside_Country_Geometry": False
+  LINE 93: "Nearest_Country_Geometry": best_country,
+  LINE 96: "Inside_Country_Geometry": best_inside
+  LINE 115: return "NO_COUNTRY_GEOMETRY"
+  LINE 144: "NO_COUNTRY_GEOMETRY"
+  LINE 196: "Nearest_Country_Geometry",
+  LINE 197: "Inside_Country_Geometry"
+  LINE 227: "Nearest_Country_Geometry"
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 76
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 23: return "NO_COUNTRY_GEOMETRY"
+  LINE 25: if row["Inside_Country_Geometry"]:
+  LINE 84: "Nearest_Country_Geometry",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 77
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 90: "Nearest_Country_Geometry",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 78
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 2: # PHASE 5 - CELL 74: COUNTRY GEOMETRY CODE MAPPING AUDIT
+  LINE 8: print("PHASE 5 - CELL 74: COUNTRY GEOMETRY CODE MAPPING AUDIT")
+  LINE 21: f"Missing country geometry columns: {missing_columns}"
+  LINE 24: print("\n1. COUNTRY GEOMETRY METADATA")
+  LINE 25: print("Geometry records:", len(country_gdf_valid))
+  LINE 28: # 2. BUILD MULTI-GEOMETRY COUNTRY CODE MAPPING
+  LINE 29: country_geometry_map = {}
+  LINE 45: country_geometry_map.setdefault(code, []).append({
+  LINE 48: "geometry": row.geometry
+  LINE 52: print("Unique mapped codes:", len(country_geometry_map))
+  LINE 63: geometries = country_geometry_map.get(code, [])
+  LINE 67: "Geometry_Count": len(geometries),
+  LINE 68: "Geometry_Names": "; ".join(
+  LINE 72: "MAPPED" if geometries else "NO_GEOMETRY"
+  LINE 85: # 4. MULTIPLE GEOMETRY CODES
+  LINE 88: multiple_geometry_codes = country_mapping_audit[
+  LINE 89: country_mapping_audit["Geometry_Count"] > 1
+  LINE 93: multiple_geometry_codes.sort_values(
+  LINE 94: "Geometry_Count",
+  LINE 104: country_mapping_audit["Mapping_Status"] == "NO_GEOMETRY"
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 79
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: from shapely.geometry import Point
+  LINE 36: port_country_declared_audit["Declared_Country_Nearest_Geometry"] = None
+  LINE 48: geometries = country_geometry_map.get(country_code, [])
+  LINE 53: ] = "NO_COUNTRY_GEOMETRY"
+  LINE 58: # Check whether the point lies inside any declared-country geometry.
+  LINE 59: containing_geometry = None
+  LINE 62: if item["geometry"].covers(point):
+  LINE 63: containing_geometry = item["name"]
+  LINE 66: if containing_geometry is not None:
+  LINE 77: idx, "Declared_Country_Nearest_Geometry"
+  LINE 78: ] = containing_geometry
+  LINE 86: # Find the closest declared-country geometry.
+  LINE 88: nearest_geometry_name = None
+  LINE 92: geometry = item["geometry"]
+  LINE 94: nearest_point = nearest_points(point, geometry)[1]
+  LINE 107: nearest_geometry_name = item["name"]
+  LINE 114: idx, "Declared_Country_Nearest_Geometry"
+  LINE 115: ] = nearest_geometry_name
+  LINE 184: "Declared_Country_Nearest_Geometry",
+  LINE 196: # 8. COUNTRY GEOMETRY COVERAGE
+  LINE 197: print("\n5. COUNTRY GEOMETRY COVERAGE")
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 80
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: from shapely.geometry import Point
+  LINE 34: geometries = country_geometry_map.get(country_code, [])
+  LINE 44: geometry = item["geometry"]
+  LINE 46: if geometry.covers(point):
+  LINE 49: nearest_point = nearest_points(point, geometry)[1]
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 81
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 26: "Geometry_Types": ", ".join(
+  LINE 27: obj.geometry.geom_type.dropna().unique()
+  LINE 38: # 2. IDENTIFY AVAILABLE GEOMETRY SERIES
+  LINE 39: print("\n2. AVAILABLE GEOMETRY SERIES")
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 82
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 18: print("Geometry column:", wpi_coastal.geometry.name)
+  LINE 37: # 3. GEOMETRY QUALITY
+  LINE 38: print("\n3. GEOMETRY QUALITY")
+  LINE 40: print("Geometry types:")
+  LINE 41: print(wpi_coastal.geometry.geom_type.value_counts().to_string())
+  LINE 43: print("Missing geometries:", wpi_coastal.geometry.isna().sum())
+  LINE 44: print("Empty geometries:", wpi_coastal.geometry.is_empty.sum())
+  LINE 45: print("Invalid geometries:", (~wpi_coastal.geometry.is_valid).sum())
+  LINE 68: sample_columns.append(wpi_coastal.geometry.name)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 83
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 36: # 3. COORDINATE AND GEOMETRY COLUMNS
+  LINE 37: print("\n3. POSSIBLE COORDINATE / GEOMETRY COLUMNS")
+  LINE 41: "lat", "lon", "long", "coord", "geometry", "shape", "x", "y"
+  LINE 59: # 6. CHECK WHETHER COORDINATES CAN BE CONVERTED TO GEOMETRY
+  LINE 60: print("\n6. GEOMETRY CONVERSION READINESS")
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 85
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import Point
+  LINE 23: geom for geom in coastline_gdf.geometry
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 86
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import Point
+  LINE 20: geom for geom in coastline_gdf.geometry
+  LINE 43: def get_nearest_coast_geometry(point):
+  LINE 51: # Some versions return the geometry directly.
+  LINE 92: nearest_coast = get_nearest_coast_geometry(point)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 95
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 88: AIS TRACK GEOMETRY PROXIMITY AUDIT
+  LINE 6: # Calculate nearest AIS TRACK GEOMETRY distance for every port candidate.
+  LINE 11: # 3. Find the nearest geometry candidate for each port.
+  LINE 16: # Nearest geometry candidate selection uses longitude/latitude planar
+  LINE 32: from shapely.geometry import Point
+  LINE 47: r"\combined_ais_deduplicated.parquet"
+  LINE 50: REPORT_DIR = Path(
+  LINE 54: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 62: "geometry"
+  LINE 77: print("PHASE 5 - CELL 88: AIS TRACK GEOMETRY PROXIMITY AUDIT")
+  LINE 167: print("AIS geometry column: geometry")
+  LINE 187: geometry_values = batch_df["geometry"].tolist()
+  LINE 189: for local_idx, geometry_value in enumerate(geometry_values):
+  LINE 193: if geometry_value is None:
+  LINE 197: geometry = wkb.loads(geometry_value)
+  LINE 199: if geometry.is_empty:
+  LINE 203: if not geometry.is_valid:
+  LINE 207: geometries.append(geometry)
+  LINE 222: # Find nearest geometry for every port.
+  LINE 234: nearest_geometry = geometries[nearest_idx]
+  LINE 236: # Nearest point on candidate track geometry.
+  LINE 239: nearest_geometry
+  LINE 295: # 5. AIS GEOMETRY PROCESSING SUMMARY
+  LINE 298: print("\n4. AIS GEOMETRY PROCESSING SUMMARY")
+  LINE 344: print("\n6. NEAREST AIS TRACK GEOMETRY DISTANCE SUMMARY")
+  LINE 371: # 8. COMPARE ENDPOINT DISTANCE WITH TRACK GEOMETRY DISTANCE
+  LINE 374: print("\n8. ENDPOINT VS TRACK GEOMETRY COMPARISON")
+  LINE 376: endpoint_file = REPORT_DIR / "port_nearest_ais_endpoint_distance.csv"
+  LINE 380: endpoint_results = pd.read_csv(endpoint_file)
+  LINE 402: "Ports with shorter track geometry distance:",
+  LINE 418: "Mean track geometry distance:",
+  LINE 467: results_path = REPORT_DIR / "port_nearest_ais_track_geometry.csv"
+  LINE 469: summary_path = REPORT_DIR / "port_ais_track_geometry_summary.csv"
+  LINE 471: candidate_path = REPORT_DIR / "candidate_ports_nearest_ais_track.csv"
+  LINE 473: results.to_csv(results_path, index=False)
+  LINE 475: proximity_summary.to_csv(summary_path, index=False)
+  LINE 477: candidate_results.to_csv(candidate_path, index=False)
+  LINE 481: comparison_path = REPORT_DIR / "ais_endpoint_vs_track_geometry_comparison.csv"
+  LINE 483: comparison.to_csv(comparison_path, index=False)
+FILES REFERENCED:
+  \combined_ais_deduplicated.parquet
+  ais_endpoint_vs_track_geometry_comparison.csv
+  candidate_ports_nearest_ais_track.csv
+  port_ais_track_geometry_summary.csv
+  port_nearest_ais_endpoint_distance.csv
+  port_nearest_ais_track_geometry.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 96
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: print("CELL 88A: AIS TRACK GEOMETRY RESULTS VERIFICATION")
+  LINE 28: print("\n2. TRACK GEOMETRY DISTANCE STATISTICS")
+  LINE 67: report_dir = Path(
+  LINE 72: "port_nearest_ais_track_geometry.csv",
+  LINE 73: "port_ais_track_geometry_summary.csv",
+  LINE 74: "candidate_ports_nearest_ais_track.csv",
+  LINE 75: "ais_endpoint_vs_track_geometry_comparison.csv"
+  LINE 78: path = report_dir / filename
+FILES REFERENCED:
+  ais_endpoint_vs_track_geometry_comparison.csv
+  candidate_ports_nearest_ais_track.csv
+  port_ais_track_geometry_summary.csv
+  port_nearest_ais_track_geometry.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 97
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: print("CELL 88B: TRACK GEOMETRY DIAGNOSTICS")
+  LINE 23: "\nPorts where track geometry is closer:",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 98
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 68: print("(Geometry distance much greater than endpoint distance)")
+  LINE 84: print("(Geometry distance shorter than endpoint distance)")
+  LINE 125: print("Geometry distance greater than endpoint distance:", violations.sum())
+  LINE 126: print("Geometry distance less than endpoint distance:", (
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 99
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 27: from shapely.geometry import Point, box
+  LINE 42: r"\combined_ais_deduplicated.parquet"
+  LINE 45: REPORT_DIR = Path(
+  LINE 49: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 58: "geometry"
+  LINE 241: for local_idx, value in enumerate(df["geometry"].tolist()):
+  LINE 302: # Transform geometry into local AEQD coordinates.
+  LINE 401: results_88d["Candidate_Geometry_Matches"] = candidate_matches
+  LINE 429: print("\n5. AIS TRACK GEOMETRY PROCESSING SUMMARY")
+  LINE 501: REPORT_DIR / "port_geographic_ais_track_proximity_100km.csv"
+  LINE 505: REPORT_DIR / "port_geographic_ais_track_proximity_summary.csv"
+  LINE 509: REPORT_DIR / "candidate_ports_geographic_ais_track_proximity.csv"
+  LINE 512: results_88d.to_csv(results_path, index=False)
+  LINE 513: summary.to_csv(summary_path, index=False)
+  LINE 514: candidate_results_88d.to_csv(candidate_path, index=False)
+FILES REFERENCED:
+  \combined_ais_deduplicated.parquet
+  candidate_ports_geographic_ais_track_proximity.csv
+  port_geographic_ais_track_proximity_100km.csv
+  port_geographic_ais_track_proximity_summary.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 102
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 27: from shapely.geometry import Point, box
+  LINE 42: r"\combined_ais_deduplicated.parquet"
+  LINE 45: REPORT_DIR = Path(
+  LINE 49: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 58: "geometry"
+  LINE 241: for local_idx, value in enumerate(df["geometry"].tolist()):
+  LINE 302: # Transform geometry into local AEQD coordinates.
+  LINE 401: results_88d["Candidate_Geometry_Matches"] = candidate_matches
+  LINE 429: print("\n5. AIS TRACK GEOMETRY PROCESSING SUMMARY")
+  LINE 501: REPORT_DIR / "port_geographic_ais_track_proximity_100km.csv"
+  LINE 505: REPORT_DIR / "port_geographic_ais_track_proximity_summary.csv"
+  LINE 509: REPORT_DIR / "candidate_ports_geographic_ais_track_proximity.csv"
+  LINE 512: results_88d.to_csv(results_path, index=False)
+  LINE 513: summary.to_csv(summary_path, index=False)
+  LINE 514: candidate_results_88d.to_csv(candidate_path, index=False)
+FILES REFERENCED:
+  \combined_ais_deduplicated.parquet
+  candidate_ports_geographic_ais_track_proximity.csv
+  port_geographic_ais_track_proximity_100km.csv
+  port_geographic_ais_track_proximity_summary.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 109
+MATCHED KEYWORDS: ['ais_route']
+------------------------------------------------------------------------------------------
+  LINE 25: / "ais_port_transitions_feasible.parquet"
+  LINE 30: / "processed" / "provisional_port_inventory.parquet"
+  LINE 33: REPORT_DIR = (
+  LINE 36: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 48: transitions = pd.read_parquet(INPUT_FILE)
+  LINE 49: ports = pd.read_parquet(PORT_FILE)
+  LINE 355: EDGE_FILE = REPORT_DIR / "ais_directed_maritime_route_graph_edges.parquet"
+  LINE 356: NODE_FILE = REPORT_DIR / "ais_directed_maritime_route_graph_nodes.csv"
+  LINE 357: SUMMARY_FILE = REPORT_DIR / "ais_directed_maritime_route_graph_summary.csv"
+  LINE 358: GROUP_FILE = REPORT_DIR / "ais_route_vessel_group_distribution.csv"
+  LINE 360: routes.to_parquet(EDGE_FILE, index=False)
+  LINE 361: nodes.to_csv(NODE_FILE, index=False)
+  LINE 362: group_counts.to_csv(GROUP_FILE, index=False)
+  LINE 383: summary.to_csv(SUMMARY_FILE, index=False)
+FILES REFERENCED:
+  ais_directed_maritime_route_graph_edges.parquet
+  ais_directed_maritime_route_graph_nodes.csv
+  ais_directed_maritime_route_graph_summary.csv
+  ais_port_transitions_feasible.parquet
+  ais_route_vessel_group_distribution.csv
+  provisional_port_inventory.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 110
+MATCHED KEYWORDS: ['ais_route']
+------------------------------------------------------------------------------------------
+  LINE 24: REPORT_DIR = (
+  LINE 28: EDGE_FILE = REPORT_DIR / "ais_directed_maritime_route_graph_edges.parquet"
+  LINE 29: NODE_FILE = REPORT_DIR / "ais_directed_maritime_route_graph_nodes.csv"
+  LINE 30: TRANSITION_FILE = REPORT_DIR / "ais_port_transitions_feasible.parquet"
+  LINE 33: / "processed" / "provisional_port_inventory.parquet"
+  LINE 44: edges = pd.read_parquet(EDGE_FILE)
+  LINE 45: nodes = pd.read_csv(NODE_FILE)
+  LINE 46: transitions = pd.read_parquet(TRANSITION_FILE)
+  LINE 47: ports = pd.read_parquet(PORT_FILE)
+  LINE 344: REPORT_DIR / "ais_validated_directed_route_graph_edges.parquet"
+  LINE 348: REPORT_DIR / "ais_route_port_connectivity.csv"
+  LINE 352: REPORT_DIR / "ais_route_network_components.csv"
+  LINE 356: REPORT_DIR / "ais_route_network_validation_summary.csv"
+  LINE 359: edges.to_parquet(VALIDATED_EDGE_FILE, index=False)
+  LINE 360: connectivity.to_csv(CONNECTIVITY_FILE, index=False)
+  LINE 372: component_report.to_csv(COMPONENT_FILE, index=False)
+  LINE 395: summary.to_csv(VALIDATION_FILE, index=False)
+FILES REFERENCED:
+  ais_directed_maritime_route_graph_edges.parquet
+  ais_directed_maritime_route_graph_nodes.csv
+  ais_port_transitions_feasible.parquet
+  ais_route_network_components.csv
+  ais_route_network_validation_summary.csv
+  ais_route_port_connectivity.csv
+  ais_validated_directed_route_graph_edges.parquet
+  provisional_port_inventory.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 111
+MATCHED KEYWORDS: ['ais_route']
+------------------------------------------------------------------------------------------
+  LINE 23: REPORT_DIR = (
+  LINE 28: REPORT_DIR / "ais_validated_directed_route_graph_edges.parquet"
+  LINE 31: OUTPUT_FILE = (
+  LINE 32: REPORT_DIR / "ais_route_distance_duration_estimates.parquet"
+  LINE 36: REPORT_DIR / "ais_route_distance_duration_summary.csv"
+  LINE 46: routes = pd.read_parquet(INPUT_FILE)
+  LINE 325: routes.to_parquet(OUTPUT_FILE, index=False)
+  LINE 359: summary.to_csv(SUMMARY_FILE, index=False)
+  LINE 362: print("Route distance dataset:", OUTPUT_FILE)
+FILES REFERENCED:
+  ais_route_distance_duration_estimates.parquet
+  ais_route_distance_duration_summary.csv
+  ais_validated_directed_route_graph_edges.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 112
+MATCHED KEYWORDS: ['route_land', 'ais_route', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 10: from shapely.geometry import Point
+  LINE 32: / "ais_route_distance_duration_estimates.parquet"
+  LINE 38: / "ne_10m_admin_0_countries.shp"
+  LINE 41: REPORT_DIR = (
+  LINE 45: OUTPUT_FILE = (
+  LINE 46: REPORT_DIR / "ais_route_land_crossing_audit.parquet"
+  LINE 50: REPORT_DIR / "ais_route_land_crossing_summary.csv"
+  LINE 63: # 2. LOAD ROUTES AND LAND GEOMETRY
+  LINE 66: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 68: countries = gpd.read_file(COUNTRY_FILE)
+  LINE 71: raise ValueError("Country geometry CRS is missing.")
+  LINE 76: countries.geometry.notna() &
+  LINE 77: ~countries.geometry.is_empty
+  LINE 81: countries["geometry"] = countries.geometry.apply(
+  LINE 85: land_union = unary_union(countries.geometry.tolist())
+  LINE 90: print("Country geometry features:", f"{len(countries):,}")
+  LINE 91: print("Country geometry CRS:", countries.crs)
+  LINE 92: print("Land geometry valid:", land_union.is_valid)
+  LINE 274: audit.to_parquet(OUTPUT_FILE, index=False)
+  LINE 303: summary.to_csv(SUMMARY_FILE, index=False)
+  LINE 306: print("Land-crossing audit:", OUTPUT_FILE)
+FILES REFERENCED:
+  ais_route_distance_duration_estimates.parquet
+  ais_route_land_crossing_audit.parquet
+  ais_route_land_crossing_summary.csv
+  ne_10m_admin_0_countries.shp
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 113
+MATCHED KEYWORDS: ['route_land', 'geodesic_route', 'ais_route']
+------------------------------------------------------------------------------------------
+  LINE 23: REPORT_DIR = (
+  LINE 28: REPORT_DIR / "ais_route_distance_duration_estimates.parquet"
+  LINE 33: REPORT_DIR / "ais_route_land_crossing_audit.parquet",
+  LINE 34: REPORT_DIR / "ais_geodesic_land_crossing_audit.parquet",
+  LINE 35: REPORT_DIR / "ais_route_land_crossing_results.parquet",
+  LINE 36: REPORT_DIR / "geodesic_route_land_crossing_audit.parquet"
+  LINE 53: OUTPUT_FILE = (
+  LINE 54: REPORT_DIR / "ais_maritime_route_feasibility.parquet"
+  LINE 58: REPORT_DIR / "ais_candidate_maritime_routes.parquet"
+  LINE 62: REPORT_DIR / "ais_maritime_route_feasibility_summary.csv"
+  LINE 69: routes = pd.read_parquet(DISTANCE_FILE)
+  LINE 70: land = pd.read_parquet(LAND_FILE)
+  LINE 97: "Route_Land_Status"
+  LINE 127: if len(routes) != len(pd.read_parquet(DISTANCE_FILE)):
+  LINE 291: routes.to_parquet(OUTPUT_FILE, index=False)
+  LINE 293: candidate_routes.to_parquet(
+  LINE 298: summary.to_csv(SUMMARY_FILE, index=False)
+  LINE 301: print("Complete feasibility dataset:", OUTPUT_FILE)
+FILES REFERENCED:
+  ais_candidate_maritime_routes.parquet
+  ais_geodesic_land_crossing_audit.parquet
+  ais_maritime_route_feasibility.parquet
+  ais_maritime_route_feasibility_summary.csv
+  ais_route_distance_duration_estimates.parquet
+  ais_route_land_crossing_audit.parquet
+  ais_route_land_crossing_results.parquet
+  geodesic_route_land_crossing_audit.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 114
+MATCHED KEYWORDS: ['route_candidates', 'ais_route']
+------------------------------------------------------------------------------------------
+  LINE 23: REPORT_DIR = (
+  LINE 28: REPORT_DIR / "ais_maritime_route_feasibility.parquet"
+  LINE 32: REPORT_DIR / "ais_port_transitions_feasible.parquet"
+  LINE 35: OUTPUT_FILE = (
+  LINE 36: REPORT_DIR / "ais_route_candidate_validation.parquet"
+  LINE 40: REPORT_DIR / "ais_validated_route_candidates.parquet"
+  LINE 44: REPORT_DIR / "ais_route_candidate_validation_summary.csv"
+  LINE 57: routes = pd.read_parquet(INPUT_FILE)
+  LINE 58: transitions = pd.read_parquet(TRANSITION_FILE)
+  LINE 359: routes.to_parquet(OUTPUT_FILE, index=False)
+  LINE 361: candidates.to_parquet(
+  LINE 366: summary.to_csv(SUMMARY_FILE, index=False)
+  LINE 369: print("Complete validation dataset:", OUTPUT_FILE)
+FILES REFERENCED:
+  ais_maritime_route_feasibility.parquet
+  ais_port_transitions_feasible.parquet
+  ais_route_candidate_validation.parquet
+  ais_route_candidate_validation_summary.csv
+  ais_validated_route_candidates.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 115
+MATCHED KEYWORDS: ['ais_route']
+------------------------------------------------------------------------------------------
+  LINE 18: REPORT_DIR = BASE_DIR / "reports" / "maritime_route_evaluation"
+  LINE 20: INPUT_FILE = REPORT_DIR / "ais_route_candidate_validation.parquet"
+  LINE 22: OUTPUT_FILE = REPORT_DIR / "green_fleet_route_network.parquet"
+  LINE 23: CANDIDATE_FILE = REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 24: SUMMARY_FILE = REPORT_DIR / "green_fleet_route_network_summary.csv"
+  LINE 29: routes = pd.read_parquet(INPUT_FILE)
+  LINE 224: routes.to_parquet(OUTPUT_FILE, index=False)
+  LINE 226: optimization_candidates.to_parquet(
+  LINE 254: summary.to_csv(SUMMARY_FILE, index=False)
+  LINE 256: NODE_FILE = REPORT_DIR / "green_fleet_route_network_nodes.csv"
+  LINE 257: nodes.to_csv(NODE_FILE, index=False)
+  LINE 260: print("Final route network:", OUTPUT_FILE)
+FILES REFERENCED:
+  ais_route_candidate_validation.parquet
+  green_fleet_optimization_candidates.parquet
+  green_fleet_route_network.parquet
+  green_fleet_route_network_nodes.csv
+  green_fleet_route_network_summary.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 125
+MATCHED KEYWORDS: ['route_candidates', 'ais_route']
+------------------------------------------------------------------------------------------
+  LINE 19: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 20: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 25: / "ais_port_transitions_feasible.parquet",
+  LINE 28: REPORT_DIR / "ais_validated_directed_route_graph_edges.parquet",
+  LINE 31: REPORT_DIR / "ais_route_distance_duration_estimates.parquet",
+  LINE 33: "ROUTE_CANDIDATES":
+  LINE 34: REPORT_DIR / "green_fleet_optimization_candidates.parquet",
+  LINE 37: REPORT_DIR / "green_fleet_route_network.parquet"
+  LINE 95: df = pd.read_parquet(path)
+  LINE 149: schema_path = REPORT_DIR / "ais_route_weather_reference_schema.csv"
+  LINE 150: temporal_path = REPORT_DIR / "ais_route_weather_temporal_coverage.csv"
+  LINE 152: schema_df.to_csv(schema_path, index=False)
+  LINE 153: temporal_df.to_csv(temporal_path, index=False)
+FILES REFERENCED:
+  ais_port_transitions_feasible.parquet
+  ais_route_distance_duration_estimates.parquet
+  ais_route_weather_reference_schema.csv
+  ais_route_weather_temporal_coverage.csv
+  ais_validated_directed_route_graph_edges.parquet
+  green_fleet_optimization_candidates.parquet
+  green_fleet_route_network.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 128
+MATCHED KEYWORDS: ['ais_route']
+------------------------------------------------------------------------------------------
+  LINE 18: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 20: INPUT = REPORT_DIR / "ais_port_transitions_feasible.parquet"
+  LINE 25: df = pd.read_parquet(INPUT)
+  LINE 216: "ais_historical_yearly_coverage.csv": yearly,
+  LINE 217: "ais_historical_monthly_coverage.csv": monthly,
+  LINE 218: "ais_observation_gap_distribution.csv": gap_summary,
+  LINE 219: "ais_route_historical_coverage.csv": route_coverage
+  LINE 224: path = REPORT_DIR / filename
+  LINE 225: frame.to_csv(path, index=False)
+FILES REFERENCED:
+  ais_historical_monthly_coverage.csv
+  ais_historical_yearly_coverage.csv
+  ais_observation_gap_distribution.csv
+  ais_port_transitions_feasible.parquet
+  ais_route_historical_coverage.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 130
+MATCHED KEYWORDS: ['route_candidates']
+------------------------------------------------------------------------------------------
+  LINE 20: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 23: REPORT_DIR / "green_fleet_optimization_candidates.parquet",
+  LINE 24: REPORT_DIR / "ais_validated_route_candidates.parquet"
+  LINE 37: routes = pd.read_parquet(candidate_file)
+  LINE 284: output = REPORT_DIR / "historical_weather_api_connectivity_test.csv"
+  LINE 285: test_summary.to_csv(output, index=False)
+FILES REFERENCED:
+  ais_validated_route_candidates.parquet
+  green_fleet_optimization_candidates.parquet
+  historical_weather_api_connectivity_test.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 133
+MATCHED KEYWORDS: ['route_path']
+------------------------------------------------------------------------------------------
+  LINE 15: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 18: REPORT_DIR /
+  LINE 19: "historical_marine_weather_sample_observations.csv"
+  LINE 23: REPORT_DIR /
+  LINE 24: "historical_marine_weather_api_coverage.csv"
+  LINE 33: weather = pd.read_csv(INPUT)
+  LINE 34: coverage = pd.read_csv(COVERAGE_FILE)
+  LINE 202: REPORT_DIR / "historical_marine_weather_variable_quality.csv"
+  LINE 206: REPORT_DIR / "historical_marine_weather_value_range_quality.csv"
+  LINE 209: route_path = (
+  LINE 210: REPORT_DIR / "historical_marine_weather_sample_quality_by_route.csv"
+  LINE 213: variable_quality.to_csv(variable_path, index=False)
+  LINE 214: range_quality.to_csv(range_path, index=False)
+  LINE 215: route_quality.to_csv(route_path, index=False)
+  LINE 220: print(route_path)
+FILES REFERENCED:
+  historical_marine_weather_api_coverage.csv
+  historical_marine_weather_sample_observations.csv
+  historical_marine_weather_sample_quality_by_route.csv
+  historical_marine_weather_value_range_quality.csv
+  historical_marine_weather_variable_quality.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 135
+MATCHED KEYWORDS: ['route_path']
+------------------------------------------------------------------------------------------
+  LINE 22: "candidate_routes_historical_marine_weather.parquet"
+  LINE 25: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 26: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 31: df = pd.read_parquet(DATA_FILE)
+  LINE 228: REPORT_DIR / "marine_weather_complete_variable_quality.csv"
+  LINE 232: REPORT_DIR / "marine_weather_hourly_coverage_validation.csv"
+  LINE 235: route_path = (
+  LINE 236: REPORT_DIR / "marine_weather_route_coverage_validation.csv"
+  LINE 239: quality_df.to_csv(quality_path, index=False)
+  LINE 240: coverage.to_csv(coverage_path, index=False)
+  LINE 241: route_summary.to_csv(route_path, index=False)
+  LINE 246: print(route_path)
+FILES REFERENCED:
+  candidate_routes_historical_marine_weather.parquet
+  marine_weather_complete_variable_quality.csv
+  marine_weather_hourly_coverage_validation.csv
+  marine_weather_route_coverage_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 138
+MATCHED KEYWORDS: ['route_land', 'ais_route', 'searoute', 'route_path']
+------------------------------------------------------------------------------------------
+  LINE 34: "searoute",
+  LINE 124: "searoute",
+  LINE 125: "pysearoute"
+  LINE 152: "green_fleet_route_network.parquet",
+  LINE 153: "green_fleet_optimization_candidates.parquet",
+  LINE 154: "ais_maritime_route_feasibility.parquet",
+  LINE 155: "ais_candidate_maritime_routes.parquet",
+  LINE 156: "ais_validated_directed_route_graph_edges.parquet",
+  LINE 157: "ais_route_land_crossing_audit.parquet"
+  LINE 169: frame = pd.read_parquet(path)
+  LINE 200: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 201: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 204: REPORT_DIR / "maritime_navigation_dataset_inventory.csv"
+  LINE 208: REPORT_DIR / "maritime_routing_library_inventory.csv"
+  LINE 211: route_path = (
+  LINE 212: REPORT_DIR / "maritime_route_network_file_inventory.csv"
+  LINE 215: inventory.to_csv(inventory_path, index=False)
+  LINE 216: library_df.to_csv(library_path, index=False)
+  LINE 217: route_inventory.to_csv(route_path, index=False)
+  LINE 222: print(route_path)
+FILES REFERENCED:
+  ais_candidate_maritime_routes.parquet
+  ais_maritime_route_feasibility.parquet
+  ais_route_land_crossing_audit.parquet
+  ais_validated_directed_route_graph_edges.parquet
+  green_fleet_optimization_candidates.parquet
+  green_fleet_route_network.parquet
+  maritime_navigation_dataset_inventory.csv
+  maritime_route_network_file_inventory.csv
+  maritime_routing_library_inventory.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 139
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 12: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 22: library_file = REPORT_DIR / "maritime_routing_library_inventory.csv"
+  LINE 27: libraries = pd.read_csv(library_file)
+  LINE 44: "searoute",
+  LINE 45: "pysearoute",
+  LINE 82: for package in ["searoute", "pysearoute"]:
+  LINE 103: REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 107: REPORT_DIR / "green_fleet_route_network.parquet"
+  LINE 116: frame = pd.read_parquet(path)
+  LINE 137: output_file = REPORT_DIR / "maritime_routing_engine_readiness.csv"
+  LINE 139: engine_df.to_csv(output_file, index=False)
+  LINE 142: print(output_file)
+FILES REFERENCED:
+  green_fleet_optimization_candidates.parquet
+  green_fleet_route_network.parquet
+  maritime_routing_engine_readiness.csv
+  maritime_routing_library_inventory.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 140
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 1: %pip install searoute
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 141
+MATCHED KEYWORDS: ['searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92C: SEAROUTE IMPORT AND FUNCTIONALITY TEST
+  LINE 7: import searoute
+  LINE 11: print("PHASE 5 - CELL 92C: SEAROUTE IMPORT AND FUNCTIONALITY TEST")
+  LINE 19: print("SeaRoute module:", searoute.__file__)
+  LINE 20: print("SeaRoute version:", metadata.version("searoute"))
+  LINE 26: if not callable(getattr(searoute, "searoute", None)):
+  LINE 27: raise RuntimeError("SeaRoute routing function unavailable.")
+  LINE 29: print("searoute(): AVAILABLE")
+  LINE 40: route = searoute.searoute(
+  LINE 46: raise RuntimeError("SeaRoute returned no route.")
+  LINE 48: geometry = route.get("geometry", {})
+  LINE 49: coordinates = geometry.get("coordinates", [])
+  LINE 52: raise RuntimeError("SeaRoute returned empty route geometry.")
+  LINE 58: print("Route geometry type:", geometry.get("type"))
+  LINE 63: # 4. ROUTE GEOMETRY VALIDATION
+  LINE 65: print("\n4. ROUTE GEOMETRY VALIDATION")
+  LINE 69: route_coordinates = np.asarray(coordinates, dtype=float)
+  LINE 71: print("Coordinate shape:", route_coordinates.shape)
+  LINE 73: route_coordinates[:, 0].min(),
+  LINE 75: route_coordinates[:, 0].max())
+  LINE 78: route_coordinates[:, 1].min(),
+  LINE 80: route_coordinates[:, 1].max())
+  LINE 83: not np.isfinite(route_coordinates).all()
+  LINE 84: or (np.abs(route_coordinates[:, 0]) > 180).any()
+  LINE 85: or (np.abs(route_coordinates[:, 1]) > 90).any()
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 142
+MATCHED KEYWORDS: ['searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92D: SEAROUTE EVALUATION OF CANDIDATE MARITIME ROUTES
+  LINE 9: import searoute
+  LINE 14: print("PHASE 5 - CELL 92D: SEAROUTE CANDIDATE ROUTE EVALUATION")
+  LINE 19: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 20: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+  LINE 23: REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 29: candidates = pd.read_parquet(CANDIDATE_FILE)
+  LINE 75: # 3. ROUTE DISTANCE AND GEOMETRY CALCULATION
+  LINE 78: print("\n3. CALCULATING SEAROUTE DISTANCES")
+  LINE 107: "SeaRoute_Distance_KM": np.nan,
+  LINE 108: "SeaRoute_Duration_Hours": np.nan,
+  LINE 110: "Geometry_Type": None,
+  LINE 115: "Route_Coordinates": None,
+  LINE 131: # SeaRoute network routing
+  LINE 132: route = searoute.searoute(
+  LINE 137: geometry = route.get("geometry", {})
+  LINE 138: coordinates = geometry.get("coordinates", [])
+  LINE 141: raise ValueError("Empty route geometry")
+  LINE 164: raise ValueError("Invalid SeaRoute distance")
+  LINE 178: "SeaRoute_Distance_KM": sea_distance,
+  LINE 179: "SeaRoute_Duration_Hours": route["properties"].get(
+  LINE 186: "Geometry_Type": geometry.get("type"),
+  LINE 191: "Route_Coordinates": json.dumps(
+  LINE 205: f"Sea distance: {record['SeaRoute_Distance_KM']}"
+  LINE 232: "Mean SeaRoute distance (km):",
+  LINE 233: round(success["SeaRoute_Distance_KM"].mean(), 2)
+  LINE 237: "Mean SeaRoute/geodesic ratio:",
+  LINE 257: OUTPUT_FILE = (
+  LINE 258: REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 262: REPORT_DIR / "searoute_candidate_route_evaluation.csv"
+  LINE 265: route_results.to_parquet(
+  LINE 266: OUTPUT_FILE,
+  LINE 271: columns=["Route_Coordinates"]
+  LINE 272: ).to_csv(
+  LINE 277: print("Detailed route results:", OUTPUT_FILE)
+  LINE 285: "SeaRoute_Distance_KM",
+FILES REFERENCED:
+  green_fleet_optimization_candidates.parquet
+  searoute_candidate_route_evaluation.csv
+  searoute_candidate_route_evaluation.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 143
+MATCHED KEYWORDS: ['searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92E: SEAROUTE ENDPOINT SNAPPING AND DISTANCE VALIDATION
+  LINE 13: print("PHASE 5 - CELL 92E: SEAROUTE ENDPOINT AND DISTANCE VALIDATION")
+  LINE 18: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 21: REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 27: df = pd.read_parquet(INPUT_FILE)
+  LINE 41: coordinates = json.loads(row["Route_Coordinates"])
+  LINE 48: route_distance = row["SeaRoute_Distance_KM"]
+  LINE 56: "SeaRoute_KM": route_distance,
+  LINE 61: "Route_Coordinates": len(coordinates),
+  LINE 62: "Geometry_Start_Lon": coordinates[0, 0],
+  LINE 63: "Geometry_Start_Lat": coordinates[0, 1],
+  LINE 64: "Geometry_End_Lon": coordinates[-1, 0],
+  LINE 65: "Geometry_End_Lat": coordinates[-1, 1],
+  LINE 73: columns=["Geometry_Start_Lon", "Geometry_Start_Lat",
+  LINE 74: "Geometry_End_Lon", "Geometry_End_Lat"]
+  LINE 104: audit_df["SeaRoute_Shorter_Than_Geodesic"] = (
+  LINE 105: audit_df["SeaRoute_KM"] < audit_df["Geodesic_KM"] * 0.99
+  LINE 114: audit_df["SeaRoute_KM"] < 10
+  LINE 119: audit_df["SeaRoute_Shorter_Than_Geodesic"].sum()
+  LINE 155: if row["SeaRoute_Shorter_Than_Geodesic"]:
+  LINE 158: return "PRELIMINARY_GEOMETRY_PASS"
+  LINE 167: ["Route_ID", "SeaRoute_KM", "Origin_Snap_KM",
+  LINE 179: OUTPUT_FILE = (
+  LINE 180: REPORT_DIR / "searoute_endpoint_snapping_validation.csv"
+  LINE 185: "Geometry_Start_Lon",
+  LINE 186: "Geometry_Start_Lat",
+  LINE 187: "Geometry_End_Lon",
+  LINE 188: "Geometry_End_Lat"
+  LINE 190: ).to_csv(OUTPUT_FILE, index=False)
+  LINE 193: print(OUTPUT_FILE)
+FILES REFERENCED:
+  searoute_candidate_route_evaluation.parquet
+  searoute_endpoint_snapping_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 144
+MATCHED KEYWORDS: ['route_geometry', 'searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92F: SEAROUTE GEOMETRY LAND-CROSSING VALIDATION
+  LINE 12: from shapely.geometry import Point
+  LINE 18: print("PHASE 5 - CELL 92F: SEAROUTE LAND-CROSSING VALIDATION")
+  LINE 23: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 26: REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 32: "ne_10m_admin_0_countries.shp"
+  LINE 47: land = gpd.read_file(LAND_FILE)
+  LINE 50: raise ValueError("Land geometry CRS is undefined.")
+  LINE 55: land.geometry.notna() & ~land.geometry.is_empty
+  LINE 58: land["geometry"] = land.geometry.make_valid()
+  LINE 60: land_union = unary_union(land.geometry.tolist())
+  LINE 65: print("Land geometry valid:", land_union.is_valid)
+  LINE 68: # 2. LOAD SEAROUTE GEOMETRIES
+  LINE 71: print("\n2. LOADING SEAROUTE ROUTES")
+  LINE 73: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 93: "SeaRoute_Distance_KM": row["SeaRoute_Distance_KM"],
+  LINE 98: "Route_Geometry_Valid": False
+  LINE 104: json.loads(row["Route_Coordinates"]),
+  LINE 113: raise ValueError("Invalid route geometry.")
+  LINE 115: record["Route_Geometry_Valid"] = True
+  LINE 242: "SeaRoute_Distance_KM",
+  LINE 255: OUTPUT_FILE = (
+  LINE 256: REPORT_DIR / "searoute_candidate_land_crossing_validation.csv"
+  LINE 259: audit.to_csv(OUTPUT_FILE, index=False)
+  LINE 262: print(OUTPUT_FILE)
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+  searoute_candidate_land_crossing_validation.csv
+  searoute_candidate_route_evaluation.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 145
+MATCHED KEYWORDS: ['route_land', 'searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: from shapely.geometry import Point
+  LINE 21: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 23: ROUTE_FILE = REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 28: "ne_10m_admin_0_countries.shp"
+  LINE 31: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 32: land = gpd.read_file(LAND_FILE).to_crs("EPSG:4326")
+  LINE 35: land.geometry.notna() & ~land.geometry.is_empty
+  LINE 38: land["geometry"] = land.geometry.make_valid()
+  LINE 53: json.loads(row["Route_Coordinates"]),
+  LINE 111: land.geometry.covers(point)
+  LINE 140: print("\n3. ROUTE GEOMETRY DETAILS")
+  LINE 146: coords = json.loads(row["Route_Coordinates"])
+  LINE 151: print("SeaRoute distance (km):", row["SeaRoute_Distance_KM"])
+  LINE 152: print("Geometry coordinates:", coords)
+  LINE 156: output = REPORT_DIR / "searoute_land_intersection_details.csv"
+  LINE 158: details.to_csv(output, index=False)
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+  searoute_candidate_route_evaluation.parquet
+  searoute_land_intersection_details.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 146
+MATCHED KEYWORDS: ['searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: from shapely.geometry import Point
+  LINE 22: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 24: ROUTE_FILE = REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 29: "ne_10m_admin_0_countries.shp"
+  LINE 32: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 33: land = gpd.read_file(LAND_FILE).to_crs("EPSG:4326")
+  LINE 36: land.geometry.notna() & ~land.geometry.is_empty
+  LINE 39: land["geometry"] = land.geometry.make_valid()
+  LINE 41: land_union = unary_union(land.geometry.tolist())
+  LINE 60: json.loads(row["Route_Coordinates"]),
+  LINE 143: "SeaRoute_Distance_KM": row["SeaRoute_Distance_KM"],
+  LINE 144: "Total_Geometry_Distance_KM": total_distance,
+  LINE 178: output = REPORT_DIR / "searoute_corrected_land_intersection_validation.csv"
+  LINE 180: result_df.to_csv(output, index=False)
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+  searoute_candidate_route_evaluation.parquet
+  searoute_corrected_land_intersection_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 147
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 9: from shapely.geometry import Point
+  LINE 21: "processed" / "provisional_port_inventory.parquet"
+  LINE 27: "ne_10m_coastline.shp"
+  LINE 30: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 32: ports = pd.read_parquet(PORT_FILE)
+  LINE 33: coast = gpd.read_file(COAST_FILE).to_crs("EPSG:4326")
+  LINE 46: coast_geometries = coast.geometry.tolist()
+  LINE 109: output = REPORT_DIR / "flagged_route_port_coordinate_investigation.csv"
+  LINE 111: result.to_csv(output, index=False)
+FILES REFERENCED:
+  flagged_route_port_coordinate_investigation.csv
+  ne_10m_coastline.shp
+  provisional_port_inventory.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 148
+MATCHED KEYWORDS: ['route_land', 'searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: from shapely.geometry import Point, LineString
+  LINE 25: "processed" / "provisional_port_inventory.parquet"
+  LINE 30: "searoute_candidate_route_evaluation.parquet"
+  LINE 36: "ne_10m_admin_0_countries.shp"
+  LINE 39: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 41: ports = pd.read_parquet(PORT_FILE)
+  LINE 42: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 44: land = gpd.read_file(LAND_FILE).to_crs("EPSG:4326")
+  LINE 45: land = land[land.geometry.notna() & ~land.geometry.is_empty].copy()
+  LINE 46: land["geometry"] = land.geometry.make_valid()
+  LINE 48: land_union = unary_union(land.geometry.tolist())
+  LINE 99: coordinates = json.loads(row["Route_Coordinates"])
+  LINE 107: "Route_Length_KM": geod.geometry_length(line) / 1000,
+  LINE 111: geod.geometry_length(
+  LINE 146: port_output = REPORT_DIR / "flagged_port_land_containment.csv"
+  LINE 147: route_output = REPORT_DIR / "flagged_route_land_containment.csv"
+  LINE 149: port_audit.to_csv(port_output, index=False)
+  LINE 150: route_audit.to_csv(route_output, index=False)
+FILES REFERENCED:
+  flagged_port_land_containment.csv
+  flagged_route_land_containment.csv
+  ne_10m_admin_0_countries.shp
+  provisional_port_inventory.parquet
+  searoute_candidate_route_evaluation.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 152
+MATCHED KEYWORDS: ['route_candidates', 'searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 10: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 12: ports = pd.read_parquet(
+  LINE 14: "processed" / "provisional_port_inventory.parquet"
+  LINE 17: ais_file = REPORT_DIR / "port_nearest_ais_endpoint_distance.csv"
+  LINE 19: ais = pd.read_csv(ais_file) if ais_file.exists() else pd.DataFrame()
+  LINE 84: classification["SeaRoute_Status"] = (
+  LINE 85: "EXCLUDED_FROM_NAVIGABLE_ROUTE_CANDIDATES"
+  LINE 90: "connecting SeaRoute geometry is entirely within land"
+  LINE 95: output = REPORT_DIR / "flagged_port_final_validation_status.csv"
+  LINE 97: classification.to_csv(output, index=False)
+FILES REFERENCED:
+  flagged_port_final_validation_status.csv
+  port_nearest_ais_endpoint_distance.csv
+  provisional_port_inventory.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 153
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92L: FINAL SEAROUTE CANDIDATE SCREENING
+  LINE 10: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 12: ROUTE_FILE = REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 13: ENDPOINT_FILE = REPORT_DIR / "searoute_endpoint_snapping_validation.csv"
+  LINE 14: LAND_FILE = REPORT_DIR / "searoute_corrected_land_intersection_validation.csv"
+  LINE 15: PORT_STATUS_FILE = REPORT_DIR / "flagged_port_final_validation_status.csv"
+  LINE 18: print("PHASE 5 - CELL 92L: FINAL SEAROUTE CANDIDATE SCREENING")
+  LINE 25: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 26: endpoint = pd.read_csv(ENDPOINT_FILE)
+  LINE 27: land = pd.read_csv(LAND_FILE)
+  LINE 28: port_status = pd.read_csv(PORT_STATUS_FILE)
+  LINE 106: "SeaRoute_Distance_KM",
+  LINE 135: final_file = REPORT_DIR / "searoute_final_candidate_screening.parquet"
+  LINE 136: summary_file = REPORT_DIR / "searoute_final_candidate_screening.csv"
+  LINE 138: df.to_parquet(final_file, index=False)
+  LINE 139: df.to_csv(summary_file, index=False)
+FILES REFERENCED:
+  flagged_port_final_validation_status.csv
+  searoute_candidate_route_evaluation.parquet
+  searoute_corrected_land_intersection_validation.csv
+  searoute_endpoint_snapping_validation.csv
+  searoute_final_candidate_screening.csv
+  searoute_final_candidate_screening.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 154
+MATCHED KEYWORDS: ['searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92M: COMPLETE SEAROUTE LAND-VALIDATION COVERAGE
+  LINE 12: from shapely.geometry import Point
+  LINE 22: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 24: ROUTE_FILE = REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 29: "ne_10m_admin_0_countries.shp"
+  LINE 32: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 34: land = gpd.read_file(LAND_FILE).to_crs("EPSG:4326")
+  LINE 36: land.geometry.notna() & ~land.geometry.is_empty
+  LINE 39: land["geometry"] = land.geometry.make_valid()
+  LINE 41: land_union = unary_union(land.geometry.tolist())
+  LINE 56: json.loads(row["Route_Coordinates"]),
+  LINE 127: "SeaRoute_Distance_KM": row["SeaRoute_Distance_KM"],
+  LINE 128: "Geometry_Distance_KM": total_distance,
+  LINE 160: output = REPORT_DIR / "searoute_complete_land_validation.csv"
+  LINE 162: audit.to_csv(output, index=False)
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+  searoute_candidate_route_evaluation.parquet
+  searoute_complete_land_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 155
+MATCHED KEYWORDS: ['searoute', 'route_coordinates', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: from shapely.geometry import Point
+  LINE 22: REPORT_DIR = BASE / "reports" / "maritime_route_evaluation"
+  LINE 24: ROUTE_FILE = REPORT_DIR / "searoute_candidate_route_evaluation.parquet"
+  LINE 29: "ne_10m_admin_0_countries.shp"
+  LINE 32: routes = pd.read_parquet(ROUTE_FILE)
+  LINE 33: land = gpd.read_file(LAND_FILE).to_crs("EPSG:4326")
+  LINE 36: land.geometry.notna() & ~land.geometry.is_empty
+  LINE 39: land["geometry"] = land.geometry.make_valid()
+  LINE 41: prepared_land = prep(unary_union(land.geometry.tolist()))
+  LINE 49: json.loads(row["Route_Coordinates"]),
+  LINE 74: print("\n1. ROUTE GEOMETRY")
+  LINE 77: print("SeaRoute distance (km):", round(row["SeaRoute_Distance_KM"], 3))
+  LINE 78: print("Geometry distance (km):", round(total_distance, 3))
+  LINE 122: land.geometry.covers(point)
+  LINE 164: output = REPORT_DIR / "route_00057_land_intersection_diagnostics.csv"
+  LINE 166: hit_df.to_csv(output, index=False)
+FILES REFERENCED:
+  ne_10m_admin_0_countries.shp
+  route_00057_land_intersection_diagnostics.csv
+  searoute_candidate_route_evaluation.parquet
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 156
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92O: SEAROUTE ALTERNATIVE-ROUTING CAPABILITY
+  LINE 7: import searoute
+  LINE 10: print("PHASE 5 - CELL 92O: SEAROUTE ALTERNATIVE-ROUTING CAPABILITY")
+  LINE 19: print("SeaRoute version:", getattr(searoute, "__version__", "Not exposed"))
+  LINE 20: print("Module location:", searoute.__file__)
+  LINE 29: print(inspect.signature(searoute.searoute))
+  LINE 32: print(inspect.getdoc(searoute.searoute))
+  LINE 40: for name in dir(searoute):
+  LINE 45: obj = getattr(searoute, name)
+  LINE 62: print(inspect.getfile(searoute.searoute))
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 157
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92P: SEAROUTE NETWORK AND RESTRICTION INSPECTION
+  LINE 7: import searoute
+  LINE 8: from searoute.classes.marnet import Marnet
+  LINE 9: from searoute.classes.ports import Ports
+  LINE 12: print("PHASE 5 - CELL 92P: SEAROUTE NETWORK INSPECTION")
+  LINE 19: print("\n1. SEAROUTE FUNCTION IMPLEMENTATION")
+  LINE 22: source = inspect.getsource(searoute.searoute)
+  LINE 81: package_path = inspect.getfile(searoute)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 158
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92Q: SEAROUTE NETWORK AND ALGORITHM DETAILS
+  LINE 7: import searoute
+  LINE 9: from searoute.classes.marnet import Marnet
+  LINE 10: from searoute.classes.ports import Ports
+  LINE 14: print("PHASE 5 - CELL 92Q: SEAROUTE NETWORK AND ALGORITHM DETAILS")
+  LINE 23: source = inspect.getsource(searoute.searoute)
+  LINE 89: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 130: from searoute.classes import passages
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 159
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92R: SEAROUTE MARITIME NETWORK STRUCTURE
+  LINE 7: import searoute
+  LINE 10: from searoute.classes.marnet import Marnet
+  LINE 68: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 101: / "searoute_marnet_source_inspection.txt"
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 160
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 7: import searoute
+  LINE 10: from searoute.classes.marnet import Marnet
+  LINE 73: # 4. SEAROUTE MODULE NETWORK REFERENCES
+  LINE 77: for name, obj in vars(searoute).items():
+  LINE 97: package_dir = Path(inspect.getfile(searoute)).parent
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 161
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92T: SEAROUTE NETWORK LOADING INVESTIGATION
+  LINE 7: import searoute
+  LINE 8: from searoute.classes.marnet import Marnet
+  LINE 41: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 80: "searoute.geo",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 162
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92U: SEAROUTE NETWORK GEOJSON DISCOVERY
+  LINE 7: import searoute
+  LINE 14: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 21: from searoute.classes import marnet
+  LINE 61: dist = distribution("searoute")
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 163
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 92V: LOAD AND INSPECT SEAROUTE MARITIME NETWORK
+  LINE 7: import searoute
+  LINE 11: from searoute.classes.marnet import Marnet
+  LINE 21: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 23: NETWORK_FILE = package_dir / "data" / "marnet_searoute.geojson"
+  LINE 24: PORTS_FILE = package_dir / "data" / "ports.geojson"
+  LINE 25: SEGMENT_FILE = package_dir / "data" / "segment.geojson"
+  LINE 129: REPORT_DIR = Path(
+  LINE 147: output = REPORT_DIR / "searoute_maritime_network_audit.json"
+FILES REFERENCED:
+  marnet_searoute.geojson
+  ports.geojson
+  searoute_maritime_network_audit.json
+  segment.geojson
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 164
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 19: from searoute.classes.marnet import Marnet
+  LINE 22: import searoute
+  LINE 24: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 27: str(package_dir / "data" / "marnet_searoute.geojson")
+  LINE 36: ) / "green_fleet_optimization_candidates.parquet"
+  LINE 41: routes = pd.read_parquet(candidate_path)
+  LINE 156: report_dir = Path(
+  LINE 160: output = report_dir / "searoute_candidate_graph_connectivity.csv"
+  LINE 162: result_df.to_csv(output, index=False)
+FILES REFERENCED:
+  green_fleet_optimization_candidates.parquet
+  marnet_searoute.geojson
+  searoute_candidate_graph_connectivity.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 165
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 10: import searoute
+  LINE 15: from searoute.classes.marnet import Marnet
+  LINE 23: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 26: str(package_dir / "data" / "marnet_searoute.geojson")
+  LINE 31: / "green_fleet_optimization_candidates.parquet"
+  LINE 34: routes = pd.read_parquet(candidate_path)
+  LINE 187: report_dir = Path(
+  LINE 191: output = report_dir / "searoute_accurate_graph_snapping_validation.csv"
+  LINE 193: result_df.to_csv(output, index=False)
+FILES REFERENCED:
+  green_fleet_optimization_candidates.parquet
+  marnet_searoute.geojson
+  searoute_accurate_graph_snapping_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 166
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 11: import searoute
+  LINE 14: from shapely.geometry import Point
+  LINE 18: from searoute.classes.marnet import Marnet
+  LINE 26: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 29: str(package_dir / "data" / "marnet_searoute.geojson")
+  LINE 32: # 2. LOAD LAND GEOMETRY
+  LINE 36: r"\countries\ne_10m_admin_0_countries.shp"
+  LINE 42: land_gdf = gpd.read_file(land_file).to_crs("EPSG:4326")
+  LINE 45: land_gdf.geometry.dropna().tolist()
+  LINE 56: ) / "searoute_accurate_graph_snapping_validation.csv"
+  LINE 58: validation = pd.read_csv(validation_file)
+  LINE 163: report_dir = Path(
+  LINE 167: output = report_dir / "route_00057_alternative_path_validation.csv"
+  LINE 169: result_df.to_csv(output, index=False)
+FILES REFERENCED:
+  \countries\ne_10m_admin_0_countries.shp
+  marnet_searoute.geojson
+  route_00057_alternative_path_validation.csv
+  searoute_accurate_graph_snapping_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 167
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: from shapely.geometry import Point
+  LINE 21: REPORT_DIR = Path(
+  LINE 27: input_file = REPORT_DIR / "route_00057_alternative_path_validation.csv"
+  LINE 29: alternatives = pd.read_csv(input_file)
+  LINE 47: # 2. LOAD LAND GEOMETRY
+  LINE 51: r"\countries\ne_10m_admin_0_countries.shp"
+  LINE 54: land_gdf = gpd.read_file(land_file).to_crs("EPSG:4326")
+  LINE 57: land_gdf.geometry.dropna().tolist()
+  LINE 154: REPORT_DIR / "searoute_accurate_graph_snapping_validation.csv"
+  LINE 157: snap_data = pd.read_csv(validation_file)
+  LINE 184: pd.DataFrame(segment_results).to_csv(
+  LINE 185: REPORT_DIR / "route_00057_alternative_5_segment_validation.csv",
+  LINE 189: pd.DataFrame(land_hits).to_csv(
+  LINE 190: REPORT_DIR / "route_00057_alternative_5_land_intersections.csv",
+  LINE 207: summary.to_csv(
+  LINE 208: REPORT_DIR / "route_00057_alternative_5_final_validation.csv",
+FILES REFERENCED:
+  \countries\ne_10m_admin_0_countries.shp
+  route_00057_alternative_5_final_validation.csv
+  route_00057_alternative_5_land_intersections.csv
+  route_00057_alternative_5_segment_validation.csv
+  route_00057_alternative_path_validation.csv
+  searoute_accurate_graph_snapping_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 168
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 12: from shapely.geometry import Point
+  LINE 21: REPORT_DIR = Path(
+  LINE 27: candidates = pd.read_parquet(
+  LINE 28: REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 35: alternatives = pd.read_csv(
+  LINE 36: REPORT_DIR / "route_00057_alternative_path_validation.csv"
+  LINE 66: # 2. LOAD LAND GEOMETRY
+  LINE 70: r"\countries\ne_10m_admin_0_countries.shp"
+  LINE 73: land_gdf = gpd.read_file(land_file).to_crs("EPSG:4326")
+  LINE 76: land_gdf.geometry.dropna().tolist()
+  LINE 196: pd.DataFrame(results).to_csv(
+  LINE 197: REPORT_DIR / "route_00057_alternative_5_port_access.csv",
+  LINE 214: pd.DataFrame(land_details).to_csv(
+  LINE 215: REPORT_DIR / "route_00057_alternative_5_access_land_hits.csv",
+  LINE 229: summary.to_csv(
+  LINE 230: REPORT_DIR / "route_00057_alternative_5_access_summary.csv",
+FILES REFERENCED:
+  \countries\ne_10m_admin_0_countries.shp
+  green_fleet_optimization_candidates.parquet
+  route_00057_alternative_5_access_land_hits.csv
+  route_00057_alternative_5_access_summary.csv
+  route_00057_alternative_5_port_access.csv
+  route_00057_alternative_path_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 169
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 11: import searoute
+  LINE 15: from shapely.geometry import Point
+  LINE 19: from searoute.classes.marnet import Marnet
+  LINE 25: REPORT_DIR = Path(
+  LINE 31: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 34: str(package_dir / "data" / "marnet_searoute.geojson")
+  LINE 46: # 2. LOAD LAND GEOMETRY
+  LINE 50: r"\countries\ne_10m_admin_0_countries.shp"
+  LINE 53: land_gdf = gpd.read_file(land_file).to_crs("EPSG:4326")
+  LINE 56: land_gdf.geometry.dropna().tolist()
+  LINE 174: output = REPORT_DIR / "alternative_port_access_nodes.csv"
+  LINE 176: result_df.to_csv(output, index=False)
+FILES REFERENCED:
+  \countries\ne_10m_admin_0_countries.shp
+  alternative_port_access_nodes.csv
+  marnet_searoute.geojson
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 170
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 93C: SEAROUTE PORT DATABASE VERIFICATION
+  LINE 8: import searoute
+  LINE 16: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 18: ports_file = package_dir / "data" / "ports.geojson"
+  LINE 23: # 1. LOAD SEAROUTE PORT DATABASE
+  LINE 25: ports_gdf = gpd.read_file(ports_file)
+  LINE 71: (local.geometry.x - lon) ** 2
+  LINE 72: + (local.geometry.y - lat) ** 2
+FILES REFERENCED:
+  ports.geojson
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 171
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 11: import searoute
+  LINE 15: from shapely.geometry import Point
+  LINE 19: from searoute.classes.marnet import Marnet
+  LINE 25: REPORT_DIR = Path(
+  LINE 29: # 1. REVISED REFERENCE COORDINATES FROM SEAROUTE PORT DATABASE
+  LINE 44: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 47: str(package_dir / "data" / "marnet_searoute.geojson")
+  LINE 61: # 3. LOAD LAND GEOMETRY
+  LINE 65: r"\countries\ne_10m_admin_0_countries.shp"
+  LINE 68: land_gdf = gpd.read_file(land_file).to_crs("EPSG:4326")
+  LINE 71: land_gdf.geometry.dropna().tolist()
+  LINE 170: # 6. REVISED SEAROUTE CALCULATION
+  LINE 172: print("\n6. REVISED SEAROUTE DISTANCE")
+  LINE 177: route_result = searoute.searoute(
+  LINE 194: print("Revised SeaRoute:", round(route_distance, 3), "km")
+  LINE 205: access_df.to_csv(
+  LINE 206: REPORT_DIR / "revised_port_coordinate_graph_access.csv",
+  LINE 224: coordinate_comparison.to_csv(
+  LINE 225: REPORT_DIR / "revised_port_coordinate_comparison.csv",
+  LINE 232: "Revised_SeaRoute_KM": route_distance,
+  LINE 236: route_summary.to_csv(
+  LINE 237: REPORT_DIR / "revised_port_searoute_comparison.csv",
+  LINE 244: print("Revised SeaRoute comparison")
+FILES REFERENCED:
+  \countries\ne_10m_admin_0_countries.shp
+  marnet_searoute.geojson
+  revised_port_coordinate_comparison.csv
+  revised_port_coordinate_graph_access.csv
+  revised_port_searoute_comparison.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 172
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 9: import searoute
+  LINE 13: from shapely.geometry import Point
+  LINE 19: from searoute.classes.marnet import Marnet
+  LINE 25: REPORT_DIR = Path(
+  LINE 31: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 34: str(package_dir / "data" / "marnet_searoute.geojson")
+  LINE 46: # 2. LOAD LAND GEOMETRY
+  LINE 50: r"\countries\ne_10m_admin_0_countries.shp"
+  LINE 53: land_gdf = gpd.read_file(land_file).to_crs("EPSG:4326")
+  LINE 56: land_gdf.geometry.dropna().tolist()
+  LINE 154: output = REPORT_DIR / "port_everglades_network_coverage.csv"
+  LINE 156: nearby.to_csv(output, index=False)
+FILES REFERENCED:
+  \countries\ne_10m_admin_0_countries.shp
+  marnet_searoute.geojson
+  port_everglades_network_coverage.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 173
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 93F: SEAROUTE PORT AND NETWORK COVERAGE INVESTIGATION
+  LINE 9: import searoute
+  LINE 17: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 19: ports_file = package_dir / "data" / "ports.geojson"
+  LINE 20: segment_file = package_dir / "data" / "segment.geojson"
+  LINE 21: network_file = package_dir / "data" / "marnet_searoute.geojson"
+  LINE 25: ports_gdf = gpd.read_file(ports_file)
+  LINE 53: segment_gdf = gpd.read_file(segment_file)
+  LINE 66: (ports_gdf.geometry.x - target_lon) ** 2
+  LINE 67: + (ports_gdf.geometry.y - target_lat) ** 2
+  LINE 81: "searoute.classes.ports",
+  LINE 82: "searoute.classes.marnet",
+  LINE 83: "searoute.searoute"
+  LINE 115: print("SeaRoute ports:", len(ports_gdf))
+  LINE 116: print("SeaRoute segments:", len(segment_gdf))
+FILES REFERENCED:
+  marnet_searoute.geojson
+  ports.geojson
+  segment.geojson
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 174
+MATCHED KEYWORDS: ['route_candidates', 'alternative_paths', 'alternative_access', 'route_land', 'searoute']
+------------------------------------------------------------------------------------------
+  LINE 10: REPORT_DIR = Path(
+  LINE 21: "route_candidates": "green_fleet_optimization_candidates.parquet",
+  LINE 22: "snapping": "searoute_accurate_graph_snapping_validation.csv",
+  LINE 23: "alternative_paths": "route_00057_alternative_path_validation.csv",
+  LINE 24: "alternative_access": "route_00057_alternative_5_port_access.csv",
+  LINE 25: "route_land": "route_00057_alternative_5_final_validation.csv"
+  LINE 32: path = REPORT_DIR / filename
+  LINE 37: loaded[key] = pd.read_parquet(path)
+  LINE 39: loaded[key] = pd.read_csv(path)
+  LINE 52: if "route_candidates" in loaded:
+  LINE 54: df = loaded["route_candidates"]
+  LINE 89: if "alternative_paths" in loaded:
+  LINE 92: loaded["alternative_paths"].to_string(index=False)
+  LINE 99: if "alternative_access" in loaded:
+  LINE 102: loaded["alternative_access"].to_string(index=False)
+  LINE 109: if "route_land" in loaded:
+  LINE 112: loaded["route_land"].to_string(index=False)
+FILES REFERENCED:
+  green_fleet_optimization_candidates.parquet
+  route_00057_alternative_5_final_validation.csv
+  route_00057_alternative_5_port_access.csv
+  route_00057_alternative_path_validation.csv
+  searoute_accurate_graph_snapping_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 175
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - CELL 93H: AIS CANDIDATE PORTS VS SEAROUTE PORT DATABASE
+  LINE 10: import searoute
+  LINE 21: REPORT_DIR = Path(
+  LINE 25: # 1. LOAD CANDIDATE ROUTES AND SEAROUTE PORTS
+  LINE 27: candidates = pd.read_parquet(
+  LINE 28: REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 31: package_dir = Path(inspect.getfile(searoute)).parent
+  LINE 33: searoute_ports = gpd.read_file(
+  LINE 34: package_dir / "data" / "ports.geojson"
+  LINE 57: searoute_ports["Normalized_Name"] = (
+  LINE 58: searoute_ports["name"].apply(normalize_name)
+  LINE 104: exact_matches = searoute_ports[
+  LINE 105: searoute_ports["Normalized_Name"] == normalized
+  LINE 123: matches = searoute_ports[
+  LINE 125: searoute_ports["Normalized_Name"].str.contains(
+  LINE 131: for name in searoute_ports["Normalized_Name"]
+  LINE 133: index=searoute_ports.index
+  LINE 137: searoute_ports["cty"].astype(str).str.upper()
+  LINE 140: ] if normalized else searoute_ports.iloc[0:0]
+  LINE 156: "SeaRoute_Port": None,
+  LINE 157: "SeaRoute_Code": None,
+  LINE 158: "SeaRoute_Longitude": np.nan,
+  LINE 159: "SeaRoute_Latitude": np.nan,
+  LINE 168: lon = float(match.geometry.x)
+  LINE 169: lat = float(match.geometry.y)
+  LINE 184: "SeaRoute_Port": match["name"],
+  LINE 185: "SeaRoute_Code": match["port"],
+  LINE 186: "SeaRoute_Longitude": lon,
+  LINE 187: "SeaRoute_Latitude": lat,
+  LINE 234: output = REPORT_DIR / "ais_candidate_ports_searoute_matches.csv"
+  LINE 236: match_df.to_csv(output, index=False)
+FILES REFERENCED:
+  ais_candidate_ports_searoute_matches.csv
+  green_fleet_optimization_candidates.parquet
+  ports.geojson
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 176
+MATCHED KEYWORDS: ['route_land', 'searoute']
+------------------------------------------------------------------------------------------
+  LINE 10: REPORT_DIR = Path(
+  LINE 20: routes = pd.read_parquet(
+  LINE 21: REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 24: snapping = pd.read_csv(
+  LINE 25: REPORT_DIR / "searoute_accurate_graph_snapping_validation.csv"
+  LINE 89: "Main_Route_Land_Status": land_status,
+  LINE 115: output = REPORT_DIR / "final_candidate_route_selection.csv"
+  LINE 117: selection.to_csv(output, index=False)
+FILES REFERENCED:
+  final_candidate_route_selection.csv
+  green_fleet_optimization_candidates.parquet
+  searoute_accurate_graph_snapping_validation.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 185
+MATCHED KEYWORDS: ['route_land']
+------------------------------------------------------------------------------------------
+  LINE 11: REPORT_DIR = ROOT / "reports" / "maritime_route_evaluation"
+  LINE 19: routes = pd.read_parquet(
+  LINE 20: REPORT_DIR / "green_fleet_optimization_candidates.parquet"
+  LINE 23: selection = pd.read_csv(
+  LINE 24: REPORT_DIR / "final_candidate_route_selection.csv"
+  LINE 27: fuel_compatibility = pd.read_csv(
+  LINE 28: REPORT_DIR / "fuel_model_feature_compatibility.csv"
+  LINE 35: ["Route_ID", "Selection_Decision", "Main_Route_Land_Status"]
+  LINE 178: output_file = REPORT_DIR / "multi_objective_optimization_readiness.csv"
+  LINE 179: model_file = REPORT_DIR / "optimization_fuel_model_readiness.csv"
+  LINE 181: readiness.to_csv(output_file, index=False)
+  LINE 182: model_summary.to_csv(model_file, index=False)
+  LINE 185: print(output_file)
+FILES REFERENCED:
+  final_candidate_route_selection.csv
+  fuel_model_feature_compatibility.csv
+  green_fleet_optimization_candidates.parquet
+  multi_objective_optimization_readiness.csv
+  optimization_fuel_model_readiness.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 187
+MATCHED KEYWORDS: ['route_path']
+------------------------------------------------------------------------------------------
+  LINE 14: REPORT_DIR = ROOT / "reports" / "maritime_route_evaluation"
+  LINE 24: weather = pd.read_parquet(
+  LINE 25: WEATHER_DIR / "route_00057_endpoint_weather.parquet"
+  LINE 28: historical = pd.read_parquet(
+  LINE 29: WEATHER_DIR / "candidate_routes_historical_marine_weather.parquet"
+  LINE 153: statistics_path = REPORT_DIR / "route_00057_weather_impact_statistics.csv"
+  LINE 154: classes_path = REPORT_DIR / "route_00057_wave_category_distribution.csv"
+  LINE 155: route_path = REPORT_DIR / "route_00057_weather_impact_assessment.csv"
+  LINE 157: weather_statistics.to_csv(statistics_path, index=False)
+  LINE 158: class_summary.to_csv(classes_path, index=False)
+  LINE 159: route_weather.to_csv(route_path, index=False)
+  LINE 182: REPORT_DIR / "route_00057_weather_impact_metadata.json",
+  LINE 191: print(route_path)
+FILES REFERENCED:
+  candidate_routes_historical_marine_weather.parquet
+  route_00057_endpoint_weather.parquet
+  route_00057_wave_category_distribution.csv
+  route_00057_weather_impact_assessment.csv
+  route_00057_weather_impact_metadata.json
+  route_00057_weather_impact_statistics.csv
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 193
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: import searoute as sr
+  LINE 13: route = sr.searoute(
+  LINE 29: print(f"\nSeaRoute distance: {distance_km:.2f} km")
+  LINE 30: print(f"SeaRoute distance: {distance_nm:.2f} nautical miles")
+  LINE 34: print("\nGeometry type:", route["geometry"]["type"])
+  LINE 36: len(route["geometry"]["coordinates"]))
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 194
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: from shapely.geometry import LineString, shape
+  LINE 16: coordinates = route["geometry"]["coordinates"]
+  LINE 20: land = gpd.read_file(
+  LINE 28: land_geometry = unary_union(land.geometry)
+  LINE 31: intersection = route_line.intersection(land_geometry)
+  LINE 46: print("Route intersects land:", route_line.intersects(land_geometry))
+  LINE 50: if route_line.intersects(land_geometry):
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 195
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import LineString, Point
+  LINE 14: coordinates = route["geometry"]["coordinates"]
+  LINE 17: land_geometry = unary_union(land.geometry)
+  LINE 19: intersection = route_line.intersection(land_geometry)
+  LINE 21: print("\nIntersection geometry type:", intersection.geom_type)
+  LINE 47: elif intersection.geom_type == "GeometryCollection":
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 198
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import Point
+  LINE 15: # Extract graph from SeaRoute network
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 199
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - SEAROUTE NETWORK STRUCTURE INSPECTION
+  LINE 7: print("SEAROUTE NETWORK STRUCTURE")
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 200
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 52: # SeaRoute graph uses projected EPSG:3857 coordinates
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 201
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 3: # PHASE 5 - SEAROUTE NODE AND SPATIAL INDEX INSPECTION
+  LINE 41: # 4. Inspect SeaRoute methods
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 204
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 87: print("Original SeaRoute distance: 15,147.43 km")
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 205
+MATCHED KEYWORDS: ['searoute']
+------------------------------------------------------------------------------------------
+  LINE 63: print("Original SeaRoute:",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 206
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import LineString, Point, MultiLineString, GeometryCollection
+  LINE 13: # Build route geometry from weighted graph path
+  LINE 16: # Check route against Natural Earth land geometry
+  LINE 17: land_intersection = weighted_route_line.intersection(land_geometry)
+  LINE 25: print("Intersects land:", weighted_route_line.intersects(land_geometry))
+  LINE 26: print("Intersection geometry:", land_intersection.geom_type)
+  LINE 30: def extract_lines(geometry):
+  LINE 31: if geometry.is_empty:
+  LINE 34: if geometry.geom_type == "LineString":
+  LINE 35: return [geometry]
+  LINE 37: if geometry.geom_type in ("MultiLineString", "GeometryCollection"):
+  LINE 39: for geom in geometry.geoms:
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 208
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: from shapely.geometry import LineString
+  LINE 12: # Plot land geometry
+  LINE 14: [land_geometry],
+  LINE 47: label="SeaRoute graph nodes",
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 209
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 7: from shapely.geometry import LineString
+  LINE 33: intersects = edge_line.intersects(land_geometry)
+  LINE 35: overlap = edge_line.intersection(land_geometry)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 210
+MATCHED KEYWORDS: ['geometry']
+------------------------------------------------------------------------------------------
+  LINE 8: from shapely.geometry import LineString
+  LINE 26: overlap = edge.intersection(land_geometry)
+
+------------------------------------------------------------------------------------------
+NOTEBOOK CELL: 211
+MATCHED KEYWORDS: ['searoute', 'geometry']
+------------------------------------------------------------------------------------------
+  LINE 11: from shapely.geometry import LineString
+  LINE 18: # 1. Retrieve Suez Canal waterway geometry
+  LINE 46: for point in element.get("geometry", [])
+  LINE 54: "Geometry": LineString(coordinates)
+  LINE 65: # 2. Build canal geometry
+  LINE 68: geometry="Geometry",
+  LINE 72: canal_union = unary_union(canal_gdf.geometry)
+  LINE 82: print("Canal geometry type:", canal_union.geom_type)
+  LINE 84: # 3. Compare each SeaRoute edge with OSM canal
+  LINE 105: "SeaRoute_Weight_km": result["Weight_km"],

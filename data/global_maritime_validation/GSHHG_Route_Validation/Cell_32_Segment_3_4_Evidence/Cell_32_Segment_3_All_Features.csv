@@ -1,0 +1,41 @@
+OSM_ID,OSM_Type,OSM_Name,Waterway,Natural,Water,Landuse,Boat,Motorboat,Access,Geometry_Type,Tags_JSON,Segment_Number,Distance_to_Intersection_m,Direct_Geometric_Intersection,Investigation_Category,Corrected_Category
+way/1079810978,way,,,water,river,,,,,Polygon,"{""natural"": ""water"", ""water"": ""river""}",3,659.61,False,WATERBODY,WATERBODY
+way/1035243772,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",3,686.2,False,WATERBODY,WATERBODY
+way/1079810977,way,,,water,river,,,,,Polygon,"{""natural"": ""water"", ""water"": ""river""}",3,707.66,False,WATERBODY,WATERBODY
+way/574199333,way,Bloody Run Creek,stream,,,,,,,LineString,"{""name"": ""Bloody Run Creek"", ""waterway"": ""stream""}",3,823.64,False,WATERBODY,SMALL_WATERWAY
+way/1416751634,way,Bloody Run Creek,stream,,,,,,,LineString,"{""layer"": ""0"", ""name"": ""Bloody Run Creek"", ""waterway"": ""stream""}",3,839.44,False,WATERBODY,SMALL_WATERWAY
+way/1416751633,way,Bloody Run Creek,stream,,,,,,,LineString,"{""name"": ""Bloody Run Creek"", ""waterway"": ""stream""}",3,846.51,False,WATERBODY,SMALL_WATERWAY
+way/1564511212,way,Bloody Run Creek,stream,,,,,,,LineString,"{""layer"": ""-1"", ""name"": ""Bloody Run Creek"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",3,939.29,False,WATERBODY,SMALL_WATERWAY
+way/1564511211,way,Bloody Run Creek,stream,,,,,,,LineString,"{""name"": ""Bloody Run Creek"", ""waterway"": ""stream""}",3,943.15,False,WATERBODY,SMALL_WATERWAY
+way/1548964370,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",3,974.57,False,WATERBODY,WATERBODY
+way/1564511213,way,Bloody Run Creek,stream,,,,,,,LineString,"{""layer"": ""-1"", ""name"": ""Bloody Run Creek"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",3,978.52,False,WATERBODY,SMALL_WATERWAY
+way/59202736,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1044.33,False,WATERBODY,WATERBODY
+way/59202741,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1169.19,False,WATERBODY,WATERBODY
+way/1075141684,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",3,1187.04,False,WATERBODY,WATERBODY
+way/1466494693,way,Detroit River,river,,,,,,,LineString,"{""intermittent"": ""no"", ""name"": ""Detroit River"", ""name:ar"": ""نهر ديترويت"", ""name:bn"": ""ডেট্রয়েট নদী"", ""name:br"": ""Stêr Detroit"", ""name:en"": ""Detroit River"", ""name:es"": ""Río Detroit"", ""name:fr"": ""Rivière Détroit"", ""name:ja"": ""デトロイト川"", ""name:ko"": ""디트로이트강"", ""name:sv"": ""Detroitfloden"", ""name:vi"": ""Sông Detroit"", ""name:zh"": ""底特律河"", ""tidal"": ""no"", ""waterway"": ""river""}",3,1291.17,False,MAJOR_WATERWAY,MAJOR_WATERWAY
+way/32613652,way,Loop Canal,canal,,,,,,,LineString,"{""name"": ""Loop Canal"", ""waterway"": ""canal""}",3,1385.28,False,MAJOR_WATERWAY,MAJOR_WATERWAY
+way/1235086787,way,,,water,canal,,,,,Polygon,"{""natural"": ""water"", ""water"": ""canal""}",3,1424.61,False,WATERBODY,WATERBODY
+way/51495152,way,Harding Canal,canal,,,,,,,LineString,"{""NHD:ComID"": ""149283039"", ""NHD:FCode"": ""46006"", ""NHD:FType"": ""StreamRiver"", ""NHD:ReachCode"": ""4090004003562"", ""NHD:way_id"": ""149283039"", ""attribution"": ""NHD"", ""name"": ""Harding Canal"", ""source"": ""NHD_import_v0.4_20100228093018"", ""waterway"": ""canal""}",3,1428.34,False,MAJOR_WATERWAY,MAJOR_WATERWAY
+way/872983353,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1623.8,False,WATERBODY,WATERBODY
+way/592102154,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1686.87,False,WATERBODY,WATERBODY
+way/736625658,way,,,water,canal,,,,,Polygon,"{""natural"": ""water"", ""water"": ""canal""}",3,1690.09,False,WATERBODY,WATERBODY
+way/736625659,way,,,water,canal,,,,,Polygon,"{""natural"": ""water"", ""water"": ""canal""}",3,1704.92,False,WATERBODY,WATERBODY
+way/592102155,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1724.41,False,WATERBODY,WATERBODY
+way/1077264753,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1731.5,False,WATERBODY,WATERBODY
+way/1017600139,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1735.81,False,WATERBODY,WATERBODY
+way/736625660,way,,,water,canal,,,,,Polygon,"{""natural"": ""water"", ""water"": ""canal""}",3,1773.51,False,WATERBODY,WATERBODY
+way/681235948,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1784.82,False,WATERBODY,WATERBODY
+way/32613549,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",3,1819.39,False,WATERBODY,WATERBODY
+way/1017600140,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1854.81,False,WATERBODY,WATERBODY
+way/681235947,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1881.49,False,WATERBODY,WATERBODY
+way/786390809,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1895.68,False,WATERBODY,WATERBODY
+way/736625661,way,,,water,canal,,,,,Polygon,"{""natural"": ""water"", ""water"": ""canal""}",3,1901.6,False,WATERBODY,WATERBODY
+way/1235086788,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1923.94,False,WATERBODY,WATERBODY
+way/51495984,way,Fox Creek,stream,,,,,,,LineString,"{""NHD:ComID"": ""149283069"", ""NHD:FCode"": ""46006"", ""NHD:FType"": ""StreamRiver"", ""NHD:ReachCode"": ""4090004003578"", ""NHD:way_id"": ""149283069"", ""attribution"": ""NHD"", ""gnis:feature_id"": ""626366"", ""layer"": ""-1"", ""name"": ""Fox Creek"", ""source"": ""NHD_import_v0.4_20100228093018"", ""tunnel"": ""culvert"", ""waterway"": ""stream""}",3,1930.71,False,WATERBODY,SMALL_WATERWAY
+way/107219755,way,,,water,reservoir,,,,,Polygon,"{""natural"": ""water"", ""water"": ""reservoir""}",3,1934.5,False,WATERBODY,WATERBODY
+way/107194067,way,,,water,,,,,,Polygon,"{""amenity"": ""fountain"", ""barrier"": ""kerb"", ""material"": ""marble"", ""natural"": ""water""}",3,1938.24,False,WATERBODY,WATERBODY
+way/754798827,way,,,water,,,,,,Polygon,"{""natural"": ""water""}",3,1939.68,False,WATERBODY,WATERBODY
+way/562235468,way,Fox Creek,,water,river,,,,,Polygon,"{""name"": ""Fox Creek"", ""natural"": ""water"", ""water"": ""river""}",3,1964.33,False,WATERBODY,WATERBODY
+way/681205739,way,Fox Creek,stream,,,,,,,LineString,"{""NHD:ComID"": ""149283069"", ""NHD:FCode"": ""46006"", ""NHD:FType"": ""StreamRiver"", ""NHD:ReachCode"": ""4090004003578"", ""NHD:way_id"": ""149283069"", ""attribution"": ""NHD"", ""gnis:feature_id"": ""626366"", ""name"": ""Fox Creek"", ""source"": ""NHD_import_v0.4_20100228093018"", ""waterway"": ""stream""}",3,1967.42,False,WATERBODY,SMALL_WATERWAY
+way/681235955,way,,,water,,,,,,Polygon,"{""golf"": ""water_hazard"", ""natural"": ""water""}",3,1992.43,False,WATERBODY,WATERBODY
+way/105519127,way,,,water,pond,,,,,Polygon,"{""natural"": ""water"", ""water"": ""pond""}",3,1998.31,False,WATERBODY,WATERBODY

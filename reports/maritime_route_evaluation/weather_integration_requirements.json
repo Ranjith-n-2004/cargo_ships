@@ -1,0 +1,31 @@
+{
+    "Wind": [
+        "Wind speed",
+        "Wind direction",
+        "Wind gusts"
+    ],
+    "Waves": [
+        "Significant wave height",
+        "Wave direction",
+        "Wave period",
+        "Swell height",
+        "Swell direction",
+        "Swell period"
+    ],
+    "Ocean_Currents": [
+        "Current velocity",
+        "Current direction"
+    ],
+    "Atmosphere": [
+        "Air temperature",
+        "Surface pressure",
+        "Relative humidity",
+        "Precipitation"
+    ],
+    "Spatial_Temporal_Keys": [
+        "Latitude",
+        "Longitude",
+        "Timestamp",
+        "Forecast or historical source identifier"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "Target_Route_GSHHG_Intersection_Geometries",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00003", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -79.277749507896772, 25.553926495155736 ], [ -79.28515800220174, 25.55718600220175 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00012", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -122.255736745249706, 38.058904036170105 ], [ -122.23938, 38.062149 ], [ -122.182045, 38.055661 ], [ -122.147026, 38.031597 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00020", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -80.133333, 26.116667 ], [ -80.133333, 26.1 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00028", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -76.30298601438443, 36.987070051750159 ], [ -76.305433562677237, 36.986169889784051 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00038", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -79.28515800220174, 25.55718600220175 ], [ -79.277749507896772, 25.553926495155736 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00041", "Intersection_Geometry_Type": "MultiLineString" }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ -80.143041097080967, 25.780097097080969 ], [ -80.133333, 25.783333 ] ], [ [ -80.169698580842805, 25.771211624593477 ], [ -80.162111, 25.773740717040003 ] ], [ [ -80.153040989910366, 25.776763932803078 ], [ -80.148770098884313, 25.778187506199878 ] ], [ [ -80.183333, 25.766667 ], [ -80.182950375209302, 25.76679453649524 ] ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00046", "Intersection_Geometry_Type": "MultiLineString" }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ -80.133333, 25.783333 ], [ -80.143041097080967, 25.780097097080969 ] ], [ [ -80.162111, 25.773740717040003 ], [ -80.169698580842805, 25.771211624593477 ] ], [ [ -80.148770098884313, 25.778187506199878 ], [ -80.153040989910366, 25.776763932803078 ] ], [ [ -80.182950375209302, 25.76679453649524 ], [ -80.183333, 25.766667 ] ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00050", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -83.898468, 45.902433 ], [ -82.691034, 44.706043 ], [ -82.347408, 43.152198 ], [ -82.428223, 43.002304 ], [ -82.498535, 42.633105 ], [ -83.006103, 42.360911 ], [ -83.164307, 41.911045 ], [ -82.485352, 41.84092 ], [ -81.701202, 41.520917 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00059", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -80.133333, 26.1 ], [ -80.133333, 26.116667 ] ] } },
+{ "type": "Feature", "properties": { "Route_ID": "ROUTE_00107", "Intersection_Geometry_Type": "LineString" }, "geometry": { "type": "LineString", "coordinates": [ [ -81.701202, 41.520917 ], [ -82.485352, 41.84092 ], [ -83.164307, 41.911045 ], [ -83.006103, 42.360911 ], [ -82.498535, 42.633105 ], [ -82.428223, 43.002304 ], [ -82.347408, 43.152198 ], [ -82.691034, 44.706043 ], [ -83.898468, 45.902433 ] ] } }
+]
+}

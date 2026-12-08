@@ -1,0 +1,22 @@
+{
+    "Dataset": "GSHHG Full Resolution Level 1",
+    "CRS": "EPSG:4326",
+    "GSHHG_Feature_Count": 179837,
+    "GSHHG_Bounds": [
+        -180.0,
+        -68.924526,
+        180.0,
+        83.633389
+    ],
+    "Input_Routes": 114,
+    "Successful_Audits": 114,
+    "Failed_Audits": 0,
+    "Status_Counts": {
+        "NO_GSHHG_INTERSECTION_IN_TEST": 62,
+        "LAND_OVERLAP_REVIEW": 52
+    },
+    "Overlap_Review_Threshold_m": 100.0,
+    "Elapsed_Seconds": 382.33,
+    "Navigability_Confirmed": false,
+    "Output_CSV": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\GSHHG_Route_Intersection_Audit.csv"
+}

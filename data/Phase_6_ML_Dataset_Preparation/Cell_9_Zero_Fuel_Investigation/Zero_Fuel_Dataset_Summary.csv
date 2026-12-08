@@ -1,0 +1,4 @@
+Dataset,Total_Records,Zero_Fuel_Records,Positive_Fuel_Records,Missing_Target_Records,Zero_Fuel_Percentage,Zero_Fuel_Records_With_ShaftPower,Zero_Fuel_Records_With_Speed
+CPS_Poseidon,105422,27,105395,0,0.02561135246912409,27,0
+CPS_Triton,25351,20,25331,0,0.07889235138653308,20,10
+OSS_Ceto,43213,27,43186,0,0.06248119778770278,27,18

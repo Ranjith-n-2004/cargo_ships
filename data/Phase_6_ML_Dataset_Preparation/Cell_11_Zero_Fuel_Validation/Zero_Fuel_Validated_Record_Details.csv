@@ -1,0 +1,75 @@
+Dataset,Original_Row_Position,index,Consumer_Total_MomentaryFuel,Consumer_Total_ShaftPower,Propeller_Total_ShaftPower,Ship_SpeedOverGround,Ship_Bearing,Consumer_Boiler1_FuelType,Consumer_Boiler1_MomentaryFuel,Consumer_Boiler2_FuelType,Consumer_Boiler2_MomentaryFuel,Consumer_GeneratorEngine1_FuelType,Consumer_GeneratorEngine1_MomentaryFuel,Consumer_GeneratorEngine2_FuelType,Consumer_GeneratorEngine2_MomentaryFuel,Consumer_GeneratorEngine3_FuelType,Consumer_GeneratorEngine3_MomentaryFuel,Consumer_GeneratorEngine4_FuelType,Consumer_GeneratorEngine4_MomentaryFuel,Consumer_GeneratorEngine5_FuelType,Consumer_GeneratorEngine5_MomentaryFuel,Consumer_Boiler_FuelType,Consumer_Boiler_MomentaryFuel,Consumer_MainEnginePort_FuelType,Consumer_MainEnginePort_MomentaryFuel,Consumer_MainEngineStarboard_FuelType,Consumer_MainEngineStarboard_MomentaryFuel,Consumer_DeckSupply_FuelType,Consumer_DeckSupply_MomentaryFuel,Consumer_EngineRoom1_FuelType,Consumer_EngineRoom1_MomentaryFuel,Consumer_EngineRoom2_FuelType,Consumer_EngineRoom2_MomentaryFuel,Consumer_Incinerator_FuelType,Consumer_Incinerator_MomentaryFuel,Individual_Fuel_Valid_Count,Individual_Fuel_Positive_Count,Individual_Fuel_Zero_Count,Individual_Fuel_All_Missing,Individual_Fuel_Has_Positive,ShaftPower_Positive,Speed_Positive
+CPS_Poseidon,8640,8640.0,0.0,0.0,0.0,,,DM,,DM,,RM 180,,RM 180,,RM 180,,RM 180,,RM 180,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,8642,8642.0,0.0,0.0,0.0,,,DM,,DM,,RM 180,,RM 180,,RM 180,,RM 180,,RM 180,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,17283,17283.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,17285,17285.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,25926,25926.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,25928,25928.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,34569,34569.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,DM,,DM,,DM,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,34571,34571.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,DM,,DM,,DM,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,35436,35436.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,35438,35438.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,35451,35451.0,0.0,0.0,0.0,,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,44099,44099.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,44100,44100.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,52737,52737.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,52740,52740.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,61389,61389.0,0.0,0.0,0.0,,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,61390,61390.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,70012,70012.0,0.0,0.0,0.0,,,RM 380,,RM 380,,RM 380,,DM,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,78659,78659.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,78661,78661.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,DM,,DM,,DM,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,87316,87316.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,87317,87317.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,DM,,DM,,DM,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,95937,95937.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,DM,,DM,,DM,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,95939,95939.0,0.0,0.0,0.0,,,DM,,DM,,DM,,DM,,DM,,DM,,DM,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,95943,95943.0,0.0,0.0,0.0,,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,104593,104593.0,0.0,0.0,0.0,,,DM,,DM,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Poseidon,104594,104594.0,0.0,0.0,0.0,,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,RM 380,,,,,,,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,5176,5176.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,8640,8640.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,8642,8642.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,10251,10251.0,0.0,0.0,0.0,0.0,182.72631101126066,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,13074,13074.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,13075,13075.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,13076,13076.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,13077,13077.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,13424,13424.0,0.0,0.0,0.0,0.0,313.830860377075,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,13458,13458.0,0.0,0.0,0.0,0.0,136.21887521967835,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,16206,16206.0,0.0,0.0,0.0,0.0,127.45057824300268,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,16208,16208.0,0.0,0.0,0.0,0.0,33.02386732697332,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,16575,16575.0,0.0,0.0,0.0,0.0,353.5475371272301,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,16588,16588.0,0.0,0.0,0.0,0.0,,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,17283,17283.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,17285,17285.0,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+CPS_Triton,22536,22536.0,0.0,0.0,0.0,0.0,66.03751153152474,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,22914,22914.0,0.0,0.0,0.0,0.0,36.51567784667434,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,22936,22936.0,0.0,0.0,0.0,0.0,82.6476207351413,,,,,HVO 30,0.0,HVO 30,0.0,,,,,,,HVO 30,0.0,HVO 30,0.0,HVO 30,0.0,,,,,,,,,5,0,5,False,False,False,False
+CPS_Triton,25350,,0.0,0.0,0.0,,,,,,,HVO 30,,HVO 30,,,,,,,,HVO 30,,HVO 30,,HVO 30,,,,,,,,,,0,0,0,True,False,False,False
+OSS_Ceto,2478,2478.0,0.0,2153500.0,,0.15433333933265567,325.54737166464724,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,True,True
+OSS_Ceto,8640,8640.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,8642,8642.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12194,12194.0,0.0,0.0,,0.0,0.0,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12195,12195.0,0.0,0.0,,0.0,98.22408107365399,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12196,12196.0,0.0,0.0,,0.0,172.33433376070138,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12197,12197.0,0.0,0.0,,0.0,306.2926292084969,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12198,12198.0,0.0,0.0,,0.0,0.0,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12199,12199.0,0.0,0.0,,0.0,83.28217215623144,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12200,12200.0,0.0,0.0,,0.0,285.06848815687016,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12201,12201.0,0.0,0.0,,0.0,149.3915835563129,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12202,12202.0,0.0,0.0,,0.0,341.9380939382929,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12203,12203.0,0.0,0.0,,0.0,83.75808562951555,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12204,12204.0,0.0,0.0,,0.0,278.5526530686233,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12205,12205.0,0.0,0.0,,0.0,331.8707633814073,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12206,12206.0,0.0,0.0,,0.0,131.96522210729253,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12207,12207.0,0.0,0.0,,0.0,285.9572192943462,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12208,12208.0,0.0,0.0,,0.0,269.55238578745383,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12209,12209.0,0.0,0.0,,0.0,335.43282828883036,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,12210,12210.0,0.0,400.0,,0.0,115.11483475822016,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,True,False
+OSS_Ceto,17283,17283.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,17285,17285.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,25926,25926.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,25928,25928.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,34569,34569.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,34571,34571.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False
+OSS_Ceto,43212,,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,DM,,DM,,DM,,DM,,0,0,0,True,False,False,False

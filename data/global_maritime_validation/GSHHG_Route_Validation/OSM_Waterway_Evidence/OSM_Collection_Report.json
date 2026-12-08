@@ -1,0 +1,27 @@
+{
+    "routes_investigated": 52,
+    "unique_corridor_tiles": 60,
+    "successful_tiles": 24,
+    "failed_tiles": 36,
+    "unique_osm_features": 22591,
+    "feature_types": {
+        "river": 14217,
+        "canal": 5214,
+        "breakwater": 2048,
+        "harbour": 597,
+        "weir": 241,
+        "dock": 98,
+        "derelict_canal": 94,
+        "obstruction": 41,
+        "yes": 13,
+        "lock_gate": 13,
+        "harbour_limit": 7,
+        "shoreline_construction": 4,
+        "pipeline_submarine": 1,
+        "boatyard": 1,
+        "lazy river": 1,
+        "slipway": 1
+    },
+    "source": "OpenStreetMap Overpass API",
+    "interpretation": "OSM features are supporting geographic evidence only. Their presence does not prove commercial vessel navigability, minimum depth, width, clearance or legal access."
+}

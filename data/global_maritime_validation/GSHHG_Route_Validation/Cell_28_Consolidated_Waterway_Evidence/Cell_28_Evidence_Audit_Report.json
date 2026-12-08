@@ -1,0 +1,73 @@
+{
+    "cell": 28,
+    "input_records": 1125,
+    "segments_analyzed": 4,
+    "unique_osm_features": 1052,
+    "direct_major_waterway_records": 5,
+    "named_river_canal_records": 31,
+    "segment_summary": [
+        {
+            "Segment_Number": 1,
+            "Total_Features_Within_2km": 620,
+            "Direct_Intersections": 29,
+            "Major_Waterway_Features": 61,
+            "Direct_Major_Waterway_Intersections": 5,
+            "Named_Features": 72,
+            "Explicit_Boat_Access_Features": 0,
+            "Explicit_Boat_Prohibition_Features": 0,
+            "Features_Within_100m": 52,
+            "Features_Within_500m": 182,
+            "Features_Within_1000m": 307,
+            "Minimum_Feature_Distance_m": 0.0
+        },
+        {
+            "Segment_Number": 2,
+            "Total_Features_Within_2km": 81,
+            "Direct_Intersections": 0,
+            "Major_Waterway_Features": 17,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Named_Features": 10,
+            "Explicit_Boat_Access_Features": 0,
+            "Explicit_Boat_Prohibition_Features": 0,
+            "Features_Within_100m": 1,
+            "Features_Within_500m": 14,
+            "Features_Within_1000m": 26,
+            "Minimum_Feature_Distance_m": 82.72
+        },
+        {
+            "Segment_Number": 3,
+            "Total_Features_Within_2km": 40,
+            "Direct_Intersections": 0,
+            "Major_Waterway_Features": 3,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Named_Features": 12,
+            "Explicit_Boat_Access_Features": 0,
+            "Explicit_Boat_Prohibition_Features": 0,
+            "Features_Within_100m": 0,
+            "Features_Within_500m": 0,
+            "Features_Within_1000m": 10,
+            "Minimum_Feature_Distance_m": 659.61
+        },
+        {
+            "Segment_Number": 4,
+            "Total_Features_Within_2km": 384,
+            "Direct_Intersections": 9,
+            "Major_Waterway_Features": 2,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Named_Features": 17,
+            "Explicit_Boat_Access_Features": 0,
+            "Explicit_Boat_Prohibition_Features": 5,
+            "Features_Within_100m": 28,
+            "Features_Within_500m": 85,
+            "Features_Within_1000m": 180,
+            "Minimum_Feature_Distance_m": 0.0
+        }
+    ],
+    "limitations": [
+        "OSM feature proximity does not establish channel width.",
+        "OSM boat access tags may be absent or incomplete.",
+        "A river or canal feature may be smaller than the target vessel can use.",
+        "Direct geometric intersection does not prove navigability.",
+        "Vessel draft, beam, air draft, water levels and restrictions remain unverified."
+    ]
+}

@@ -1,0 +1,17 @@
+Dataset,Feature,Total_Records,Non_Missing_Records,Missing_Percentage,Zero_Values,Positive_Values,Negative_Values
+CPS_Poseidon,Consumer_Boiler1_MomentaryFuel,105422,105395,0.02561135246912409,90924,14471,0
+CPS_Poseidon,Consumer_Boiler2_MomentaryFuel,105422,105395,0.02561135246912409,87254,18141,0
+CPS_Poseidon,Consumer_GeneratorEngine1_MomentaryFuel,105422,105395,0.02561135246912409,57878,47517,0
+CPS_Poseidon,Consumer_GeneratorEngine2_MomentaryFuel,105422,105395,0.02561135246912409,57409,47986,0
+CPS_Poseidon,Consumer_GeneratorEngine3_MomentaryFuel,105422,105395,0.02561135246912409,72535,32860,0
+CPS_Poseidon,Consumer_GeneratorEngine4_MomentaryFuel,105422,105310,0.1062396843163666,38918,66392,0
+CPS_Poseidon,Consumer_GeneratorEngine5_MomentaryFuel,105422,105395,0.02561135246912409,69397,35998,0
+CPS_Triton,Consumer_Boiler_MomentaryFuel,25351,25341,0.03944617569326654,19690,5651,0
+CPS_Triton,Consumer_GeneratorEngine1_MomentaryFuel,25351,25341,0.03944617569326654,23401,1940,0
+CPS_Triton,Consumer_GeneratorEngine2_MomentaryFuel,25351,25341,0.03944617569326654,22398,2943,0
+CPS_Triton,Consumer_MainEnginePort_MomentaryFuel,25351,25341,0.03944617569326654,3061,22280,0
+CPS_Triton,Consumer_MainEngineStarboard_MomentaryFuel,25351,25341,0.03944617569326654,3330,22011,0
+OSS_Ceto,Consumer_DeckSupply_MomentaryFuel,43213,43161,0.12033415870224239,40295,2866,0
+OSS_Ceto,Consumer_EngineRoom1_MomentaryFuel,43213,43178,0.08099414528035545,2985,40193,0
+OSS_Ceto,Consumer_EngineRoom2_MomentaryFuel,43213,43182,0.07173767153402912,3260,39922,0
+OSS_Ceto,Consumer_Incinerator_MomentaryFuel,43213,43181,0.0740517899706107,42691,490,0

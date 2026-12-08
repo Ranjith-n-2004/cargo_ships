@@ -1,0 +1,3 @@
+Dataset,Column,Valid_Timestamps,Missing_Timestamps,Minimum_UTC,Maximum_UTC
+ROUTE_CANDIDATES,Candidate_Validation_Status,0,5,,
+FINAL_ROUTE_NETWORK,Candidate_Validation_Status,0,114,,

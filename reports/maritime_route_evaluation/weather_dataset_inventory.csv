@@ -1,0 +1,13 @@
+Dataset_Type,Vessel,Available,File_Path,Size_MB
+QUALITY_CONTROLLED,POSEIDON,True,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\Poseidon_weather_qc.parquet,12.882
+QUALITY_CONTROLLED,TRITON,True,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\Triton_weather_qc.parquet,3.598
+QUALITY_CONTROLLED,CETO,True,D:\Cargo_ships\data\processed\fuel_consumption\weather_quality_controlled\Ceto_weather_qc.parquet,4.006
+WEATHER_CODE_QC,POSEIDON,True,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\Poseidon_weather_code_qc.parquet,12.872
+WEATHER_CODE_QC,TRITON,True,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\Triton_weather_code_qc.parquet,3.595
+WEATHER_CODE_QC,CETO,True,D:\Cargo_ships\data\processed\fuel_consumption\weather_code_quality_controlled\Ceto_weather_code_qc.parquet,4.004
+CURRENT,POSEIDON,True,D:\Cargo_ships\data\processed\fuel_consumption\Poseidon_current.parquet,14.764
+CURRENT,TRITON,True,D:\Cargo_ships\data\processed\fuel_consumption\Triton_current.parquet,4.251
+CURRENT,CETO,True,D:\Cargo_ships\data\processed\fuel_consumption\Ceto_current.parquet,4.66
+FORECAST,POSEIDON,True,D:\Cargo_ships\data\processed\fuel_consumption\Poseidon_forecast.parquet,14.764
+FORECAST,TRITON,True,D:\Cargo_ships\data\processed\fuel_consumption\Triton_forecast.parquet,4.251
+FORECAST,CETO,True,D:\Cargo_ships\data\processed\fuel_consumption\Ceto_forecast.parquet,4.66

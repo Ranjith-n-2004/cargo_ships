@@ -1,0 +1,42 @@
+{
+    "Routes_Analyzed": 3,
+    "Results": [
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin_Port": "Cleveland",
+            "Destination_Port": "Calcite",
+            "Route_Length_km": 631.809125185625,
+            "Recomputed_L1_Overlap_km": 631.809125185625,
+            "L2_Lake_Overlap_km": 530.1749690176058,
+            "Remaining_L1_Overlap_Outside_L2_km": 101.63430096786875,
+            "L1_Polygon_Count": 1,
+            "L2_Lake_Polygon_Count": 2,
+            "Geometry_Comparison_Status": "COMPUTED_NOT_NAVIGABILITY_VALIDATION"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin_Port": "Calcite",
+            "Destination_Port": "Cleveland",
+            "Route_Length_km": 631.8091251856249,
+            "Recomputed_L1_Overlap_km": 631.8091251856249,
+            "L2_Lake_Overlap_km": 530.1749690176057,
+            "Remaining_L1_Overlap_Outside_L2_km": 101.63430096786874,
+            "L1_Polygon_Count": 1,
+            "L2_Lake_Polygon_Count": 2,
+            "Geometry_Comparison_Status": "COMPUTED_NOT_NAVIGABILITY_VALIDATION"
+        },
+        {
+            "Route_ID": "ROUTE_00108",
+            "Origin_Port": "Cleveland",
+            "Destination_Port": "Sandusky, Erie",
+            "Route_Length_km": 74.33750048551725,
+            "Recomputed_L1_Overlap_km": 74.33750048551725,
+            "L2_Lake_Overlap_km": 74.33750048551725,
+            "Remaining_L1_Overlap_Outside_L2_km": 0.0,
+            "L1_Polygon_Count": 1,
+            "L2_Lake_Polygon_Count": 1,
+            "Geometry_Comparison_Status": "COMPUTED_NOT_NAVIGABILITY_VALIDATION"
+        }
+    ],
+    "Interpretation": "The remaining overlap is the route intersection with L1 outside the L2 lake geometry. This is a geometric comparison, not proof of navigability or safe vessel access."
+}

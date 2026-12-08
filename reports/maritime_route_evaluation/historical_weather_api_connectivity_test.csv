@@ -1,0 +1,2 @@
+Route_ID,Latitude,Longitude,Test_Start_Date,Test_End_Date,Marine_API_Status,Marine_API_Observations,Historical_Weather_API_Status,Historical_Weather_Observations
+ROUTE_00032,26.05,-80.11666666666666,2025-01-01,2025-01-02,HTTP 200,48,HTTP 200,48

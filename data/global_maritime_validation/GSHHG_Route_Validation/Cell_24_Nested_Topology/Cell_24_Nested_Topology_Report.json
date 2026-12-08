@@ -1,0 +1,117 @@
+{
+    "cell": 24,
+    "dataset": "GSHHG Full Resolution",
+    "levels_loaded": {
+        "1": 179837,
+        "2": 6660,
+        "3": 1437,
+        "4": 11
+    },
+    "routes_tested": [
+        "ROUTE_00050",
+        "ROUTE_00107"
+    ],
+    "intersection_results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "L1_INDEPENDENT",
+            "Overlap_km": 631.8091251856249
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "L2_INDEPENDENT",
+            "Overlap_km": 530.1749690176057
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "L3_INDEPENDENT",
+            "Overlap_km": 0.0
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "L4_INDEPENDENT",
+            "Overlap_km": 0.0
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "L1_TO_L4_GEOMETRIC_UNION",
+            "Overlap_km": 631.8091251856249
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "L1_INDEPENDENT",
+            "Overlap_km": 631.809125185625
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "L2_INDEPENDENT",
+            "Overlap_km": 530.1749690176058
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "L3_INDEPENDENT",
+            "Overlap_km": 0.0
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "L4_INDEPENDENT",
+            "Overlap_km": 0.0
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "L1_TO_L4_GEOMETRIC_UNION",
+            "Overlap_km": 631.809125185625
+        }
+    ],
+    "parent_id_results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Child_Level": 2,
+            "Parent_Level": 1,
+            "Local_Child_Features": 2,
+            "Parent_ID_Matches_Global": 2,
+            "Containment_Validated": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Child_Level": 3,
+            "Parent_Level": 2,
+            "Local_Child_Features": 19,
+            "Parent_ID_Matches_Global": 19,
+            "Containment_Validated": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Child_Level": 4,
+            "Parent_Level": 3,
+            "Local_Child_Features": 3,
+            "Parent_ID_Matches_Global": 3,
+            "Containment_Validated": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Child_Level": 2,
+            "Parent_Level": 1,
+            "Local_Child_Features": 2,
+            "Parent_ID_Matches_Global": 2,
+            "Containment_Validated": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Child_Level": 3,
+            "Parent_Level": 2,
+            "Local_Child_Features": 19,
+            "Parent_ID_Matches_Global": 19,
+            "Containment_Validated": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Child_Level": 4,
+            "Parent_Level": 3,
+            "Local_Child_Features": 3,
+            "Parent_ID_Matches_Global": 3,
+            "Containment_Validated": false
+        }
+    ],
+    "warning": "Geometric union is a diagnostic only. GSHHG nested levels must be interpreted using their containment hierarchy and land-water semantics before generating a final land mask."
+}

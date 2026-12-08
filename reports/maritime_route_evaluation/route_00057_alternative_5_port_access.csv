@@ -1,0 +1,3 @@
+Endpoint,Access_Distance_KM,Sampling_Interval_M,Total_Samples,Land_Samples,Water_Samples,Land_Intersection
+ORIGIN,19.490554528442313,50,389,12,377,True
+DESTINATION,7.222356912388919,50,144,1,143,True

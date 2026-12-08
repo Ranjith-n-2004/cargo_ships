@@ -1,0 +1,165 @@
+{
+    "cell": 13,
+    "title": "Critical Route Geometry Verification",
+    "created_at": "2026-12-08T08:46:21.140211",
+    "routes_requested": 10,
+    "routes_processed": 10,
+    "intersection_segments_extracted": 16,
+    "method": "GSHHG Level 1 polygon intersection with candidate SeaRoute geometries",
+    "navigability_confirmed": false,
+    "important_limitation": "A geometric land intersection is not proof of vessel grounding. Canals, harbour basins, route-generation artifacts and coastline representation require additional investigation.",
+    "critical_route_comparison_note": "Both routes have been independently checked against GSHHG. Similar overlap measurements may indicate reversed or shared candidate geometry, but do not by themselves establish a data error.",
+    "critical_route_comparison": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Route_Length_km": 631.8091,
+            "GSHHG_Overlap_Length_km": 631.8091,
+            "Land_Overlap_Percentage": 100.0,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1,
+            "First_Overlap_Position": 0.5000000000000001,
+            "Last_Overlap_Position": 0.5000000000000001,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "EXTENSIVE_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Route_Length_km": 631.8091,
+            "GSHHG_Overlap_Length_km": 631.8091,
+            "Land_Overlap_Percentage": 100.0,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1,
+            "First_Overlap_Position": 0.4999999999999999,
+            "Last_Overlap_Position": 0.4999999999999999,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "EXTENSIVE_LAND_OVERLAP"
+        }
+    ],
+    "verification_results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Route_Length_km": 631.8091,
+            "GSHHG_Overlap_Length_km": 631.8091,
+            "Land_Overlap_Percentage": 100.0,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1,
+            "First_Overlap_Position": 0.5000000000000001,
+            "Last_Overlap_Position": 0.5000000000000001,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "EXTENSIVE_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Route_Length_km": 631.8091,
+            "GSHHG_Overlap_Length_km": 631.8091,
+            "Land_Overlap_Percentage": 100.0,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1,
+            "First_Overlap_Position": 0.4999999999999999,
+            "Last_Overlap_Position": 0.4999999999999999,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "EXTENSIVE_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00012",
+            "Route_Length_km": 1654.8514,
+            "GSHHG_Overlap_Length_km": 10.6354,
+            "Land_Overlap_Percentage": 0.642681,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 164,
+            "First_Overlap_Position": 0.9964396255701631,
+            "Last_Overlap_Position": 0.9964396255701631,
+            "Overlap_Location": "NEAR_ROUTE_DESTINATION",
+            "Geometry_Verification_Status": "LIMITED_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00041",
+            "Route_Length_km": 5.3444,
+            "GSHHG_Overlap_Length_km": 2.3461,
+            "Land_Overlap_Percentage": 43.8976,
+            "Intersection_Segment_Count": 4,
+            "Candidate_Land_Polygon_Count": 17,
+            "First_Overlap_Position": 0.0038262479068932,
+            "Last_Overlap_Position": 0.9029190291901484,
+            "Overlap_Location": "NEAR_BOTH_ROUTE_ENDPOINTS",
+            "Geometry_Verification_Status": "SUBSTANTIAL_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00046",
+            "Route_Length_km": 5.3444,
+            "GSHHG_Overlap_Length_km": 2.3461,
+            "Land_Overlap_Percentage": 43.8976,
+            "Intersection_Segment_Count": 4,
+            "Candidate_Land_Polygon_Count": 17,
+            "First_Overlap_Position": 0.09708097080985163,
+            "Last_Overlap_Position": 0.9961737520931069,
+            "Overlap_Location": "NEAR_BOTH_ROUTE_ENDPOINTS",
+            "Geometry_Verification_Status": "SUBSTANTIAL_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00020",
+            "Route_Length_km": 1.8465,
+            "GSHHG_Overlap_Length_km": 1.8465,
+            "Land_Overlap_Percentage": 100.0,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1,
+            "First_Overlap_Position": 0.5,
+            "Last_Overlap_Position": 0.5,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "EXTENSIVE_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00059",
+            "Route_Length_km": 1.8465,
+            "GSHHG_Overlap_Length_km": 1.8465,
+            "Land_Overlap_Percentage": 100.0,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1,
+            "First_Overlap_Position": 0.5,
+            "Last_Overlap_Position": 0.5,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "EXTENSIVE_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00003",
+            "Route_Length_km": 275.8873,
+            "GSHHG_Overlap_Length_km": 0.8274,
+            "Land_Overlap_Percentage": 0.299919,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 150,
+            "First_Overlap_Position": 0.7223425321772275,
+            "Last_Overlap_Position": 0.7223425321772275,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "LIMITED_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00038",
+            "Route_Length_km": 275.8873,
+            "GSHHG_Overlap_Length_km": 0.8274,
+            "Land_Overlap_Percentage": 0.299919,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 150,
+            "First_Overlap_Position": 0.27765746782277234,
+            "Last_Overlap_Position": 0.27765746782277234,
+            "Overlap_Location": "ALONG_ROUTE_INTERIOR",
+            "Geometry_Verification_Status": "LIMITED_LAND_OVERLAP"
+        },
+        {
+            "Route_ID": "ROUTE_00028",
+            "Route_Length_km": 1413.4921,
+            "GSHHG_Overlap_Length_km": 0.2397,
+            "Land_Overlap_Percentage": 0.016958,
+            "Intersection_Segment_Count": 1,
+            "Candidate_Land_Polygon_Count": 1160,
+            "First_Overlap_Position": 0.988859676629987,
+            "Last_Overlap_Position": 0.988859676629987,
+            "Overlap_Location": "NEAR_ROUTE_DESTINATION",
+            "Geometry_Verification_Status": "LIMITED_LAND_OVERLAP"
+        }
+    ],
+    "outputs": {
+        "csv": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Critical_Route_Geometry_Verification\\Cell_13_Critical_Route_Verification.csv",
+        "intersection_geojson": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Critical_Route_Geometry_Verification\\Cell_13_Land_Intersection_Segments.geojson",
+        "route_geojson": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG_Route_Validation\\Critical_Route_Geometry_Verification\\Cell_13_Investigated_Route_Geometries.geojson"
+    }
+}

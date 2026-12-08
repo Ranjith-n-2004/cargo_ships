@@ -1,0 +1,9 @@
+{
+    "Route_ID": "ROUTE_00050",
+    "Segment_Count": 4,
+    "Total_GSHHG_Intersection_m": 101634.3,
+    "Unique_OSM_Waterbody_Overlap_m": 1490.19,
+    "Unexplained_GSHHG_Intersection_m": 100144.11,
+    "Unique_Waterbody_Coverage_Percent": 1.466227444868514,
+    "Interpretation": "OSM waterbody overlap is measured using dissolved polygons. Remaining GSHHG intersections require further investigation. OSM overlap does not establish cargo-vessel navigability."
+}

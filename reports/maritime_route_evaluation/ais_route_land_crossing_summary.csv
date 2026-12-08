@@ -1,0 +1,7 @@
+Metric,Value
+Total directed routes,114.0
+Land crossing detected,99.0
+No land crossing detected,15.0
+Total land intersection samples,30891.0
+Sampling interval (km),1.0
+Endpoint exclusion (km),5.0

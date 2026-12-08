@@ -1,0 +1,10 @@
+Variable,Successful_Request_Count,Coverage_Percentage
+wave_height,30,100.0
+wave_direction,30,100.0
+wave_period,30,100.0
+wind_wave_height,30,100.0
+wind_wave_direction,30,100.0
+wind_wave_period,30,100.0
+swell_wave_height,30,100.0
+swell_wave_direction,30,100.0
+swell_wave_period,30,100.0

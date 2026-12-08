@@ -1,0 +1,4 @@
+Dataset,Train_End_Index,Validation_Start_Index,Validation_End_Index,Test_Start_Index,Chronology_Preserved
+CPS_Poseidon,73793.0,73794.0,89606.0,89607.0,True
+CPS_Triton,17744.0,17745.0,21543.0,21544.0,True
+OSS_Ceto,30248.0,30249.0,36727.0,36728.0,True

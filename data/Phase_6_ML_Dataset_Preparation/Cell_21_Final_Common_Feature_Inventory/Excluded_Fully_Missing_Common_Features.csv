@@ -1,0 +1,3 @@
+Feature,Available_In_All_Datasets,CPS_Poseidon_Missing_Percentage,CPS_Poseidon_Non_Missing_Records,CPS_Triton_Missing_Percentage,CPS_Triton_Non_Missing_Records,OSS_Ceto_Missing_Percentage,OSS_Ceto_Non_Missing_Records,Maximum_Cross_Vessel_Missing_Percentage,Fully_Missing_In_Any_Dataset,Usable_Common_Candidate,Feature_Category
+Weather_SwellWavePeakPeriod,True,0.17169091840412817,105241,14.59114038893929,21652,100.0,0,100.0,True,False,Weather
+Weather_WindWavePeakPeriod,True,0.17169091840412817,105241,14.59114038893929,21652,100.0,0,100.0,True,False,Weather

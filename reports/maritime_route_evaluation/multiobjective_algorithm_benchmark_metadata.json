@@ -1,0 +1,22 @@
+{
+    "Benchmark": "ZDT1",
+    "Population": 60,
+    "Dimensions": 10,
+    "Generations": 150,
+    "Algorithms": [
+        "Multi-objective QPSO",
+        "NSGA-II",
+        "Multi-objective GA",
+        "Multi-objective PSO"
+    ],
+    "Metrics": [
+        "Archive_Size",
+        "Minimum_F1",
+        "Minimum_F2",
+        "Mean_Front_Deviation",
+        "F1_Spread"
+    ],
+    "Validation": "PASSED",
+    "Real_Maritime_Optimization": false,
+    "Note": "Custom NumPy implementations for prototype benchmarking."
+}

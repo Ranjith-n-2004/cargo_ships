@@ -1,0 +1,10 @@
+Weather_Variable,Available,Matching_Columns
+wave_height,True,"wave_height, wind_wave_height, swell_wave_height"
+wave_direction,True,"wave_direction, wind_wave_direction, swell_wave_direction"
+wave_period,True,"wave_period, wind_wave_period, swell_wave_period"
+wind_wave_height,True,wind_wave_height
+wind_wave_direction,True,wind_wave_direction
+wind_wave_period,True,wind_wave_period
+swell_wave_height,True,swell_wave_height
+swell_wave_direction,True,swell_wave_direction
+swell_wave_period,True,swell_wave_period

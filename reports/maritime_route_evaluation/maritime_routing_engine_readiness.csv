@@ -1,0 +1,8 @@
+Package,Installed,Version
+searoute,False,
+pysearoute,False,
+osmnx,False,
+networkx,True,3.6.1
+geopandas,True,1.2.1
+shapely,True,2.2.0
+pyproj,True,3.7.2

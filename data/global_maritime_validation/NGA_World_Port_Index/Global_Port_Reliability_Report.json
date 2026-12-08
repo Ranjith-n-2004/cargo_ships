@@ -1,0 +1,17 @@
+{
+    "total_records": 3689,
+    "valid_coordinate_records": 3686,
+    "invalid_coordinate_records": 3,
+    "duplicate_identifier_records": 2,
+    "duplicate_coordinate_records": 28,
+    "missing_port_names": 2,
+    "missing_country": 4,
+    "zero_coordinate_records": 0,
+    "extreme_coordinate_records": 17,
+    "records_flagged_for_review": 50,
+    "coordinate_sources": {
+        "RECONSTRUCTED_FROM_DMS_ATTRIBUTES": 2635,
+        "ORIGINAL_GEOMETRY": 1051,
+        "UNRESOLVED": 3
+    }
+}

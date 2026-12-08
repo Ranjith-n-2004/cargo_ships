@@ -1,0 +1,4 @@
+Dataset,Zero_Fuel_Records,Individual_Fuel_All_Missing,Individual_Fuel_Has_Positive,Individual_Fuel_Valid_Count_Zero,Individual_Fuel_Any_Zero,Positive_Total_ShaftPower,Positive_Speed
+CPS_Poseidon,27,27,0,27,0,0,0
+CPS_Triton,20,10,0,10,10,0,0
+OSS_Ceto,27,27,0,27,0,2,1

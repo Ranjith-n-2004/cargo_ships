@@ -1,0 +1,10 @@
+Variable,Available,Non_Missing,Missing,Missing_Percentage
+wave_height,True,90,0,0.0
+wave_direction,True,90,0,0.0
+wave_period,True,90,0,0.0
+wind_wave_height,True,90,0,0.0
+wind_wave_direction,True,90,0,0.0
+wind_wave_period,True,90,0,0.0
+swell_wave_height,True,90,0,0.0
+swell_wave_direction,True,90,0,0.0
+swell_wave_period,True,90,0,0.0

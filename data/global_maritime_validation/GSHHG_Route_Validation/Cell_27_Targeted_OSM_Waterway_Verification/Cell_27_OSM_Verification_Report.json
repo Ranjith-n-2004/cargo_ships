@@ -1,0 +1,50 @@
+{
+    "cell": 27,
+    "source": "OpenStreetMap Overpass API",
+    "successful_endpoint": "https://overpass-api.de/api/interpreter",
+    "query_bbox": "41.95,-83.2,43.1,-82.3",
+    "osm_elements_returned": 20215,
+    "osm_features_converted": 19915,
+    "comparison_records": 1125,
+    "endpoint_errors": [],
+    "segment_summary": [
+        {
+            "Segment_Number": 1,
+            "Nearby_OSM_Features": 620,
+            "Direct_Intersections": 29,
+            "Features_Within_100m": 52,
+            "Features_Within_500m": 182,
+            "Features_Within_1000m": 307
+        },
+        {
+            "Segment_Number": 2,
+            "Nearby_OSM_Features": 81,
+            "Direct_Intersections": 0,
+            "Features_Within_100m": 1,
+            "Features_Within_500m": 14,
+            "Features_Within_1000m": 26
+        },
+        {
+            "Segment_Number": 3,
+            "Nearby_OSM_Features": 40,
+            "Direct_Intersections": 0,
+            "Features_Within_100m": 0,
+            "Features_Within_500m": 0,
+            "Features_Within_1000m": 10
+        },
+        {
+            "Segment_Number": 4,
+            "Nearby_OSM_Features": 384,
+            "Direct_Intersections": 9,
+            "Features_Within_100m": 28,
+            "Features_Within_500m": 85,
+            "Features_Within_1000m": 180
+        }
+    ],
+    "limitations": [
+        "OSM coverage and tagging may be incomplete.",
+        "Proximity does not prove that a route follows a navigable channel.",
+        "OSM water polygons and lines are not authoritative navigation charts.",
+        "This analysis does not establish vessel-specific depth or clearance."
+    ]
+}

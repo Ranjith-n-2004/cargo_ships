@@ -1,0 +1,22 @@
+{
+    "Route_ID": "ROUTE_00057",
+    "Historical_Observation_Count": 144,
+    "Endpoint_Feature_Count": 6,
+    "Weather_Comparison_Count": 3,
+    "Weather_Variable_Count": 9,
+    "Weather_Variables": [
+        "wave_height",
+        "wave_direction",
+        "wave_period",
+        "wind_wave_height",
+        "wind_wave_direction",
+        "wind_wave_period",
+        "swell_wave_height",
+        "swell_wave_direction",
+        "swell_wave_period"
+    ],
+    "Weather_Source": "Historical Open-Meteo Marine observations",
+    "Forecast_Available": false,
+    "Continuous_Route_Weather_Available": false,
+    "Weather_Profile_Status": "HISTORICAL_ENDPOINT_PROFILE_READY"
+}

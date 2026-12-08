@@ -1,0 +1,20 @@
+{
+    "datasets_inventoried": 3605,
+    "relevant_column_records": 18228,
+    "fuel_related_dataset_records": 0,
+    "fuel_related_column_records": 0,
+    "potential_measured_fuel_target_columns": 0,
+    "supervised_fuel_prediction_readiness": "NO_FUEL_TARGET_IDENTIFIED",
+    "inventory_fields": [
+        "File_Name",
+        "Extension",
+        "Size_MB",
+        "Full_Path"
+    ],
+    "column_inventory_fields": [
+        "File_Name",
+        "Category",
+        "Column_Name",
+        "Data_Type"
+    ]
+}

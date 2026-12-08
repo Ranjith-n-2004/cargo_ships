@@ -1,0 +1,4 @@
+Dataset,Rows,Valid_Time_Pairs,Invalid_Time_Order,Valid_Geographic_Records,Earliest_Departure,Latest_Arrival,Median_Observation_Gap_Hours,Mean_Observation_Gap_Hours
+FEASIBLE,502,502,0,502,2025-01-01 00:00:15+00:00,2025-12-31 23:59:38+00:00,46.425,59.333
+ALL_SCREENED,1644,1644,0,1644,2025-01-01 00:00:08+00:00,2025-12-31 23:59:48+00:00,313.121,916.398
+REJECTED,1142,1142,0,1142,2025-01-01 00:00:08+00:00,2025-12-31 23:59:48+00:00,770.721,1293.146

@@ -1,0 +1,15 @@
+{
+    "GSHHG": {
+        "status": "DOWNLOADED_AND_EXTRACTED",
+        "version": "2.3.7",
+        "resolution": "FULL",
+        "land_level": "L1",
+        "shapefile": "D:\\Cargo_ships\\data\\global_maritime_validation\\GSHHG\\GSHHS_shp\\f\\GSHHS_f_L1.shp",
+        "archive_size_MB": 142.25
+    },
+    "NGA_WPI": {
+        "status": "FAILED",
+        "error": "HTTPSConnectionPool(host='vcps.nga.mil', port=443): Max retries exceeded with url: /nauticalpubs-feature/rest/services/WPI/World_Port_Index_Viewer/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='vcps.nga.mil', port=443) at 0x19cb8b4f3d0>, 'Connection to vcps.nga.mil timed out. (connect timeout=120)'))"
+    },
+    "collection_date": "2026-12-07 23:35:44"
+}

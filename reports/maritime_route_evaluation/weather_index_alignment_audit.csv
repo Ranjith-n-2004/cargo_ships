@@ -1,0 +1,13 @@
+Vessel,Dataset_Type,Rows,Model_Train_Rows,Row_Count_Matches_Model,Index_Unique,Index_Monotonic,Index_Matches_Model
+POSEIDON,QC,105422,73795,False,True,True,False
+POSEIDON,CODE_QC,105422,73795,False,True,True,False
+POSEIDON,CURRENT,105422,73795,False,True,True,False
+POSEIDON,FORECAST,105422,73795,False,True,True,False
+TRITON,QC,25351,17745,False,True,True,False
+TRITON,CODE_QC,25351,17745,False,True,True,False
+TRITON,CURRENT,25350,17745,False,True,True,False
+TRITON,FORECAST,25347,17745,False,True,True,False
+CETO,QC,43213,30249,False,True,True,False
+CETO,CODE_QC,43213,30249,False,True,True,False
+CETO,CURRENT,43212,30249,False,True,True,False
+CETO,FORECAST,43205,30249,False,True,True,False

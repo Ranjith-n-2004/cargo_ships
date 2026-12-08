@@ -1,0 +1,92 @@
+{
+    "cell": 22,
+    "total_gshhg_features": 179837,
+    "target_routes": [
+        "ROUTE_00050",
+        "ROUTE_00107"
+    ],
+    "level_quality": [
+        {
+            "Level": 1,
+            "Feature_Count": 179837,
+            "Valid_Geometries": 179836,
+            "Invalid_Geometries": 1,
+            "Empty_Geometries": 0
+        }
+    ],
+    "route_diagnostics": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "INDEPENDENT_L1",
+            "Land_Overlap_km": 631.8091251856249,
+            "Status": "TESTED"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "INDEPENDENT_L2",
+            "Land_Overlap_km": 0.0,
+            "Status": "NO_VALID_POLYGONS"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "INDEPENDENT_L3",
+            "Land_Overlap_km": 0.0,
+            "Status": "NO_VALID_POLYGONS"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "INDEPENDENT_L4",
+            "Land_Overlap_km": 0.0,
+            "Status": "NO_VALID_POLYGONS"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "ALL_LEVELS_UNION",
+            "Land_Overlap_km": 631.8091251856249,
+            "Status": "DIAGNOSTIC_ONLY"
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Test": "L1_ONLY",
+            "Land_Overlap_km": 631.8091251856249,
+            "Status": "BASELINE_LAND_BOUNDARY_TEST"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "INDEPENDENT_L1",
+            "Land_Overlap_km": 631.809125185625,
+            "Status": "TESTED"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "INDEPENDENT_L2",
+            "Land_Overlap_km": 0.0,
+            "Status": "NO_VALID_POLYGONS"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "INDEPENDENT_L3",
+            "Land_Overlap_km": 0.0,
+            "Status": "NO_VALID_POLYGONS"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "INDEPENDENT_L4",
+            "Land_Overlap_km": 0.0,
+            "Status": "NO_VALID_POLYGONS"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "ALL_LEVELS_UNION",
+            "Land_Overlap_km": 631.809125185625,
+            "Status": "DIAGNOSTIC_ONLY"
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Test": "L1_ONLY",
+            "Land_Overlap_km": 631.809125185625,
+            "Status": "BASELINE_LAND_BOUNDARY_TEST"
+        }
+    ],
+    "warning": "These are diagnostic comparisons, not a validated topology-correct land-water mask."
+}

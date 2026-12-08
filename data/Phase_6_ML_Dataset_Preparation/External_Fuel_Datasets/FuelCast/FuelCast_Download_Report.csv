@@ -1,0 +1,4 @@
+File_Name,Status,Size_MB,Path
+CPS_Poseidon.parquet,DOWNLOADED,10.358,D:\Cargo_ships\data\Phase_6_ML_Dataset_Preparation\External_Fuel_Datasets\FuelCast\CPS_Poseidon.parquet
+CPS_Triton.parquet,DOWNLOADED,3.008,D:\Cargo_ships\data\Phase_6_ML_Dataset_Preparation\External_Fuel_Datasets\FuelCast\CPS_Triton.parquet
+OSS_Ceto.parquet,DOWNLOADED,3.318,D:\Cargo_ships\data\Phase_6_ML_Dataset_Preparation\External_Fuel_Datasets\FuelCast\OSS_Ceto.parquet

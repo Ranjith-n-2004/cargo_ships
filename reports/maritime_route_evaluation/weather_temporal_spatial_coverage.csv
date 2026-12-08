@@ -1,0 +1,13 @@
+Dataset_Type,Vessel,Rows,Detected_Time_Column,Start_Time_UTC,End_Time_UTC,Spatial_Columns,Unique_Index_Count
+QUALITY_CONTROLLED,POSEIDON,105422,,,,Weather_RelativeHumidity2M,105422
+QUALITY_CONTROLLED,TRITON,25351,,,,Weather_RelativeHumidity2M,25351
+QUALITY_CONTROLLED,CETO,43213,,,,Weather_RelativeHumidity2M,43213
+WEATHER_CODE_QC,POSEIDON,105422,,,,Weather_RelativeHumidity2M,105422
+WEATHER_CODE_QC,TRITON,25351,,,,Weather_RelativeHumidity2M,25351
+WEATHER_CODE_QC,CETO,43213,,,,Weather_RelativeHumidity2M,43213
+CURRENT,POSEIDON,105422,,,,Weather_RelativeHumidity2M,105422
+CURRENT,TRITON,25350,,,,Weather_RelativeHumidity2M,25350
+CURRENT,CETO,43212,,,,Weather_RelativeHumidity2M,43212
+FORECAST,POSEIDON,105422,,,,Weather_RelativeHumidity2M,105422
+FORECAST,TRITON,25347,,,,Weather_RelativeHumidity2M,25347
+FORECAST,CETO,43205,,,,Weather_RelativeHumidity2M,43205

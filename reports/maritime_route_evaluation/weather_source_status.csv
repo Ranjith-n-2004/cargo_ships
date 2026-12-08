@@ -1,0 +1,4 @@
+Source,Available,Purpose,Route_Integration
+FuelCast embedded weather,YES,Historical vessel-level model features,Not independently route-wide
+External historical marine weather,CHECK_REQUIRED,Historical route-segment weather,Pending
+External weather forecast,CHECK_REQUIRED,Future voyage weather scenarios,Pending

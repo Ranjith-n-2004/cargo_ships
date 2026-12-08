@@ -1,0 +1,3 @@
+Port_ID,Port_Name,Country,Latitude,Longitude,Coastline_Distance_KM,Nearest_Coast_Longitude,Nearest_Coast_Latitude,WPI_Nearest_Port,WPI_Nearest_Distance_KM,WPI_Evidence,Port_Group
+PORT_005498,Port Laudania,US,26.05,-80.11666666666666,0.2857170024367578,-80.11381682624668,26.049844748088276,PORT EVERGLADES,5.5597540117763335,Moderate evidence,Higher-confidence candidate
+PORT_007469,Port Everglades,US,26.1,-80.13333333333334,0.4811098007381356,-80.12877356699994,26.09861888200004,PORT EVERGLADES,1.664237519092257,Strong evidence,Higher-confidence candidate

@@ -1,0 +1,55 @@
+{
+    "cell": 30,
+    "segments": [
+        2,
+        3,
+        4
+    ],
+    "classification_priority": [
+        "MAJOR_WATERWAY",
+        "SMALL_WATERWAY",
+        "WATERBODY",
+        "RESERVOIR",
+        "OTHER"
+    ],
+    "summary": [
+        {
+            "Segment_Number": 2,
+            "Total_Features_Within_2km": 81,
+            "Major_Waterways": 17,
+            "Small_Waterways": 4,
+            "Waterbodies": 60,
+            "Reservoirs": 0,
+            "Direct_Intersections": 0,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Nearest_Feature_Distance_m": 82.72
+        },
+        {
+            "Segment_Number": 3,
+            "Total_Features_Within_2km": 40,
+            "Major_Waterways": 3,
+            "Small_Waterways": 8,
+            "Waterbodies": 29,
+            "Reservoirs": 0,
+            "Direct_Intersections": 0,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Nearest_Feature_Distance_m": 659.61
+        },
+        {
+            "Segment_Number": 4,
+            "Total_Features_Within_2km": 384,
+            "Major_Waterways": 2,
+            "Small_Waterways": 298,
+            "Waterbodies": 84,
+            "Reservoirs": 0,
+            "Direct_Intersections": 9,
+            "Direct_Major_Waterway_Intersections": 0,
+            "Nearest_Feature_Distance_m": 0.0
+        }
+    ],
+    "limitations": [
+        "OSM feature proximity does not prove navigability.",
+        "OSM tags may be incomplete or inconsistent.",
+        "No channel width, depth or vessel clearance is established."
+    ]
+}

@@ -1,0 +1,152 @@
+{
+    "cell": 25,
+    "method": "(L1 - L2) UNION (L3 - L4)",
+    "routes_tested": 2,
+    "results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "ORIGIN_CONNECTOR",
+            "Segment_Length_km": 56.559215,
+            "Nested_Land_Overlap_km": 2.703806,
+            "Land_Overlap_Percentage": 4.7805,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "SEAROUTE_NETWORK_CORE",
+            "Segment_Length_km": 631.809125,
+            "Nested_Land_Overlap_km": 101.634301,
+            "Land_Overlap_Percentage": 16.0862,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "DESTINATION_CONNECTOR",
+            "Segment_Length_km": 3.702569,
+            "Nested_Land_Overlap_km": 2.56479,
+            "Land_Overlap_Percentage": 69.2705,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "COMPLETE_ROUTE",
+            "Segment_Length_km": 692.07091,
+            "Nested_Land_Overlap_km": 106.902896,
+            "Land_Overlap_Percentage": 15.4468,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "ORIGIN_CONNECTOR",
+            "Segment_Length_km": 3.702569,
+            "Nested_Land_Overlap_km": 2.56479,
+            "Land_Overlap_Percentage": 69.2705,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "SEAROUTE_NETWORK_CORE",
+            "Segment_Length_km": 631.809125,
+            "Nested_Land_Overlap_km": 101.634301,
+            "Land_Overlap_Percentage": 16.0862,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "DESTINATION_CONNECTOR",
+            "Segment_Length_km": 56.559215,
+            "Nested_Land_Overlap_km": 2.703806,
+            "Land_Overlap_Percentage": 4.7805,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "COMPLETE_ROUTE",
+            "Segment_Length_km": 692.07091,
+            "Nested_Land_Overlap_km": 106.902896,
+            "Land_Overlap_Percentage": 15.4468,
+            "Classification": "LAND_INTERSECTION_DETECTED",
+            "Navigability_Confirmed": false
+        }
+    ],
+    "level_loading": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Level": 1,
+            "Local_Features": 1,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Level": 2,
+            "Local_Features": 2,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Level": 3,
+            "Local_Features": 22,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Level": 4,
+            "Local_Features": 3,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Level": 1,
+            "Local_Features": 1,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Level": 2,
+            "Local_Features": 2,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Level": 3,
+            "Local_Features": 22,
+            "Invalid_Geometries_Repaired": 0
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Level": 4,
+            "Local_Features": 3,
+            "Invalid_Geometries_Repaired": 0
+        }
+    ],
+    "navigability_confirmed": false,
+    "limitations": [
+        "Local bounding-box selection is used.",
+        "Parent-child polygon relationships are not yet explicitly enforced.",
+        "Land intersection absence does not prove navigability.",
+        "GSHHG is not an authoritative navigation chart."
+    ]
+}

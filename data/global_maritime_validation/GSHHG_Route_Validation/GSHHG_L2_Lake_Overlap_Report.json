@@ -1,0 +1,11 @@
+{
+    "Routes_Investigated": 52,
+    "Investigation_Status_Distribution": {
+        "NO_L2_LAKE_FOUND": 25,
+        "NO_SIGNIFICANT_LAKE_OVERLAP": 24,
+        "POTENTIAL_INLAND_LAKE_FALSE_POSITIVE": 3
+    },
+    "Total_L1_Overlap_km": 1610.913682,
+    "Total_L2_Lake_Overlap_km": 1134.687438,
+    "Interpretation": "L2 intersections identify potential lake-related false positives. They do not independently prove navigability or safe vessel access."
+}

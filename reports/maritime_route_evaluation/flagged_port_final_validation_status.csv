@@ -1,0 +1,3 @@
+Port_ID,Name,Latitude,Longitude,Coordinate_Validation_Status,SeaRoute_Status,Reason
+PORT_005498,Port Laudania,26.05,-80.11666666666666,REQUIRES_INDEPENDENT_PORT_COORDINATE_VERIFICATION,EXCLUDED_FROM_NAVIGABLE_ROUTE_CANDIDATES,Port coordinate lies inside land polygon; connecting SeaRoute geometry is entirely within land
+PORT_007469,Port Everglades,26.1,-80.13333333333334,REQUIRES_INDEPENDENT_PORT_COORDINATE_VERIFICATION,EXCLUDED_FROM_NAVIGABLE_ROUTE_CANDIDATES,Port coordinate lies inside land polygon; connecting SeaRoute geometry is entirely within land

@@ -1,0 +1,17 @@
+{
+    "records": 173902,
+    "target": "Consumer_Total_MomentaryFuel",
+    "target_unit": "kg/s",
+    "numeric_candidate_count": 29,
+    "operational_candidate_count": 28,
+    "voyage_planning_candidate_count": 3,
+    "excluded_identifiers": [
+        "index",
+        "Original_Row_Position"
+    ],
+    "excluded_fuel_columns": [
+        "Consumer_Total_MomentaryFuel"
+    ],
+    "forecast_weather_approved": false,
+    "feature_approval": "PENDING_REVIEW"
+}

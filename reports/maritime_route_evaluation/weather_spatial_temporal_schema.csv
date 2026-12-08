@@ -1,0 +1,13 @@
+Vessel,Dataset,Rows,Columns,Latitude_Columns,Longitude_Columns,Time_Columns,Has_Spatial_Coordinates,Has_Absolute_Time
+POSEIDON,QC,105422,65,,,,False,False
+POSEIDON,CODE_QC,105422,65,,,,False,False
+POSEIDON,CURRENT,105422,65,,,,False,False
+POSEIDON,FORECAST,105422,65,,,,False,False
+TRITON,QC,25351,62,,,,False,False
+TRITON,CODE_QC,25351,62,,,,False,False
+TRITON,CURRENT,25350,62,,,,False,False
+TRITON,FORECAST,25347,62,,,,False,False
+CETO,QC,43213,46,,,,False,False
+CETO,CODE_QC,43213,46,,,,False,False
+CETO,CURRENT,43212,46,,,,False,False
+CETO,FORECAST,43205,46,,,,False,False

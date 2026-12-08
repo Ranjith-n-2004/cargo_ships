@@ -1,0 +1,4 @@
+Dataset,Total_Records,Valid_Timestep_Records,Invalid_Timestep_Records,Valid_Nonnegative_Target_Records,Invalid_Target_Records,Positive_Target_Records,Zero_Target_Records,Records_With_At_Least_One_Feature,Records_With_All_28_Features,Scenario_1_Positive_Any_Feature,Scenario_2_Nonnegative_Any_Feature,Scenario_3_Positive_All_28_Features,Scenario_4_Nonnegative_All_28_Features
+CPS_Poseidon,105422,105422,0,105422,0,105395,27,105422,102508,105395,105422,102508,102508
+CPS_Triton,25351,25347,4,25351,0,25331,20,25351,25273,25328,25347,25264,25273
+OSS_Ceto,43213,43205,8,43213,0,43186,27,43213,43132,43179,43205,43114,43132

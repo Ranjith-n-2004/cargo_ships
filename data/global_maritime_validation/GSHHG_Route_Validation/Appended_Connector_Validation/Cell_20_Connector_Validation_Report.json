@@ -1,0 +1,106 @@
+{
+    "cell": 20,
+    "routes_tested": 2,
+    "segments_tested": 8,
+    "connector_segments": 4,
+    "land_intersection_count": 8,
+    "results": [
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "ORIGIN_CONNECTOR",
+            "Segment_Length_km": 56.559215,
+            "GSHHG_Land_Overlap_km": 56.559215,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "SEAROUTE_NETWORK_CORE",
+            "Segment_Length_km": 631.809125,
+            "GSHHG_Land_Overlap_km": 631.809125,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "DESTINATION_CONNECTOR",
+            "Segment_Length_km": 3.702569,
+            "GSHHG_Land_Overlap_km": 3.702569,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00050",
+            "Origin": "Calcite",
+            "Destination": "Cleveland",
+            "Segment": "COMPLETE_APPENDED_ROUTE",
+            "Segment_Length_km": 692.07091,
+            "GSHHG_Land_Overlap_km": 692.07091,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "ORIGIN_CONNECTOR",
+            "Segment_Length_km": 3.702569,
+            "GSHHG_Land_Overlap_km": 3.702569,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "SEAROUTE_NETWORK_CORE",
+            "Segment_Length_km": 631.809125,
+            "GSHHG_Land_Overlap_km": 631.809125,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "DESTINATION_CONNECTOR",
+            "Segment_Length_km": 56.559215,
+            "GSHHG_Land_Overlap_km": 56.559215,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        },
+        {
+            "Route_ID": "ROUTE_00107",
+            "Origin": "Cleveland",
+            "Destination": "Calcite",
+            "Segment": "COMPLETE_APPENDED_ROUTE",
+            "Segment_Length_km": 692.07091,
+            "GSHHG_Land_Overlap_km": 692.07091,
+            "GSHHG_Polygons_Checked": 1,
+            "Intersection_Status": "LAND_INTERSECTION_TESTED",
+            "Land_Overlap_Detected": true,
+            "Navigability_Confirmed": false
+        }
+    ],
+    "interpretation": "GSHHG intersection testing evaluates geographic land overlap. It does not establish waterway navigability, channel depth, port accessibility, or vessel suitability."
+}

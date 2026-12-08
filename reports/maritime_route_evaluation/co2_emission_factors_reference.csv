@@ -1,0 +1,5 @@
+Fuel_Type,CO2_Emission_Factor_KG_PER_KG_FUEL,Scope
+HFO,3.114,Tank-to-Wake
+VLSFO,3.114,Tank-to-Wake
+MGO,3.206,Tank-to-Wake
+MDO,3.206,Tank-to-Wake

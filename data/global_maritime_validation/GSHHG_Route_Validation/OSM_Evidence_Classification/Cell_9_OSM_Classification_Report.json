@@ -1,0 +1,20 @@
+{
+    "total_osm_features": 22591,
+    "total_route_associations": 25092,
+    "routes_analyzed": 52,
+    "osm_tile_count": 60,
+    "successful_tiles": 24,
+    "failed_tiles": 36,
+    "evidence_category_distribution": {
+        "RIVER_WATERWAY": 14217,
+        "POTENTIAL_CANAL": 5214,
+        "BREAKWATER_INFRASTRUCTURE": 2094,
+        "HARBOUR_EVIDENCE": 612,
+        "WEIR_INFRASTRUCTURE": 241,
+        "DOCK_OR_PORT_WATER_AREA": 98,
+        "OTHER_WATERWAY": 95,
+        "LOCK_INFRASTRUCTURE": 13,
+        "OTHER_OSM_FEATURE": 7
+    },
+    "interpretation": "Features are associated with routes through the OSM corridor tiles in which they were retrieved. This does not establish exact proximity to the route line, navigability, water depth, width or legal vessel access."
+}

@@ -1,0 +1,53 @@
+{
+    "Model": "XGBoost QPSO Full-Data Model",
+    "Training_Records": 121730,
+    "Validation_Records": 26085,
+    "Feature_Count": 28,
+    "Best_Iteration": 237,
+    "Best_Validation_RMSE": 0.07700849234327078,
+    "Training_Time_Seconds": 2.6169073581695557,
+    "Mean_Per_Vessel_WAPE_Percent": 6.139239008472427,
+    "Pooled_Metrics": {
+        "MAE_kg_per_s": 0.03278430918201817,
+        "RMSE_kg_per_s": 0.07700849140052572,
+        "R2": 0.9805594754631636,
+        "WAPE_Percent": 5.104258681214639
+    },
+    "Per_Vessel_Metrics": [
+        {
+            "Vessel": "CPS_Poseidon",
+            "Records": 15809,
+            "MAE_kg_per_s": 0.04461409671660633,
+            "RMSE_kg_per_s": 0.097744985636469,
+            "R2": 0.9680764738771007,
+            "WAPE_Percent": 4.849455666747154
+        },
+        {
+            "Vessel": "CPS_Triton",
+            "Records": 3799,
+            "MAE_kg_per_s": 0.012317471645400048,
+            "RMSE_kg_per_s": 0.01780685673835915,
+            "R2": 0.9240948473493753,
+            "WAPE_Percent": 6.792604462969602
+        },
+        {
+            "Vessel": "OSS_Ceto",
+            "Records": 6477,
+            "MAE_kg_per_s": 0.015914833293073923,
+            "RMSE_kg_per_s": 0.01943699280726706,
+            "R2": 0.9774822583937925,
+            "WAPE_Percent": 6.775656895700527
+        }
+    ],
+    "Selected_Parameters": {
+        "learning_rate": 0.03591496708742091,
+        "max_depth": 5,
+        "min_child_weight": 3.2066048258774393,
+        "subsample": 0.7766577249078184,
+        "colsample_bytree": 0.9387226268963,
+        "gamma": 0.6865714524425158,
+        "reg_alpha": 0.0007059782602233534,
+        "reg_lambda": 5.322223333802463
+    },
+    "Test_Set_Used": false
+}

@@ -1,0 +1,28 @@
+{
+    "Phase": 7,
+    "Cell": 56,
+    "Validation": "OPERATIONAL_INFERENCE_VALIDATION",
+    "Result": "PASSED",
+    "Test_Records": 26087,
+    "Inference_Sample_Size": 100,
+    "Feature_Count": 28,
+    "Vessel_Sequence_Alignment": true,
+    "Actual_Target_Alignment": true,
+    "Prediction_Reproduction": true,
+    "Maximum_Prediction_Difference_kg_per_s": 0.0,
+    "Finite_Predictions": true,
+    "Nonnegative_Predictions": true,
+    "Classifier_Tests": 9,
+    "Classifier_Tests_Passed": 9,
+    "Insufficient_History_Gate": true,
+    "Voyage_Optimization_Block": true,
+    "Quality_Counts": {
+        "INSUFFICIENT_POWER_HISTORY": 100
+    },
+    "Voyage_Optimization_Status_Counts": {
+        "NOT_FOR_VOYAGE_OPTIMIZATION": 100
+    },
+    "Retraining_Performed": false,
+    "Test_Performance_Reevaluation": false,
+    "Original_Test_Predictions_Modified": false
+}

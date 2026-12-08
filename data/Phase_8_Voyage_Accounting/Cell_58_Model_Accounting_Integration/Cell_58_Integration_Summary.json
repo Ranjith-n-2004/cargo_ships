@@ -1,0 +1,14 @@
+{
+    "Cell": 58,
+    "Status": "MODEL_ACCOUNTING_INTEGRATION_COMPLETED",
+    "Input_Segments": 5,
+    "Operational_Features": 28,
+    "Eligible_Segments": 5,
+    "Blocked_Segments": 0,
+    "Accounting_Performed_Only_For_Eligible_Segments": true,
+    "Synthetic_Duration_Inputs": true,
+    "Synthetic_Fuel_Price": true,
+    "Synthetic_Emission_Factor": true,
+    "Actual_Cargo_Vessel_Accuracy_Validated": false,
+    "Model_Retraining_Performed": false
+}

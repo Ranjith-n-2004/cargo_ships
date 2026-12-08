@@ -1,0 +1,11 @@
+{
+    "Experiment": "QPSO XGBoost without shaft power",
+    "Original_Feature_Count": 28,
+    "Ablation_Feature_Count": 27,
+    "Removed_Feature": "Consumer_Total_ShaftPower",
+    "Training_Records": 121730,
+    "Validation_Records": 26085,
+    "Best_Iteration": 245,
+    "Training_Time_Seconds": 1.6387577056884766,
+    "Test_Set_Used": false
+}

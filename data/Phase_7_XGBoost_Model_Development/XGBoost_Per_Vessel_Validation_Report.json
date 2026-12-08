@@ -1,0 +1,42 @@
+{
+    "Evaluation": "Validation only",
+    "Model": "XGBoost Baseline",
+    "Target": "Consumer_Total_MomentaryFuel",
+    "Target_Unit": "kg/s",
+    "Test_Set_Used": false,
+    "Per_Vessel_Metrics": [
+        {
+            "Vessel": "CPS_Poseidon",
+            "Records": 15809,
+            "MAE_kg_per_s": 0.04877938046110007,
+            "RMSE_kg_per_s": 0.09525809581177153,
+            "R2": 0.9696802460343479,
+            "WAPE_Percent": 5.3022129866286605
+        },
+        {
+            "Vessel": "CPS_Triton",
+            "Records": 3799,
+            "MAE_kg_per_s": 0.018302226789706433,
+            "RMSE_kg_per_s": 0.023689808078061304,
+            "R2": 0.8656555241430607,
+            "WAPE_Percent": 10.092963146415594
+        },
+        {
+            "Vessel": "OSS_Ceto",
+            "Records": 6477,
+            "MAE_kg_per_s": 0.027785687353920892,
+            "RMSE_kg_per_s": 0.03569721805903428,
+            "R2": 0.9240486622364883,
+            "WAPE_Percent": 11.829610819945302
+        },
+        {
+            "Vessel": "POOLED",
+            "Records": 26085,
+            "MAE_kg_per_s": 0.03912790041307155,
+            "RMSE_kg_per_s": 0.07679564295915389,
+            "R2": 0.9806667926380825,
+            "WAPE_Percent": 6.091905864243921
+        }
+    ],
+    "Feature_Importance_Method": "Gain"
+}

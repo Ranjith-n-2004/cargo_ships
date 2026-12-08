@@ -1,0 +1,59 @@
+{
+    "Model": "XGBoost QPSO Full-Data Model",
+    "Evaluation": "Independent Chronological Test Set",
+    "Training_Records": 121730,
+    "Test_Records": 26087,
+    "Feature_Count": 28,
+    "Pooled_Metrics": {
+        "Records": 26087,
+        "MAE_kg_per_s": 0.02954281448586673,
+        "RMSE_kg_per_s": 0.05600667855809366,
+        "R2": 0.9900278534089789,
+        "WAPE_Percent": 4.1956449221397305,
+        "Mean_Absolute_Percentage_Error": 9.26997290809262,
+        "Mean_Residual_kg_per_s": 0.005134021005338062
+    },
+    "Per_Vessel_Metrics": [
+        {
+            "Records": 15810,
+            "MAE_kg_per_s": 0.03662917073974191,
+            "RMSE_kg_per_s": 0.06976507144381824,
+            "R2": 0.9804567924407486,
+            "WAPE_Percent": 3.5691470091317026,
+            "Mean_Absolute_Percentage_Error": 5.044816621301682,
+            "Mean_Residual_kg_per_s": 0.00438923862403732,
+            "Vessel": "CPS_Poseidon"
+        },
+        {
+            "Records": 3800,
+            "MAE_kg_per_s": 0.015810578936829904,
+            "RMSE_kg_per_s": 0.020237148585280796,
+            "R2": 0.8773057706057126,
+            "WAPE_Percent": 9.43283214815365,
+            "Mean_Absolute_Percentage_Error": 26.15761043118133,
+            "Mean_Residual_kg_per_s": -0.010245990157148294,
+            "Vessel": "CPS_Triton"
+        },
+        {
+            "Records": 6477,
+            "MAE_kg_per_s": 0.020301993536750385,
+            "RMSE_kg_per_s": 0.022647809985331988,
+            "R2": 0.9588699489054522,
+            "WAPE_Percent": 8.72939639107743,
+            "Mean_Absolute_Percentage_Error": 9.675515336134561,
+            "Mean_Residual_kg_per_s": 0.015975313558342988,
+            "Vessel": "OSS_Ceto"
+        }
+    ],
+    "Residual_Summary": {
+        "Residual_Mean_kg_per_s": 0.005134021005338062,
+        "Residual_Standard_Deviation_kg_per_s": 0.05577193835084181,
+        "Residual_Minimum_kg_per_s": -0.48208874077267116,
+        "Residual_Maximum_kg_per_s": 1.1672301354673171,
+        "Underprediction_Count": 14139,
+        "Overprediction_Count": 11948,
+        "Exact_Prediction_Count": 0
+    },
+    "Test_Set_Used_During_Training": false,
+    "Test_Set_Used_During_QPSO_Tuning": false
+}

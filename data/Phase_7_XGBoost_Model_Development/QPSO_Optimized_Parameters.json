@@ -1,0 +1,34 @@
+{
+    "Algorithm": "Quantum-behaved Particle Swarm Optimization",
+    "Objective": "Minimize mean per-vessel validation WAPE",
+    "Particles": 8,
+    "Iterations": 8,
+    "Total_Model_Evaluations": 64,
+    "Training_Sample_Size": 73038,
+    "Full_Training_Size": 121730,
+    "Validation_Size": 26085,
+    "Best_Mean_Vessel_WAPE_Percent": 5.989152440729427,
+    "Vessel_Order": [
+        "CPS_Poseidon",
+        "CPS_Triton",
+        "OSS_Ceto"
+    ],
+    "Best_Per_Vessel_WAPE_Percent": {
+        "CPS_Poseidon": 4.934447214219666,
+        "CPS_Triton": 6.819401483511639,
+        "OSS_Ceto": 6.213608624456979
+    },
+    "Best_Parameters": {
+        "learning_rate": 0.03591496708742091,
+        "max_depth": 5,
+        "min_child_weight": 3.2066048258774393,
+        "subsample": 0.7766577249078184,
+        "colsample_bytree": 0.9387226268963,
+        "gamma": 0.6865714524425158,
+        "reg_alpha": 0.0007059782602233534,
+        "reg_lambda": 5.322223333802463
+    },
+    "Best_Iteration": 168,
+    "Optimization_Time_Seconds": 97.14034914970398,
+    "Test_Set_Used": false
+}

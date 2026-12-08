@@ -1,0 +1,11 @@
+{
+    "Evaluation": "Complete validation dataset",
+    "Test_Set_Used": false,
+    "Baseline_Mean_Vessel_WAPE_Percent": 9.074928984329851,
+    "QPSO_Mean_Vessel_WAPE_Percent": 5.989152440729427,
+    "Mean_Vessel_WAPE_Improvement_Percent": 34.00331340254887,
+    "Baseline_Pooled_WAPE_Percent": 6.091905864243921,
+    "QPSO_Pooled_WAPE_Percent": 5.128104213419015,
+    "QPSO_Training_Records": 73038,
+    "Baseline_Training_Records": 121730
+}

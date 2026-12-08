@@ -1,0 +1,3 @@
+Voyage_ID,Segment_ID,Fuel_Rate_kg_per_s,Duration_seconds,Fuel_Type,Fuel_Price_per_kg,Currency,CO2_Emission_Factor_kg_per_kg_fuel,Fuel_Consumed_kg,Duration_hours,Fuel_Cost,CO2_Emissions_kg,CO2_Emissions_tonnes
+DEMO_VOYAGE_001,SEGMENT_001,0.5,300,DEMO_FUEL_A,80.0,INR,3.0,150.0,0.08333333333333333,12000.0,450.0,0.45
+DEMO_VOYAGE_001,SEGMENT_002,1.0,600,DEMO_FUEL_B,85.0,INR,3.2,600.0,0.16666666666666666,51000.0,1920.0,1.92

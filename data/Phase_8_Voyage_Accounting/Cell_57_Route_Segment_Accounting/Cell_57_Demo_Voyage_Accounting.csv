@@ -1,0 +1,2 @@
+Voyage_ID,Segment_Count,Total_Duration_hours,Total_Fuel_Consumed_kg,Total_Fuel_Cost,Total_CO2_Emissions_kg,Total_CO2_Emissions_tonnes,Currency,Average_Fuel_Price_per_kg,Effective_CO2_Factor_kg_per_kg_fuel
+DEMO_VOYAGE_001,2,0.25,750.0,63000.0,2370.0,2.37,INR,84.0,3.16

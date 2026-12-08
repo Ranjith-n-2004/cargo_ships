@@ -1,0 +1,22 @@
+{
+    "Baseline_Mean_Per_Vessel_WAPE": 9.074928984329851,
+    "QPSO_Mean_Per_Vessel_WAPE": 6.139239008472427,
+    "Mean_Per_Vessel_WAPE_Relative_Improvement_Percent": 32.34945398390039,
+    "Baseline_Pooled_Metrics": {
+        "Records": 26085,
+        "MAE_kg_per_s": 0.03912790041307155,
+        "RMSE_kg_per_s": 0.07679564295915389,
+        "R2": 0.9806667926380825,
+        "WAPE_Percent": 6.091905864243921
+    },
+    "QPSO_Pooled_Metrics": {
+        "Records": 26085,
+        "MAE_kg_per_s": 0.03278430918201817,
+        "RMSE_kg_per_s": 0.07700849140052572,
+        "R2": 0.9805594754631636,
+        "WAPE_Percent": 5.104258681214639
+    },
+    "Training_Records_Both_Models": 121730,
+    "Validation_Records": 26085,
+    "Test_Set_Used": false
+}

@@ -1,0 +1,23 @@
+{
+    "Cell": 57,
+    "Phase": 8,
+    "Status": "ROUTE_SEGMENT_ACCOUNTING_FRAMEWORK_VALIDATED",
+    "Fuel_Rate_Unit": "kg/s",
+    "Duration_Unit": "seconds",
+    "Fuel_Consumption_Unit": "kg",
+    "Fuel_Price_Unit": "currency/kg",
+    "CO2_Emission_Factor_Unit": "kg CO2/kg fuel",
+    "CO2_Emissions_Unit": "kg CO2",
+    "CO2_Emissions_Alternative_Unit": "tonnes CO2",
+    "Functions": [
+        "calculate_segment_accounting",
+        "aggregate_voyage_accounting"
+    ],
+    "Demonstration_Data": "Synthetic; not actual voyage observations",
+    "Official_Emission_Factors_Embedded": false,
+    "Cargo_Vessel_Accuracy_Validated": false,
+    "Expected_Test_Fuel_kg": 750.0,
+    "Expected_Test_Cost": 63000.0,
+    "Expected_Test_CO2_kg": 2370.0,
+    "Calculation_Assertions": "PASSED"
+}

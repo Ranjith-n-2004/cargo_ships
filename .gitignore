@@ -8,6 +8,7 @@ __pycache__/
 /data/raw/
 /data/processed/
 /data/sample/
+/data/
 /results/
 /AISVesselTracks2025.gpkg
 /data/global_maritime_validation/GSHHG/GSHHS_shp/f/GSHHS_f_L1.shp

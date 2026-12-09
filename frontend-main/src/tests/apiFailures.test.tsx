@@ -40,6 +40,27 @@ describe('API Failure and Resilience Handling', () => {
     expect(res.errorKind).toBe('unauthorized');
   });
 
+  it('surfaces backend registration validation details', async () => {
+    apiClient.setBaseUrl('http://localhost:8000/api');
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(
+      new Response(JSON.stringify({
+        detail: 'Validation failed.',
+        errors: { password: ['This password is too common.'] },
+      }), {
+        status: 400,
+        headers: { 'Content-Type': 'application/json' },
+      }),
+    );
+
+    const res = await apiClient.request('/auth/register/', {
+      method: 'POST',
+      body: { username: 'operator' },
+    });
+
+    expect(res.ok).toBe(false);
+    expect(res.error).toBe('password: This password is too common.');
+  });
+
   it('handles HTTP 500 server error responses and renders error state', async () => {
     apiClient.setBaseUrl('http://localhost:8000/api');
     vi.spyOn(globalThis, 'fetch').mockResolvedValue(

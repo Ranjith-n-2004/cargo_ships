@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { apiClient } from '../services/apiClient';
+import { fleetApi } from '../services/fleetApi';
 import { AppPreferences, ModuleId, ToastMessage, UserProfile } from '../types/fleet';
 
 const PREFS_STORAGE_KEY = 'gfms_ui_preferences';
@@ -68,6 +69,23 @@ export const AppProvider: React.FC<{
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!apiClient.getAuthToken()) return;
+    let active = true;
+    void fleetApi.getProfile().then((result) => {
+      if (!active) return;
+      if (result.ok && result.data) {
+        setUser(result.data);
+      } else {
+        apiClient.setAuthToken(null);
+        setActiveModule('login');
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     if (typeof document === 'undefined') return;

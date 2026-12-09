@@ -21,7 +21,7 @@ export const SettingsPage: React.FC = () => {
   }, [preferences.theme]);
   const [toastNotifications, setToastNotifications] = useState(preferences.toastNotifications);
   const [errorBanners, setErrorBanners] = useState(preferences.errorBanners);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errors, setErrors] = useState<Record<string, string | undefined>>({});
 
   const [testingConnection, setTestingConnection] = useState(false);
   const [connectionResult, setConnectionResult] = useState<string | null>(null);
@@ -30,9 +30,16 @@ export const SettingsPage: React.FC = () => {
     const nextErrors: Record<string, string> = {};
     if (apiBaseUrl.trim()) {
       try {
-        const parsed = new URL(apiBaseUrl.trim());
-        if (!['http:', 'https:'].includes(parsed.protocol)) {
-          nextErrors.apiBaseUrl = 'URL must use http:// or https:// protocol.';
+        const value = apiBaseUrl.trim();
+        if (!/^https?:\/\//i.test(value)) {
+          nextErrors.apiBaseUrl = /^[a-z][a-z\d+.-]*:\/\//i.test(value)
+            ? 'URL must use http:// or https:// protocol.'
+            : 'Enter a valid URL (e.g., http://localhost:8000/api).';
+        } else {
+          const parsed = new URL(value);
+          if (!['http:', 'https:'].includes(parsed.protocol) || !parsed.hostname) {
+            nextErrors.apiBaseUrl = 'URL must use http:// or https:// protocol.';
+          }
         }
       } catch {
         nextErrors.apiBaseUrl = 'Enter a valid URL (e.g., http://localhost:8000/api).';

@@ -20,6 +20,20 @@ describe('Forms, Validation, and Modal Dialog Behavior', () => {
     expect(passwordInput).toHaveAttribute('type', 'text');
   });
 
+  it('offers registration and validates new account fields', async () => {
+    const user = userEvent.setup();
+    render(<AppShell initialModule="login" />);
+
+    await user.click(screen.getByRole('button', { name: /Create an account/i }));
+    expect(screen.getByRole('heading', { name: /Create Your Fleet Account/i })).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: /^Create Account$/i }));
+    expect(screen.getByText(/Enter your full name/i)).toBeInTheDocument();
+    expect(screen.getByText(/Choose a username/i)).toBeInTheDocument();
+    expect(screen.getByText(/Enter your email address/i)).toBeInTheDocument();
+    expect(screen.getByText(/Password must be at least 8 characters/i)).toBeInTheDocument();
+  });
+
   it('validates Vessel Add form before submission', async () => {
     const user = userEvent.setup();
     render(<AppShell initialModule="vessels" />);
@@ -73,10 +87,12 @@ describe('Forms, Validation, and Modal Dialog Behavior', () => {
     render(<AppShell initialModule="settings" />);
 
     const urlInput = screen.getByLabelText(/Django REST API Base URL/i);
-    await user.type(urlInput, 'not-a-valid-url');
+    await user.clear(urlInput);
+    await user.type(urlInput, 'ftp://localhost:8000/api');
+    expect(urlInput).toHaveValue('ftp://localhost:8000/api');
     await user.click(screen.getByRole('button', { name: /Save Settings/i }));
 
-    expect(screen.getByText(/Enter a valid URL/i)).toBeInTheDocument();
+    expect(screen.getByText(/URL must use http:\/\/ or https:\/\//i)).toBeInTheDocument();
 
     await user.clear(urlInput);
     await user.selectOptions(screen.getByLabelText(/Theme Preference/i), 'dark');

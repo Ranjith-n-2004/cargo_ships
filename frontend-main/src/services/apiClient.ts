@@ -242,14 +242,31 @@ class ApiClient {
 function extractErrorMessage(payload: unknown): string | null {
   if (!payload || typeof payload !== 'object') return null;
   const record = payload as Record<string, unknown>;
-  if (typeof record.detail === 'string') return record.detail;
   if (typeof record.message === 'string') return record.message;
   if (typeof record.error === 'string') return record.error;
-  const firstKey = Object.keys(record)[0];
-  if (firstKey && Array.isArray(record[firstKey]) && typeof record[firstKey][0] === 'string') {
-    return `${firstKey}: ${record[firstKey][0]}`;
+
+  const detail = typeof record.detail === 'string' ? record.detail : null;
+  if (detail && detail !== 'Validation failed.') return detail;
+
+  const validationErrors = record.errors ?? record;
+  const messages = collectValidationMessages(validationErrors);
+  if (messages.length > 0) return messages.join(' ');
+  return detail;
+}
+
+function collectValidationMessages(errors: unknown, field = ''): string[] {
+  if (Array.isArray(errors)) {
+    return errors.flatMap((message) => {
+      if (typeof message !== 'string') return [];
+      return [field ? `${field}: ${message}` : message];
+    });
   }
-  return null;
+  if (!errors || typeof errors !== 'object') return [];
+
+  return Object.entries(errors as Record<string, unknown>).flatMap(([key, value]) => {
+    const path = field ? `${field}.${key}` : key;
+    return collectValidationMessages(value, path);
+  });
 }
 
 export const apiClient = new ApiClient();

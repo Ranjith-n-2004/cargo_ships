@@ -3,6 +3,7 @@ import { Sidebar } from './components/layout/Sidebar';
 import { TopBar } from './components/layout/TopBar';
 import { ToastContainer } from './components/ui/ToastContainer';
 import { AppProvider, useApp } from './context/AppContext';
+import { apiClient } from './services/apiClient';
 import { AisPage } from './modules/AisPage';
 import { BenchmarkingPage } from './modules/BenchmarkingPage';
 import { CargoPage } from './modules/CargoPage';
@@ -21,8 +22,12 @@ import { VoyagesPage } from './modules/VoyagesPage';
 import { WeatherPage } from './modules/WeatherPage';
 import { ModuleId } from './types/fleet';
 
-const ModuleRouter: React.FC = () => {
-  const { activeModule } = useApp();
+const ModuleRouter: React.FC<{ requireAuthentication: boolean }> = ({ requireAuthentication }) => {
+  const { activeModule, user } = useApp();
+
+  if (requireAuthentication && !user && activeModule !== 'login' && activeModule !== 'settings') {
+    return <LoginPage />;
+  }
 
   switch (activeModule) {
     case 'login':
@@ -62,7 +67,10 @@ const ModuleRouter: React.FC = () => {
   }
 };
 
-export const AppShell: React.FC<{ initialModule?: ModuleId }> = ({ initialModule = 'dashboard' }) => {
+export const AppShell: React.FC<{ initialModule?: ModuleId; requireAuthentication?: boolean }> = ({
+  initialModule = 'dashboard',
+  requireAuthentication = false,
+}) => {
   return (
     <AppProvider initialModule={initialModule}>
       <div className="min-h-screen flex bg-[var(--bg-page)] text-[var(--text-primary)] transition-colors duration-150">
@@ -70,7 +78,7 @@ export const AppShell: React.FC<{ initialModule?: ModuleId }> = ({ initialModule
         <div className="flex-1 flex flex-col min-w-0">
           <TopBar />
           <main id="main-content" className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1440px] w-full mx-auto">
-            <ModuleRouter />
+            <ModuleRouter requireAuthentication={requireAuthentication} />
           </main>
         </div>
         <ToastContainer />
@@ -80,5 +88,10 @@ export const AppShell: React.FC<{ initialModule?: ModuleId }> = ({ initialModule
 };
 
 export default function App() {
-  return <AppShell />;
+  return (
+    <AppShell
+      initialModule={apiClient.getAuthToken() ? 'dashboard' : 'login'}
+      requireAuthentication
+    />
+  );
 }

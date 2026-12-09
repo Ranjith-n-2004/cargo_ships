@@ -59,6 +59,19 @@ export const fleetApi = {
     });
   },
 
+  register(payload: {
+    fullName: string;
+    username: string;
+    email: string;
+    password: string;
+    confirmPassword: string;
+  }): Promise<ApiResult<AuthSession>> {
+    return apiClient.request<AuthSession>('/auth/register/', {
+      method: 'POST',
+      body: payload,
+    });
+  },
+
   logout(): Promise<ApiResult<null>> {
     return apiClient.request<null>(API_ENDPOINTS.logout, { method: 'POST' });
   },

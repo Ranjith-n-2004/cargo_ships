@@ -3,6 +3,7 @@ from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from .models import FuelPrediction
+from .views import FuelPredictionReadinessView
 
 class FuelPredictionView(APIView):
     permission_classes=(IsAuthenticated,)
@@ -15,5 +16,20 @@ class FuelPredictionView(APIView):
             'baselineFuelKg':float(x.baseline_fuel_kg) if x.baseline_fuel_kg is not None else None,
             'estimatedDurationHours':float(x.estimated_duration_hours)} for x in FuelPrediction.objects.select_related('vessel').all()])
     def post(self,request):
-        return Response({'detail':'Fuel prediction unavailable: the trained XGBoost model requires 28 contemporaneous features, but the frontend/API payload does not provide a validated complete 28-feature operational mapping.'},status=503)
-urlpatterns=[path('fuel/',FuelPredictionView.as_view())]
+        return Response({
+            'code': 'ML_INTEGRATION_PARTIALLY_COMPLETED',
+            'detail': (
+                'Operational fuel prediction is unavailable. The verified QPSO XGBoost artifact '
+                'requires 28 time-aligned features and an eligible shaft-power history; the current '
+                'vessel, AIS, weather, and request data do not provide that validated mapping. '
+                'The development artifact was trained on cruise and offshore support vessels, not '
+                'cargo vessels. No MLP artifact matches this 28-feature deployment schema and '
+                'cargo-vessel readiness gate.'
+            ),
+            'verifiedArtifacts': ['XGBoost QPSO FullData'],
+            'availableModels': [],
+            'unavailableModels': {
+                'MLP': 'No deployment-compatible trained MLP model is available.'
+            },
+        }, status=503)
+urlpatterns=[path('fuel/readiness/',FuelPredictionReadinessView.as_view()), path('fuel/',FuelPredictionView.as_view())]

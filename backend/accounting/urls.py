@@ -11,10 +11,10 @@ class AccountingSummary(APIView):
         total=sum((x.predicted_fuel_kg for x in qs),Decimal('0'))
         cost=sum((x.fuel_expenditure for x in qs),Decimal('0'))
         co2=sum((x.co2_emissions_kg for x in qs),Decimal('0'))
-        currency=qs.values_list('currency',flat=True).first() or 'USD'
+        currency=qs.values_list('currency',flat=True).first() if qs.exists() else None
         count=len(set(qs.values_list('voyage_id',flat=True)))
         avg=sum((x.fuel_price_per_kg for x in qs),Decimal('0'))/len(qs) if qs else Decimal('0')
-        return Response({'totalFuelKg':float(total),'averageFuelPricePerTonne':float(avg)*1000,'totalFuelExpenditure':float(cost),'currency':currency,'totalCo2EmissionsKg':float(co2),'voyageCount':count})
+        return Response({'hasRecords':qs.exists(),'totalFuelKg':float(total),'averageFuelPricePerTonne':float(avg)*1000,'totalFuelExpenditure':float(cost),'currency':currency,'totalCo2EmissionsKg':float(co2),'voyageCount':count})
 class VoyageAccounting(APIView):
     permission_classes=(IsAuthenticated,)
     def get(self,request):

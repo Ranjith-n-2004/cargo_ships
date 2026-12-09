@@ -8,14 +8,18 @@ import {
   DashboardSummary,
   EmissionsAccountingSummary,
   FuelPredictionRequest,
+  FuelPredictionReadiness,
   FuelPredictionResult,
   OptimizationRequest,
   OptimizationRun,
   ParetoSolution,
   ReportCategory,
   ReportRecord,
+  ResearchOptimizationAlgorithm,
+  SimulatedResearchRun,
   RoutePlanOption,
   RoutePlanRequest,
+  ResearchRouteSummary,
   UserProfile,
   Vessel,
   VesselPayload,
@@ -36,12 +40,15 @@ export const API_ENDPOINTS = {
   cargo: '/cargo/',
   voyages: '/voyages/',
   routePlan: '/routes/plan/',
+  routeResearchSummary: '/routes/research-summary/',
   fuelPredictions: '/predictions/fuel/',
+  fuelPredictionReadiness: '/predictions/fuel/readiness/',
   emissionsSummary: '/accounting/summary/',
   emissionsVoyages: '/accounting/voyages/',
   weather: '/weather/',
   ais: '/ais/records/',
   optimizationRuns: '/optimization/runs/',
+  simulatedResearchRuns: '/optimization/research-runs/',
   paretoSolutions: '/optimization/pareto/',
   benchmarks: '/benchmarks/',
   reports: '/reports/',
@@ -183,8 +190,16 @@ export const fleetApi = {
     });
   },
 
+  getResearchRouteSummary(): Promise<ApiResult<ResearchRouteSummary>> {
+    return apiClient.request<ResearchRouteSummary>(API_ENDPOINTS.routeResearchSummary);
+  },
+
   listFuelPredictions(): Promise<ApiResult<FuelPredictionResult[]>> {
     return apiClient.request<FuelPredictionResult[]>(API_ENDPOINTS.fuelPredictions);
+  },
+
+  getFuelPredictionReadiness(): Promise<ApiResult<FuelPredictionReadiness>> {
+    return apiClient.request<FuelPredictionReadiness>(API_ENDPOINTS.fuelPredictionReadiness);
   },
 
   requestFuelPrediction(payload: FuelPredictionRequest): Promise<ApiResult<FuelPredictionResult>> {
@@ -214,6 +229,22 @@ export const fleetApi = {
 
   listOptimizationRuns(): Promise<ApiResult<OptimizationRun[]>> {
     return apiClient.request<OptimizationRun[]>(API_ENDPOINTS.optimizationRuns);
+  },
+
+  listSimulatedResearchRuns(): Promise<ApiResult<SimulatedResearchRun[]>> {
+    return apiClient.request<SimulatedResearchRun[]>(API_ENDPOINTS.simulatedResearchRuns);
+  },
+
+  runSimulatedResearch(payload: {
+    algorithm: ResearchOptimizationAlgorithm;
+    populationSize: number;
+    maxIterations: number;
+    randomSeed: number;
+  }): Promise<ApiResult<SimulatedResearchRun>> {
+    return apiClient.request<SimulatedResearchRun>(API_ENDPOINTS.simulatedResearchRuns, {
+      method: 'POST',
+      body: payload,
+    });
   },
 
   runOptimization(payload: OptimizationRequest): Promise<ApiResult<OptimizationRun>> {

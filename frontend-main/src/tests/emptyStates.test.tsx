@@ -58,6 +58,7 @@ describe('Empty-State Verification Across Modules', () => {
     { module: 'weather', expectedText: /No weather records available/i },
     { module: 'ais', expectedText: /No AIS position records available/i },
     { module: 'optimization', expectedText: /No optimization results available/i },
+    { module: 'research-demo', expectedText: /No simulated research run available/i },
     { module: 'pareto', expectedText: /No Pareto solutions available/i },
     { module: 'benchmarking', expectedText: /No benchmark results available/i },
     { module: 'reports', expectedText: /No reports generated yet/i },

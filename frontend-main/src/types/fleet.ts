@@ -10,6 +10,7 @@ export type ModuleId =
   | 'weather'
   | 'ais'
   | 'optimization'
+  | 'research-demo'
   | 'pareto'
   | 'benchmarking'
   | 'reports'
@@ -144,6 +145,27 @@ export interface RoutePlanOption {
   segments: RouteSegment[];
 }
 
+export interface ResearchRouteSummary {
+  dataClassification: 'RESEARCH';
+  operationallyValidated: false;
+  routeId: string;
+  origin: string;
+  destination: string;
+  aisEvidenceClass: string;
+  aisTransitionCount: number;
+  uniqueVessels: number;
+  graphPathStatus: string;
+  graphPathNodeCount: number;
+  selectedGraphPathDistanceNm: number | null;
+  originPortAccessStatus: string;
+  destinationPortAccessStatus: string;
+  navigablePortToPortDistanceNm: number | null;
+  selectionStatus: string;
+  optimizationEligibility: string;
+  limitation: string;
+  evaluatedAt: string;
+}
+
 export interface RoutePlanRequest {
   originPort: string;
   destinationPort: string;
@@ -158,16 +180,15 @@ export interface FuelPredictionRequest {
   routeSegmentId?: string;
   scope: 'voyage' | 'segment';
   model: 'XGBoost' | 'MLP';
-  useQpsoFeatureSelection: boolean;
-  parameters: {
-    speedKnots: number;
-    draftM: number;
-    cargoWeightTonnes: number;
-    distanceNm: number;
-    windSpeedKnots: number;
-    waveHeightM: number;
-    engineLoadPercent: number;
-  };
+}
+
+export interface FuelPredictionReadiness {
+  status: 'ready' | 'blocked';
+  predictionAvailable: boolean;
+  summary: string;
+  features: Array<{ name: string; status: string; source: string | null; detail: string; critical: boolean }>;
+  models: Record<string, { artifact: string; operationallyAvailable: boolean; targetUnit?: string; detail?: string }>;
+  blockers: string[];
 }
 
 export interface FuelPredictionResult {
@@ -188,10 +209,11 @@ export interface FuelPredictionResult {
 }
 
 export interface EmissionsAccountingSummary {
+  hasRecords: boolean;
   totalFuelKg: number;
   averageFuelPricePerTonne: number;
   totalFuelExpenditure: number;
-  currency: string;
+  currency: string | null;
   totalCo2EmissionsKg: number;
   voyageCount: number;
 }
@@ -281,6 +303,44 @@ export interface OptimizationRun {
   summaryMessage: string;
 }
 
+export type ResearchOptimizationAlgorithm = 'QIEA' | 'MO-QPSO' | 'NSGA-II' | 'GA' | 'PSO';
+
+export interface ResearchSolution {
+  solutionIndex: number;
+  fuelConsumptionKg: number;
+  co2EmissionsKg: number;
+  voyageCost: number;
+  currency: string;
+  durationHours: number;
+  feasible: boolean;
+  assignments: Array<{ voyageId: string; vesselId: string }>;
+}
+
+export interface SimulatedResearchRun {
+  id: string;
+  algorithm: ResearchOptimizationAlgorithm;
+  status: string;
+  dataClassification: 'SIMULATED';
+  operationalUse: false;
+  createdAt: string;
+  inputConfiguration: { mode: 'SIMULATED'; populationSize: number; maxIterations: number; randomSeed: number; objectives: string[] };
+  objectives: string[];
+  solutions: ResearchSolution[];
+  provenance: {
+    notebook: string;
+    notebookCell: number;
+    dataset: string;
+    datasetType: string;
+    realWorldValidation: false;
+    randomSeed: number;
+    populationSize: number;
+    maxIterations: number;
+    objectiveEvaluationBudget: number;
+    actualObjectiveEvaluations: number;
+    notebookValidationPassed: true;
+  };
+}
+
 export interface ParetoSolution {
   id: string;
   runId: string;
@@ -302,12 +362,14 @@ export interface BenchmarkMetric {
   algorithm: 'QIEA' | 'MO-QPSO' | 'NSGA-II' | 'GA' | 'PSO';
   problemScale: string;
   hypervolume: number;
-  convergenceRate: number;
-  runtimeSeconds: number;
+  convergenceRate: number | null;
+  runtimeSeconds: number | null;
   generations: number;
   paretoFrontSize: number;
   generationalProgress: number[];
   summary: string;
+  dataClassification?: 'SIMULATED' | 'OPERATIONAL' | 'UNKNOWN';
+  provenance?: Record<string, unknown>;
 }
 
 export type ReportCategory =
@@ -334,9 +396,11 @@ export interface DashboardSummary {
   activeVoyages: number;
   registeredCargo: number;
   predictedFuelConsumptionKg: number;
+  hasFuelPredictions: boolean;
   co2EmissionsKg: number;
   fuelExpenditure: number;
-  currency: string;
+  hasAccountingRecords: boolean;
+  currency: string | null;
   optimizationStatus: string;
   recentVoyages: Voyage[];
   vesselAvailability: Array<{ status: string; count: number }>;

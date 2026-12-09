@@ -15,6 +15,7 @@ import { OptimizationPage } from './modules/OptimizationPage';
 import { ParetoComparisonPage } from './modules/ParetoComparisonPage';
 import { ProfilePage } from './modules/ProfilePage';
 import { ReportsPage } from './modules/ReportsPage';
+import { ResearchOptimizationDemoPage } from './modules/ResearchOptimizationDemoPage';
 import { RoutePlanningPage } from './modules/RoutePlanningPage';
 import { SettingsPage } from './modules/SettingsPage';
 import { VesselsPage } from './modules/VesselsPage';
@@ -52,6 +53,8 @@ const ModuleRouter: React.FC<{ requireAuthentication: boolean }> = ({ requireAut
       return <AisPage />;
     case 'optimization':
       return <OptimizationPage />;
+    case 'research-demo':
+      return <ResearchOptimizationDemoPage />;
     case 'pareto':
       return <ParetoComparisonPage />;
     case 'benchmarking':

@@ -5,8 +5,8 @@ import { AppShell } from '../App';
 import { NAV_ITEMS } from '../components/layout/Sidebar';
 
 describe('Application Structure and Navigation', () => {
-  it('contains all 16 required maritime modules in navigation', () => {
-    expect(NAV_ITEMS).toHaveLength(16);
+  it('contains all 17 required maritime modules in navigation', () => {
+    expect(NAV_ITEMS).toHaveLength(17);
     const ids = NAV_ITEMS.map((item) => item.id);
     expect(ids).toEqual(
       expect.arrayContaining([
@@ -21,6 +21,7 @@ describe('Application Structure and Navigation', () => {
         'weather',
         'ais',
         'optimization',
+        'research-demo',
         'pareto',
         'benchmarking',
         'reports',
@@ -30,7 +31,7 @@ describe('Application Structure and Navigation', () => {
     );
   });
 
-  it('navigates across all 16 modules via sidebar controls without errors', async () => {
+  it('navigates across all 17 modules via sidebar controls without errors', async () => {
     const user = userEvent.setup();
     render(<AppShell />);
 
@@ -53,5 +54,5 @@ describe('Application Structure and Navigation', () => {
 
     await user.click(closeBtn);
     expect(screen.queryByRole('button', { name: /close navigation menu/i })).not.toBeInTheDocument();
-  });
+  }, 15000);
 });

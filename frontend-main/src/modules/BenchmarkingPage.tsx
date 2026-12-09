@@ -120,6 +120,11 @@ export const BenchmarkingPage: React.FC = () => {
 
   const columns: DataTableColumn<BenchmarkMetric>[] = [
     {
+      key: 'dataClassification',
+      label: 'Dataset',
+      render: (b) => b.dataClassification || 'UNKNOWN',
+    },
+    {
       key: 'algorithm',
       label: 'Algorithm',
       sortable: true,
@@ -146,16 +151,16 @@ export const BenchmarkingPage: React.FC = () => {
       label: 'Convergence',
       align: 'right',
       sortable: true,
-      sortValue: (b) => b.convergenceRate,
-      render: (b) => b.convergenceRate.toFixed(4),
+      sortValue: (b) => b.convergenceRate ?? -1,
+      render: (b) => b.convergenceRate === null ? 'Not recorded' : b.convergenceRate.toFixed(4),
     },
     {
       key: 'runtimeSeconds',
       label: 'Runtime (s)',
       align: 'right',
       sortable: true,
-      sortValue: (b) => b.runtimeSeconds,
-      render: (b) => b.runtimeSeconds.toFixed(2),
+      sortValue: (b) => b.runtimeSeconds ?? -1,
+      render: (b) => b.runtimeSeconds === null ? 'Not recorded' : b.runtimeSeconds.toFixed(2),
     },
     {
       key: 'generations',
@@ -192,6 +197,12 @@ export const BenchmarkingPage: React.FC = () => {
           </button>
         }
       />
+
+      {rawRows.some((row) => row.dataClassification === 'SIMULATED') && (
+        <div className="rounded-lg border border-amber-400/60 bg-amber-50 p-4 text-sm text-amber-950 dark:bg-amber-950/30 dark:text-amber-100">
+          Saved Phase 9 benchmark outputs are labeled SIMULATED. They use an illustrative fleet and do not validate operational cargo-vessel performance. Convergence histories were not saved.
+        </div>
+      )}
 
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-1 p-1 bg-[var(--bg-card)] border border-[var(--border-color)] rounded-md">

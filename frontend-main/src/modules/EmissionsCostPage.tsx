@@ -144,10 +144,10 @@ export const EmissionsCostPage: React.FC = () => {
         }
       />
 
-      {summaryState !== 'success' && (
+      {(summaryState !== 'success' || summaryRes?.data?.hasRecords === false) && (
         <StateView
           compact
-          state={summaryState}
+          state={summaryState === 'success' ? 'empty' : summaryState}
           emptyTitle="No accounting summary available"
           emptyDescription="Accounting summaries, fuel prices, emission factors, and expenditures will display once calculated by the backend."
           errorMessage={summaryRes?.error}
@@ -160,23 +160,23 @@ export const EmissionsCostPage: React.FC = () => {
         {[
           {
             label: 'Total Predicted Fuel',
-            value: summary ? `${summary.totalFuelKg.toLocaleString()} kg` : '—',
+            value: summary?.hasRecords ? `${summary.totalFuelKg.toLocaleString()} kg` : '—',
           },
           {
             label: 'Average Fuel Price',
-            value: summary
+            value: summary?.hasRecords && summary.currency
               ? `${summary.currency} ${summary.averageFuelPricePerTonne.toLocaleString()}/t`
               : '—',
           },
           {
             label: 'Total Fuel Expenditure',
-            value: summary
+            value: summary?.hasRecords && summary.currency
               ? `${summary.currency} ${summary.totalFuelExpenditure.toLocaleString()}`
               : '—',
           },
           {
             label: 'Total CO2 Emissions',
-            value: summary ? `${summary.totalCo2EmissionsKg.toLocaleString()} kg` : '—',
+            value: summary?.hasRecords ? `${summary.totalCo2EmissionsKg.toLocaleString()} kg` : '—',
           },
         ].map((card) => (
           <div key={card.label} className={`${UI_CARD} p-4`}>

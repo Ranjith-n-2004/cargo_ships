@@ -32,4 +32,17 @@ class OptimizationSolution(models.Model):
     constraint_notes = models.TextField(blank=True)
     is_selected = models.BooleanField(default=False)
 
+
+class SimulatedResearchRun(models.Model):
+    """Persisted Phase 9 demo output, intentionally separate from live runs."""
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    algorithm = models.CharField(max_length=32)
+    data_classification = models.CharField(max_length=16, default='SIMULATED', editable=False)
+    status = models.CharField(max_length=16, default='Completed')
+    input_configuration = models.JSONField(default=dict)
+    objective_names = models.JSONField(default=list)
+    pareto_solutions = models.JSONField(default=list)
+    provenance = models.JSONField(default=dict)
+    created_at = models.DateTimeField(auto_now_add=True)
+
 # Create your models here.

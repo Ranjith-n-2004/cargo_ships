@@ -182,17 +182,17 @@ export const DashboardPage: React.FC = () => {
           },
           {
             label: 'Predicted Fuel Consumption',
-            value: formatMetric(summary?.predictedFuelConsumptionKg, 'kg'),
-            detail: summary ? 'XGBoost / MLP aggregated' : 'Awaiting prediction service',
+            value: summary?.hasFuelPredictions ? formatMetric(summary.predictedFuelConsumptionKg, 'kg') : '—',
+            detail: summary?.hasFuelPredictions ? 'Recorded predictions' : 'No prediction records',
           },
           {
             label: 'CO2 Emissions',
-            value: formatMetric(summary?.co2EmissionsKg, 'kg'),
-            detail: summary ? 'Fuel-specific emission accounting' : 'Awaiting accounting service',
+            value: summary?.hasAccountingRecords ? formatMetric(summary.co2EmissionsKg, 'kg') : '—',
+            detail: summary?.hasAccountingRecords ? 'Recorded fuel accounting' : 'No accounting records',
           },
           {
             label: 'Fuel Expenditure',
-            value: summary
+            value: summary?.hasAccountingRecords && summary.currency
               ? `${summary.currency} ${summary.fuelExpenditure.toLocaleString()}`
               : '—',
             detail: summary ? 'Backend fuel cost calculation' : 'Awaiting accounting service',

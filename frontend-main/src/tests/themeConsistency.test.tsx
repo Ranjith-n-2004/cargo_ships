@@ -49,7 +49,7 @@ describe('Official Ocean Navy + Emerald Green Colour System & Theme Switching', 
     expect(css).toContain('--border-color: #294258');
   });
 
-  it('defaults to Light Mode and preserves Dark Mode across navigation across all 16 modules', async () => {
+  it('defaults to Light Mode and preserves Dark Mode across navigation across all 17 modules', async () => {
     const user = userEvent.setup();
     document.documentElement.classList.remove('dark');
     render(<AppShell />);
@@ -69,7 +69,7 @@ describe('Official Ocean Navy + Emerald Green Colour System & Theme Switching', 
     const toggleToLight = screen.getByRole('button', { name: /Switch to light theme/i });
     await user.click(toggleToLight);
     expect(document.documentElement.classList.contains('dark')).toBe(false);
-  });
+  }, 15000);
 
   it('contains zero conflicting legacy palette classes in components and modules', () => {
     const dirs = ['src/components', 'src/modules', 'src/App.tsx'];

@@ -1,10 +1,24 @@
 from django.urls import path
-from django.utils import timezone
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
-from .models import OptimizationRun, OptimizationSolution
-from voyages.models import Voyage
+from .models import OptimizationRun, OptimizationSolution, SimulatedResearchRun
+from .research_service import ResearchOptimizationError, run_research_optimization
+
+
+def serialize_research_run(run):
+    return {
+        'id': str(run.id),
+        'algorithm': run.algorithm,
+        'status': run.status,
+        'dataClassification': run.data_classification,
+        'operationalUse': False,
+        'createdAt': run.created_at.isoformat(),
+        'inputConfiguration': run.input_configuration,
+        'objectives': run.objective_names,
+        'solutions': run.pareto_solutions,
+        'provenance': run.provenance,
+    }
 
 class RunView(APIView):
     permission_classes=(IsAuthenticated,)
@@ -20,21 +34,47 @@ class RunView(APIView):
                 'currency':run.currency,'assignedVesselName':run.assigned_vessel_name,'summaryMessage':run.summary_message})
         return Response(records)
     def post(self,request):
-        voyage_id=request.data.get('voyageId')
-        try: voyage=Voyage.objects.get(id=voyage_id)
-        except Voyage.DoesNotExist: return Response({'detail':'Voyage not found.'},status=404)
-        selected_ids=request.data.get('selectedVesselIds',[])
-        from vessels.models import Vessel
-        if selected_ids:
-            valid_count=Vessel.objects.filter(id__in=selected_ids).count()
-            if valid_count != len(set(selected_ids)):
-                return Response({'detail':'One or more selected vessels do not exist.'},status=400)
-        run=OptimizationRun.objects.create(voyage=voyage,algorithm=request.data.get('algorithm','MO-QPSO'),status='Failed',
-            progress_percent=0,input_configuration=request.data.get('config',{}),summary_message='No feasible real-world optimization inputs are available. This run was not simulated.')
-        run.completed_at=timezone.now();run.save()
-        return Response({'id':str(run.id),'voyageId':str(voyage.id),'algorithm':run.algorithm,'status':run.status,
-            'progressPercent':0,'createdAt':run.created_at.isoformat(),'completedAt':run.completed_at.isoformat(),'bestFuelKg':None,
-            'bestCo2Kg':None,'bestCost':None,'bestDurationHours':None,'currency':run.currency,'assignedVesselName':None,'summaryMessage':run.summary_message},status=201)
+        return Response({
+            'code': 'LIVE_OPTIMIZATION_BLOCKED',
+            'detail': 'Live optimization is unavailable until operational fuel, emissions, cost, route and feasibility inputs are verified. Use the separate research demo for explicitly simulated Phase 9 data.',
+            'availableModels': [],
+        }, status=503)
+
+
+class ResearchRunView(APIView):
+    permission_classes = (IsAuthenticated,)
+
+    def get(self, request):
+        runs = SimulatedResearchRun.objects.order_by('-created_at')[:100]
+        return Response([serialize_research_run(run) for run in runs])
+
+    def post(self, request):
+        algorithm = request.data.get('algorithm')
+        try:
+            result = run_research_optimization(
+                algorithm=algorithm,
+                population_size=request.data.get('populationSize', 12),
+                max_iterations=request.data.get('maxIterations', 10),
+                random_seed=request.data.get('randomSeed', 20261208),
+            )
+        except ResearchOptimizationError as exc:
+            return Response({'code': 'RESEARCH_DEMO_INVALID', 'detail': str(exc)}, status=400)
+
+        config = {
+            'mode': 'SIMULATED',
+            'populationSize': result['provenance']['populationSize'],
+            'maxIterations': result['provenance']['maxIterations'],
+            'randomSeed': result['provenance']['randomSeed'],
+            'objectives': result['objectives'],
+        }
+        run = SimulatedResearchRun.objects.create(
+            algorithm=algorithm,
+            input_configuration=config,
+            objective_names=result['objectives'],
+            pareto_solutions=result['solutions'],
+            provenance=result['provenance'],
+        )
+        return Response(serialize_research_run(run), status=201)
 class ParetoView(APIView):
     permission_classes=(IsAuthenticated,)
     def get(self,request):
@@ -57,4 +97,4 @@ class ParetoView(APIView):
             'vesselName':solution.vessel.name,'fuelConsumptionKg':float(solution.fuel_consumption_kg),'co2EmissionsKg':float(solution.co2_emissions_kg),
             'voyageCost':float(solution.voyage_cost),'currency':solution.currency,'durationHours':float(solution.duration_hours),
             'feasible':solution.feasible,'constraintNotes':solution.constraint_notes,'isSelected':solution.is_selected})
-urlpatterns=[path('runs/',RunView.as_view()),path('pareto/',ParetoView.as_view()),path('pareto/<uuid:solution_id>/select/',ParetoView.as_view())]
+urlpatterns=[path('runs/',RunView.as_view()),path('research-runs/',ResearchRunView.as_view()),path('pareto/',ParetoView.as_view()),path('pareto/<uuid:solution_id>/select/',ParetoView.as_view())]

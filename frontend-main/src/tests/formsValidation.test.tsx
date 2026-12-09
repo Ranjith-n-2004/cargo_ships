@@ -1,7 +1,8 @@
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { AppShell } from '../App';
+import { apiClient } from '../services/apiClient';
 
 describe('Forms, Validation, and Modal Dialog Behavior', () => {
   it('validates Login form fields and toggles password visibility', async () => {
@@ -66,20 +67,27 @@ describe('Forms, Validation, and Modal Dialog Behavior', () => {
     expect(screen.getByText(/Origin port or terminal is required/i)).toBeInTheDocument();
   });
 
-  it('validates Route Planning and Fuel Prediction required fields', async () => {
+  it('keeps live route and fuel execution disabled until operational readiness is verified', async () => {
     const user = userEvent.setup();
+    apiClient.setBaseUrl('http://localhost:8000/api');
+    vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
+      const url = String(input);
+      const body = url.includes('/routes/research-summary/')
+        ? { dataClassification: 'RESEARCH', operationallyValidated: false, routeId: 'ROUTE_00057', origin: 'Port Everglades', destination: 'Nassau', aisEvidenceClass: 'REPEATED', aisTransitionCount: 4, uniqueVessels: 2, graphPathStatus: 'MULTI_NODE_PATH', graphPathNodeCount: 6, selectedGraphPathDistanceNm: 177.1, originPortAccessStatus: 'LAND_INTERSECTION', destinationPortAccessStatus: 'LAND_INTERSECTION', navigablePortToPortDistanceNm: null, selectionStatus: 'PROVISIONAL', optimizationEligibility: 'NOT_YET_APPROVED', limitation: 'Port access unresolved.', evaluatedAt: '2026-12-07' }
+        : url.includes('/predictions/fuel/readiness/')
+          ? { status: 'blocked', predictionAvailable: false, summary: 'Blocked', features: [], models: { XGBoost: { artifact: 'verified', operationallyAvailable: false }, MLP: { artifact: 'unavailable', operationallyAvailable: false } }, blockers: ['Provider data unavailable.'] }
+          : [];
+      return new Response(JSON.stringify(body), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    });
     render(<AppShell initialModule="routes" />);
 
-    await user.click(screen.getByRole('button', { name: /Request Route Plan/i }));
-    expect(screen.getByText(/Origin port is required/i)).toBeInTheDocument();
-    expect(screen.getByText(/Destination port is required/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Operational route planning unavailable/i })).toBeDisabled();
+    expect(screen.getByRole('heading', { name: /Saved AIS route evaluation/i })).toBeInTheDocument();
 
     const fuelNav = screen.getByRole('button', { name: /Fuel Prediction/i });
     await user.click(fuelNav);
-
-    await user.click(screen.getByRole('button', { name: /Request Fuel Prediction/i }));
-    expect(screen.getByText(/Select a registered vessel/i)).toBeInTheDocument();
-    expect(screen.getByText(/Speed must be greater than 0/i)).toBeInTheDocument();
+    expect(await screen.findByRole('button', { name: /Prediction unavailable until readiness checks pass/i })).toBeDisabled();
+    expect(screen.queryByLabelText(/Vessel Speed/i)).not.toBeInTheDocument();
   });
 
   it('validates Settings URL format and updates theme class', async () => {

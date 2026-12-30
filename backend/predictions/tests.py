@@ -17,6 +17,19 @@ from datetime import datetime, timedelta, timezone
 
 
 class FuelModelArtifactTests(SimpleTestCase):
+    def test_research_evaluation_reproduces_phase_seven_report(self):
+        from .evaluation import FuelEvaluationView
+        request = APIRequestFactory().get("/api/predictions/fuel/evaluation/")
+        force_authenticate(request, user=SimpleNamespace(is_authenticated=True))
+        response = FuelEvaluationView.as_view()(request)
+        self.assertEqual(response.status_code, 200)
+        pooled = response.data["metrics"][0]
+        self.assertEqual(pooled["count"], 26087)
+        self.assertAlmostEqual(pooled["rmse"], 0.05600668, places=6)
+        self.assertAlmostEqual(pooled["mae"], 0.02954281, places=6)
+        self.assertAlmostEqual(pooled["r2"], 0.99002785, places=6)
+        self.assertEqual(len(response.data["examples"]), 3)
+
     def setUp(self):
         load_model.cache_clear()
         load_mlp_preprocessing.cache_clear()
@@ -116,3 +129,24 @@ class OperationalFuelHelperTests(SimpleTestCase):
         self.assertEqual(len(readiness["features"]), 28)
         self.assertFalse(readiness["predictionAvailable"])
         self.assertEqual(readiness["status"], "blocked")
+
+class ManualFuelTests(SimpleTestCase):
+    def test_phase_7b(self):
+        from .manual import ManualFuelView
+        def run(**overrides):
+            data = dict(shaftPowerW=15000000, depthM=100, bearingDeg=90, speedMps=12,
+                        hours=10, price=80, factor=3)
+            data.update(overrides)
+            request = APIRequestFactory().post('/api/predictions/fuel/manual/', data, format='json')
+            force_authenticate(request, user=SimpleNamespace(is_authenticated=True))
+            return ManualFuelView.as_view()(request)
+
+        result = run().data
+        self.assertAlmostEqual(result['rate'], 0.977472, places=6)
+        self.assertAlmostEqual(result['fuel'], 35189.00299, places=2)
+        self.assertEqual(result['cost'], result['fuel'] * 80)
+        self.assertEqual(result['co2'], result['fuel'] * 3)
+        self.assertFalse(result['operationalUse'])
+        for invalid in [dict(hours=0), dict(shaftPowerW=0), dict(speedMps=-1),
+                        dict(bearingDeg=361), dict(price='nan'), dict(factor=0)]:
+            self.assertEqual(run(**invalid).status_code, 400)

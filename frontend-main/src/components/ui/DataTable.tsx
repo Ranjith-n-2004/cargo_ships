@@ -27,7 +27,6 @@ interface DataTableProps<T> {
   onEmptyAction?: () => void;
   errorMessage?: string | null;
   onRetry?: () => void;
-  onConfigureBackend?: () => void;
   onRowClick?: (row: T) => void;
 }
 
@@ -46,7 +45,6 @@ export function DataTable<T>({
   onEmptyAction,
   errorMessage,
   onRetry,
-  onConfigureBackend,
   onRowClick,
 }: DataTableProps<T>) {
   const [searchQuery, setSearchQuery] = useState('');
@@ -127,7 +125,7 @@ export function DataTable<T>({
           onEmptyAction={onEmptyAction}
           errorMessage={errorMessage}
           onRetry={onRetry}
-          onConfigureBackend={onConfigureBackend}
+
         />
       ) : sortedRows.length === 0 ? (
         <StateView

@@ -1,6 +1,6 @@
 import React from 'react';
 import { AlertCircle, CloudOff, Inbox, Loader2, RefreshCw } from 'lucide-react';
-import { UI_BUTTON_OUTLINE, UI_BUTTON_PRIMARY, UI_BUTTON_SECONDARY } from '../../theme/tokens';
+import { UI_BUTTON_OUTLINE, UI_BUTTON_PRIMARY } from '../../theme/tokens';
 import { DataState } from '../../types/fleet';
 
 interface StateViewProps {
@@ -13,7 +13,6 @@ interface StateViewProps {
   offlineTitle?: string;
   offlineDescription?: string;
   onRetry?: () => void;
-  onConfigureBackend?: () => void;
   compact?: boolean;
   children?: React.ReactNode;
 }
@@ -21,14 +20,13 @@ interface StateViewProps {
 export const StateView: React.FC<StateViewProps> = ({
   state,
   emptyTitle = 'No records available',
-  emptyDescription = 'No records have been returned from the backend service yet.',
+  emptyDescription = 'There are no records to display yet.',
   emptyActionLabel,
   onEmptyAction,
   errorMessage,
-  offlineTitle = 'Backend service unavailable',
-  offlineDescription = 'No Django REST API connection is active. Configure the backend endpoint in Settings or retry when the server is running.',
+  offlineTitle = 'Connection unavailable',
+  offlineDescription = 'Check your connection and try again.',
   onRetry,
-  onConfigureBackend,
   compact = false,
   children,
 }) => {
@@ -46,8 +44,7 @@ export const StateView: React.FC<StateViewProps> = ({
         className={`flex flex-col items-center justify-center text-center ${paddingClass} bg-[var(--bg-card)] border border-[var(--border-color)] rounded-lg`}
       >
         <Loader2 className="w-6 h-6 text-[#176B87] animate-spin mb-3" aria-hidden="true" />
-        <p className="text-[15px] font-semibold text-[var(--text-primary)]">Loading data from backend</p>
-        <p className="text-[13px] text-[var(--text-secondary)] mt-1">Waiting for server response</p>
+        <p className="text-[15px] font-semibold text-[var(--text-primary)]">Loading records...</p>
       </div>
     );
   }
@@ -73,11 +70,6 @@ export const StateView: React.FC<StateViewProps> = ({
               Retry Connection
             </button>
           )}
-          {onConfigureBackend && (
-            <button type="button" onClick={onConfigureBackend} className={UI_BUTTON_SECONDARY}>
-              Configure API
-            </button>
-          )}
           {emptyActionLabel && onEmptyAction && (
             <button type="button" onClick={onEmptyAction} className={UI_BUTTON_PRIMARY}>
               {emptyActionLabel}
@@ -99,7 +91,7 @@ export const StateView: React.FC<StateViewProps> = ({
         </div>
         <h3 className="text-lg font-semibold text-[var(--text-primary)]">Unable to load records</h3>
         <p className="text-sm text-[var(--text-secondary)] mt-1.5 max-w-md leading-relaxed">
-          {errorMessage || 'An unexpected error occurred while requesting data from the backend service.'}
+          {errorMessage || 'We could not load your records. Please try again.'}
         </p>
         {onRetry && (
           <button type="button" onClick={onRetry} className={`mt-4 ${UI_BUTTON_OUTLINE}`}>

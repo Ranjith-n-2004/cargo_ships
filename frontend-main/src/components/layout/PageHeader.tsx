@@ -8,7 +8,7 @@ interface PageHeaderProps {
 
 export const PageHeader: React.FC<PageHeaderProps> = ({ title, description, actions }) => {
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-[var(--border-color)]">
+    <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4 pb-5 border-b border-[var(--border-color)]">
       <div className="min-w-0">
         <h1 className="text-[28px] sm:text-[30px] font-bold text-[var(--text-primary)] leading-tight tracking-tight">
           {title}
@@ -17,7 +17,7 @@ export const PageHeader: React.FC<PageHeaderProps> = ({ title, description, acti
           {description}
         </p>
       </div>
-      {actions && <div className="flex flex-wrap items-center gap-2.5 shrink-0">{actions}</div>}
+      {actions && <div className="flex flex-wrap items-center gap-2.5">{actions}</div>}
     </div>
   );
 };

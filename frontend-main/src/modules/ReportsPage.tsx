@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { ScenarioReport } from './ScenarioReport';
 import { Download, FileJson, RefreshCw } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
 import { StateView } from '../components/ui/StateView';
@@ -83,10 +84,13 @@ export const ReportsPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <PageHeader
-        title="Operational Reports & Exports"
-        description="Filter and export backend-generated reports across voyages, fuel consumption, CO2 emissions, fuel expenditure, fleet optimization, and benchmarks."
-        actions={
-          <>
+        title="Reports & Exports"
+        description="Download a PDF of the current estimate before refreshing or signing out."
+      />
+      <ScenarioReport />
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-xl font-semibold">Operational reports</h2>
+        {hasExportableData && <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={handleExportCsv}
@@ -105,10 +109,8 @@ export const ReportsPage: React.FC = () => {
               <FileJson className="w-4 h-4" aria-hidden="true" />
               Export JSON
             </button>
-          </>
-        }
-      />
-
+        </div>}
+      </div>
       <div className={`${UI_CARD} p-4 flex flex-col lg:flex-row lg:items-end justify-between gap-4`}>
         <div className="flex flex-wrap gap-1.5">
           {CATEGORIES.map((cat) => (
@@ -169,10 +171,10 @@ export const ReportsPage: React.FC = () => {
         <StateView
           state={dataState === 'success' ? 'empty' : dataState}
           emptyTitle="No reports generated yet"
-          emptyDescription="Reports are compiled by the backend reporting service. Export controls remain disabled until actual report data is available."
+          emptyDescription="Choose a different category or date range to find saved reports."
           errorMessage={result?.error}
           onRetry={() => void loadReports()}
-          onConfigureBackend={() => navigate('settings')}
+
         />
       ) : (
         <div className={`${UI_CARD} overflow-hidden`}>

@@ -1,6 +1,7 @@
 from decimal import Decimal
 from django.db import transaction
 from rest_framework import serializers
+from rest_framework.validators import UniqueValidator
 from vessels.models import Vessel
 from cargo.models import Cargo
 from .models import Voyage, VoyageSegment
@@ -18,7 +19,9 @@ class VoyageSegmentSerializer(serializers.ModelSerializer):
         fields = ('segmentOrder', 'originWaypoint', 'destinationWaypoint', 'distanceNm', 'plannedSpeedKnots')
 
 class VoyageSerializer(serializers.ModelSerializer):
-    voyageId = serializers.CharField(source='voyage_id')
+    voyageId = serializers.CharField(source='voyage_id', max_length=64, validators=[
+        UniqueValidator(queryset=Voyage.objects.all(), message='This voyage ID is already registered.')
+    ])
     vesselId = serializers.UUIDField(source='vessel_id', allow_null=True, required=False)
     vesselName = serializers.CharField(source='vessel.name', read_only=True)
     cargoIds = serializers.PrimaryKeyRelatedField(

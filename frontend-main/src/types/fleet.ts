@@ -146,6 +146,10 @@ export interface RoutePlanOption {
 }
 
 export interface ResearchRouteSummary {
+  paths?: { number: number; points: [number, number][]; distanceNm: number; landSamples: number }[];
+  selectedPath?: number;
+  originPoint?: [number, number];
+  destinationPoint?: [number, number];
   dataClassification: 'RESEARCH';
   operationallyValidated: false;
   routeId: string;
@@ -426,3 +430,39 @@ export interface ToastMessage {
   title: string;
   message?: string;
 }
+
+export interface ScenarioTotals {
+  fuel: number;
+  cost: number;
+  co2: number;
+  hours: number;
+}
+
+export interface ScenarioRates {
+  price: number;
+  factor: number;
+  fuelType: string;
+}
+
+export type VoyageEstimateSnapshot = ScenarioTotals & ScenarioRates & {
+  vessel: string;
+  voyage: string;
+  segments: (ScenarioTotals & { segmentOrder: number; rate: number; speedMps: number;
+    weather: null | { mode: string; port: string; time: string; count: number; waveHeight: number; temperature: number | null } })[];
+};
+
+export interface Scenario {
+  inputs?: { voyageIds: string[]; fuels: Record<string, { price: string; factor: string }> };
+  seed: number;
+  searches: Record<string, { evaluations: number; uniqueFeasible: number; archiveSize: number }>;
+  plans: {
+    foundBy: string[];
+    assignments: (ScenarioTotals & ScenarioRates & { voyage: string; vessel: string; name: string })[];
+    fuel: number; co2: number; cost: number; hours: number; pareto: boolean;
+  }[];
+  rejected: { voyage: string; vessel: string; reason: string }[];
+  scheduleConflicts: number;
+}
+
+export type FleetPlan = Scenario['plans'][number];
+export type FleetPriority = 'balanced' | 'fuel' | 'co2' | 'cost' | 'hours';

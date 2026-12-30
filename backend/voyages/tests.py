@@ -48,6 +48,63 @@ class VoyageFeasibilityAPITests(TestCase):
             }],
         }
 
+    def test_voyage_research_prediction(self):
+        payload = self.voyage_payload(self.create_cargo('CARGO-ML'))
+        payload['segments'].append(dict(payload['segments'][0], segmentOrder=2,
+                                        distanceNm=140, plannedSpeedKnots=14))
+        voyage = self.client.post('/api/voyages/', payload, format='json').json()
+        url = '/api/predictions/fuel/voyage/'
+        data = dict(voyageId=voyage['id'], price=80, factor=3, segments=[
+            dict(segmentOrder=i, shaftPowerW=15000000, depthM=100, bearingDeg=90)
+            for i in (2, 1)
+        ])
+        response = self.client.post(url, data, format='json')
+        self.assertEqual(response.status_code, 200)
+        result = response.json()
+        self.assertFalse(result['operationalUse'])
+        self.assertEqual(result['hours'], 20)
+        self.assertEqual(result['fuelType'], 'VLSFO')
+        self.assertAlmostEqual(result['fuel'] * result['price'], result['cost'])
+        self.assertAlmostEqual(result['fuel'] * result['factor'], result['co2'])
+        self.assertAlmostEqual(result['segments'][1]['speedMps'], 14 * 1852 / 3600)
+        self.assertAlmostEqual(result['segments'][1]['fuel'], 30623.48, places=2)
+        self.assertEqual(result['fuel'], sum(row['fuel'] for row in result['segments']))
+        data['segments'].pop()
+        self.assertEqual(self.client.post(url, data, format='json').status_code, 400)
+
+    def test_exact_fleet_search(self):
+        url = '/api/optimization/fleet-scenario/'
+        payload = self.voyage_payload(self.create_cargo('C1'))
+        vid = self.client.post('/api/voyages/', payload, format='json').json()['id']
+        data = dict(voyageIds=[vid], fuels={'VLSFO': dict(price=80, factor=3)})
+        def compare():
+            response = self.client.post(url, data, format='json')
+            self.assertEqual(response.status_code, 200, response.content)
+            return response.json()
+        self.assertEqual(compare()['plans'][0]['fuel'], 5400)
+        other = Vessel.objects.get(pk=self.vessel.pk)
+        other.pk = None
+        other.vessel_id = 'SHIP2'
+        other.base_fuel_rate_kg_per_hour = 400
+        other.save()
+        plans = compare()['plans']
+        self.assertEqual([p['pareto'] for p in plans], [True, False])
+        self.assertEqual(plans[0]['cost'], 4400 * 80)
+        row = plans[0]['assignments'][0]
+        self.assertEqual(row['fuelType'], 'VLSFO')
+        self.assertEqual(row['fuel'] * row['price'], row['cost'])
+        self.assertEqual(row['fuel'] * row['factor'], row['co2'])
+        payload.update(voyageId='V2', vesselId=None, cargoIds=[str(self.create_cargo('C2').pk)])
+        data['voyageIds'].append(self.client.post('/api/voyages/', payload, format='json').json()['id'])
+        result = compare()
+        self.assertEqual(len(result['plans']), 2)
+        self.assertEqual(result['scheduleConflicts'], 2)
+        other.cargo_capacity = 10
+        other.save()
+        result = compare()
+        self.assertEqual(len(result['rejected']), 2)
+        self.assertFalse(result['plans'])
+
     def test_create_returns_camel_case_contract_and_assigns_feasible_cargo(self):
         cargo = self.create_cargo('CARGO-TEST-1')
         response = self.client.post('/api/voyages/', self.voyage_payload(cargo), format='json')

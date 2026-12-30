@@ -4,6 +4,8 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from .models import FuelPrediction
 from .views import FuelPredictionReadinessView
+from .manual import ManualFuelView, VoyageFuelView
+from .evaluation import FuelEvaluationView
 
 class FuelPredictionView(APIView):
     permission_classes=(IsAuthenticated,)
@@ -32,4 +34,10 @@ class FuelPredictionView(APIView):
                 'MLP': 'No deployment-compatible trained MLP model is available.'
             },
         }, status=503)
-urlpatterns=[path('fuel/readiness/',FuelPredictionReadinessView.as_view()), path('fuel/',FuelPredictionView.as_view())]
+urlpatterns = [
+    path('fuel/voyage/', VoyageFuelView.as_view()),
+    path('fuel/manual/', ManualFuelView.as_view()),
+    path('fuel/readiness/', FuelPredictionReadinessView.as_view()),
+    path('fuel/evaluation/', FuelEvaluationView.as_view()),
+    path('fuel/', FuelPredictionView.as_view()),
+]

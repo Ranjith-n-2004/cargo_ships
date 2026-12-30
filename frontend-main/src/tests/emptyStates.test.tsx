@@ -53,13 +53,13 @@ describe('Empty-State Verification Across Modules', () => {
     { module: 'cargo', expectedText: /No cargo records available/i },
     { module: 'voyages', expectedText: /No voyages created yet/i },
     { module: 'routes', expectedText: /No route alternatives loaded/i },
-    { module: 'fuel-prediction', expectedText: /No fuel predictions available/i },
-    { module: 'emissions-cost', expectedText: /No voyage accounting records available/i },
+    { module: 'fuel-prediction', expectedText: /Manual fuel prediction/i },
+    { module: 'emissions-cost', expectedText: /Run a fleet comparison or voyage prediction/i },
     { module: 'weather', expectedText: /No weather records available/i },
     { module: 'ais', expectedText: /No AIS position records available/i },
-    { module: 'optimization', expectedText: /No optimization results available/i },
+    { module: 'optimization', expectedText: /Saved fleet comparison/i },
     { module: 'research-demo', expectedText: /No simulated research run available/i },
-    { module: 'pareto', expectedText: /No Pareto solutions available/i },
+    { module: 'pareto', expectedText: /Run a saved fleet comparison/i },
     { module: 'benchmarking', expectedText: /No benchmark results available/i },
     { module: 'reports', expectedText: /No reports generated yet/i },
   ];
@@ -79,20 +79,21 @@ describe('Empty-State Verification Across Modules', () => {
   it('keeps dashboard metrics strictly empty when no backend is configured', async () => {
     render(<AppShell initialModule="dashboard" />);
     await waitFor(() => {
-      expect(screen.getAllByText(/Backend service unavailable/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/Connection unavailable/i).length).toBeGreaterThan(0);
     });
-    expect(screen.getAllByText('—').length).toBeGreaterThanOrEqual(6);
+    expect(screen.queryByText(/Configure API|Django|backend/i)).not.toBeInTheDocument();
+    expect(screen.getByLabelText('Key fleet metrics')).toBeEmptyDOMElement();
   });
 
-  it('keeps Report export buttons disabled when no report data exists', async () => {
+  it('hides Report export buttons when no report data exists', async () => {
     mockEmptyJsonBackend();
     render(<AppShell initialModule="reports" />);
 
     await waitFor(() => {
       expect(screen.getByText(/No reports generated yet/i)).toBeInTheDocument();
     });
-    expect(screen.getByRole('button', { name: /Export CSV/i })).toBeDisabled();
-    expect(screen.getByRole('button', { name: /Export JSON/i })).toBeDisabled();
+    expect(screen.queryByRole('button', { name: /Export CSV/i })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Export JSON/i })).not.toBeInTheDocument();
   });
 
   it('navigates from Dashboard Add Vessel button to Vessels create modal', async () => {

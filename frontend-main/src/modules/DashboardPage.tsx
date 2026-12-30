@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { ScenarioDashboard } from './ScenarioDashboard';
 import { Navigation, Package, RefreshCw, Ship } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
 import { BackendChart } from '../components/ui/BackendChart';
@@ -115,8 +116,8 @@ export const DashboardPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <PageHeader
-        title="Fleet Operations Dashboard"
-        description="Operational summary across registered cargo vessels, active voyages, fuel predictions, emissions accounting, and fleet optimization."
+        title="Fleet dashboard"
+        description="Review your latest estimates and check registered vessels, cargo and voyages."
         actions={
           <>
             <button type="button" onClick={() => void loadDashboard()} className={UI_BUTTON_OUTLINE}>
@@ -142,7 +143,7 @@ export const DashboardPage: React.FC = () => {
             <button
               type="button"
               onClick={() => navigate('voyages', { openCreateModal: true })}
-              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold rounded-md bg-[#18A999] hover:bg-[#138a7d] text-white transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold rounded-md bg-[#086E69] hover:bg-[#075954] text-white transition-colors whitespace-nowrap shrink-0"
             >
               <Navigation className="w-4 h-4" aria-hidden="true" />
               Create Voyage
@@ -155,30 +156,33 @@ export const DashboardPage: React.FC = () => {
         <StateView
           compact
           state={dataState}
-          emptyTitle="No fleet telemetry or operational records yet"
-          emptyDescription="Register vessels, cargo manifests, and voyages once your Django backend is connected."
+          emptyTitle="Start building your fleet"
+          emptyDescription="Start by adding a vessel, then register cargo and create a voyage."
           errorMessage={result?.error}
           onRetry={() => void loadDashboard()}
-          onConfigureBackend={() => navigate('settings')}
+
         />
       )}
 
+      <ScenarioDashboard />
+
+      <h2 className="text-xl font-semibold">Fleet overview</h2>
       <section aria-label="Key fleet metrics" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {[
           {
             label: 'Total Vessels',
             value: formatMetric(summary?.totalVessels),
-            detail: summary ? 'Registered in fleet registry' : 'Awaiting backend records',
+            detail: summary ? 'All registered vessels' : 'No records yet',
           },
           {
             label: 'Active Voyages',
             value: formatMetric(summary?.activeVoyages),
-            detail: summary ? 'Currently underway or scheduled' : 'Awaiting backend records',
+            detail: summary ? 'Currently underway or scheduled' : 'No records yet',
           },
           {
             label: 'Registered Cargo',
             value: formatMetric(summary?.registeredCargo),
-            detail: summary ? 'Active manifests tracked' : 'Awaiting backend records',
+            detail: summary ? 'Cargo manifests' : 'No records yet',
           },
           {
             label: 'Predicted Fuel Consumption',
@@ -195,25 +199,20 @@ export const DashboardPage: React.FC = () => {
             value: summary?.hasAccountingRecords && summary.currency
               ? `${summary.currency} ${summary.fuelExpenditure.toLocaleString()}`
               : '—',
-            detail: summary ? 'Backend fuel cost calculation' : 'Awaiting accounting service',
+            detail: summary ? 'Recorded fuel costs' : 'Awaiting accounting service',
           },
           {
-            label: 'Fleet Optimization Status',
-            value: summary?.optimizationStatus || '—',
-            detail: summary ? 'QIEA / MO-QPSO status' : 'No optimization runs executed',
-          },
-          {
-            label: 'Vessel Availability',
+            label: 'Active Vessels',
             value:
               summary && summary.vesselAvailability.length > 0
-                ? `${summary.vesselAvailability.reduce((acc, s) => acc + s.count, 0).toLocaleString()} units`
+                ? `${summary.vesselAvailability.filter(v => v.status === 'Active').reduce((acc, s) => acc + s.count, 0).toLocaleString()} units`
                 : '—',
             detail:
               summary && summary.vesselAvailability.length > 0
                 ? summary.vesselAvailability.map((v) => `${v.status}: ${v.count}`).join(' · ')
                 : 'No availability status loaded',
           },
-        ].map((metric) => (
+        ].filter(metric => metric.value !== '\u2014').map((metric) => (
           <div
             key={metric.label}
             className={`${UI_CARD} p-4 flex flex-col justify-between gap-2`}
@@ -229,22 +228,22 @@ export const DashboardPage: React.FC = () => {
         ))}
       </section>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      {summary && (summary.fuelAnalytics.length > 0 || summary.emissionAnalytics.length > 0) && <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <BackendChart
           title="Fuel Consumption Analytics"
-          subtitle="Backend-computed fuel estimates (kg)"
+          subtitle="Recorded predictions by UTC date (kg), latest 30 reporting days"
           state={dataState}
           hasData={Boolean(summary && summary.fuelAnalytics.length > 0)}
           config={fuelChartConfig}
           emptyTitle="No fuel consumption analytics available"
-          emptyDescription="Fuel consumption charts will populate from backend prediction records."
+          emptyDescription="Fuel trends will appear here as predictions are recorded."
           errorMessage={result?.error}
           onRetry={() => void loadDashboard()}
         />
 
         <BackendChart
           title="Emission Analytics"
-          subtitle="Backend-computed CO2 emissions (kg)"
+          subtitle="Recorded emissions by UTC date (kg), latest 30 reporting days"
           state={dataState}
           hasData={Boolean(summary && summary.emissionAnalytics.length > 0)}
           config={emissionChartConfig}
@@ -253,10 +252,10 @@ export const DashboardPage: React.FC = () => {
           errorMessage={result?.error}
           onRetry={() => void loadDashboard()}
         />
-      </div>
+      </div>}
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <BackendChart
+        {summary && summary.voyagePerformance.length > 0 ? <BackendChart
           title="Voyage Performance"
           subtitle="Planned vs. actual voyage duration (hours)"
           state={dataState}
@@ -266,7 +265,17 @@ export const DashboardPage: React.FC = () => {
           emptyDescription="Voyage performance comparison will display once voyages are completed."
           errorMessage={result?.error}
           onRetry={() => void loadDashboard()}
-        />
+        /> : <section className={UI_CARD + ' p-5 space-y-4'}>
+          <h3 className="text-lg font-semibold">Fleet status</h3>
+          {summary?.totalVessels ? summary.vesselAvailability.map(item => (
+            <div key={item.status} className="text-sm">
+              <div className="flex justify-between"><span>{item.status}</span><span>{item.count} / {summary.totalVessels}</span></div>
+              <div className="mt-1 h-2 rounded-full bg-[var(--border-color)]">
+                <div className="h-full rounded-full bg-teal-500" style={{ width: (100 * item.count / summary.totalVessels) + '%' }} />
+              </div>
+            </div>
+          )) : <p className="text-sm">No vessel status data available.</p>}
+        </section>}
 
         <section className={`${UI_CARD} p-5 flex flex-col gap-4`}>
           <div className="flex items-center justify-between gap-2">
@@ -275,7 +284,7 @@ export const DashboardPage: React.FC = () => {
                 Recent Voyages
               </h3>
               <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
-                Latest scheduled and active voyages
+                Five most recently created voyages
               </p>
             </div>
             <button
@@ -294,6 +303,7 @@ export const DashboardPage: React.FC = () => {
                   <tr className="border-b border-[var(--border-color)] text-[12px] sm:text-[13px] text-[var(--text-secondary)]">
                     <th className="py-2 pr-3 font-semibold">Voyage ID</th>
                     <th className="py-2 pr-3 font-semibold">Route</th>
+                    <th className="py-2 pr-3 font-semibold">Plan</th>
                     <th className="py-2 font-semibold">Status</th>
                   </tr>
                 </thead>
@@ -306,6 +316,7 @@ export const DashboardPage: React.FC = () => {
                       <td className="py-2 pr-3 text-[var(--text-secondary)]">
                         {voyage.originPort} → {voyage.destinationPort}
                       </td>
+                      <td className="py-2 pr-3">{voyage.segments?.length ? voyage.totalDistanceNm + ' nm / ' + voyage.estimatedDurationHours + ' h' : 'No segments'}</td>
                       <td className="py-2 text-[var(--text-primary)]">{voyage.status}</td>
                     </tr>
                   ))}

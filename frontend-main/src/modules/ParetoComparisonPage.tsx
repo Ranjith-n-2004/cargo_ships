@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { FleetTradeoffs } from './FleetTradeoffs';
 import { Check, RefreshCw } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
 import { BackendChart } from '../components/ui/BackendChart';
@@ -12,7 +13,7 @@ import { THEME_COLORS, UI_BUTTON_OUTLINE, UI_CARD } from '../theme/tokens';
 import { OptimizationRun, ParetoSolution } from '../types/fleet';
 
 export const ParetoComparisonPage: React.FC = () => {
-  const { navigate, addToast, preferences } = useApp();
+  const { navigate, addToast, preferences, fleetSnapshot } = useApp();
   const [runs, setRuns] = useState<OptimizationRun[]>([]);
   const [selectedRunId, setSelectedRunId] = useState('');
   const [loading, setLoading] = useState(true);
@@ -52,7 +53,7 @@ export const ParetoComparisonPage: React.FC = () => {
       addToast({
         type: 'error',
         title: 'Could not select solution',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -207,7 +208,7 @@ export const ParetoComparisonPage: React.FC = () => {
     <div className="space-y-6">
       <PageHeader
         title="Pareto Solution Comparison"
-        description="Compare non-dominated multi-objective Pareto solutions across fuel consumption, CO2 emissions, voyage cost, duration, and feasibility."
+        description="Compare the fuel, emissions, cost and duration of each fleet plan."
         actions={
           <button
             type="button"
@@ -220,10 +221,18 @@ export const ParetoComparisonPage: React.FC = () => {
         }
       />
 
+      {fleetSnapshot?.plans.length ? <>
+        <p>Your latest comparison. Run again after changing fleet data.</p>
+        <FleetTradeoffs plans={fleetSnapshot.plans} />
+      </> : <p>Run a saved fleet comparison to see interactive recommendations.</p>}
+      <button className={UI_BUTTON_OUTLINE} onClick={() => navigate('optimization')}>Open Fleet Optimization</button>
+      {(solutions.length > 0 || runs.length > 0 || result?.ok === false) && <>
+      <h2 className="text-xl font-semibold">Previous comparisons</h2>
+
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <BackendChart
           title="Fuel Consumption vs. Duration Trade-off"
-          subtitle="Non-dominated Pareto frontier from backend optimization run"
+          subtitle="Fuel and time trade-offs for the selected run"
           state={dataState}
           hasData={solutions.length > 0}
           config={scatterChartConfig}
@@ -278,7 +287,7 @@ export const ParetoComparisonPage: React.FC = () => {
             emptyDescription="Run fleet optimization via the Optimization Workspace to populate candidate Pareto solutions."
             errorMessage={result?.error}
             onRetry={() => void loadPareto(selectedRunId)}
-            onConfigureBackend={() => navigate('settings')}
+
             onRowClick={(s) => setInspectedSolution(s)}
           />
         </div>
@@ -315,6 +324,7 @@ export const ParetoComparisonPage: React.FC = () => {
           )}
         </section>
       </div>
+      </>}
     </div>
   );
 };

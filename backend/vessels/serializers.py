@@ -1,8 +1,11 @@
 from rest_framework import serializers
+from rest_framework.validators import UniqueValidator
 from .models import Vessel
 
 class VesselSerializer(serializers.ModelSerializer):
-    vesselId = serializers.CharField(source='vessel_id')
+    vesselId = serializers.CharField(source='vessel_id', max_length=64, validators=[
+        UniqueValidator(queryset=Vessel.objects.all(), message='This vessel ID is already registered.')
+    ])
     vesselType = serializers.CharField(source='vessel_type')
     deadweightTonnage = serializers.DecimalField(source='deadweight_tonnage', max_digits=12, decimal_places=3)
     cargoCapacity = serializers.DecimalField(source='cargo_capacity', max_digits=12, decimal_places=3)

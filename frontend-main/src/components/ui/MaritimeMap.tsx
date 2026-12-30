@@ -16,7 +16,7 @@ export const MaritimeMap: React.FC<MaritimeMapProps> = ({
   routes = [],
   selectedRouteId = null,
   aisPositions = [],
-  emptyMessage = 'No route geometry or AIS coordinates loaded from the backend service.',
+  emptyMessage = 'No route or vessel positions are available.',
   heightClass = 'h-[420px]',
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -122,7 +122,7 @@ export const MaritimeMap: React.FC<MaritimeMapProps> = ({
               <Compass className="w-5 h-5 text-[#18A999]" aria-hidden="true" />
             </div>
             <p className="text-sm font-semibold text-[var(--text-primary)]">
-              Map Ready for Backend Data
+              No positions to display
             </p>
             <p className="text-[13px] text-[var(--text-secondary)] mt-1 leading-relaxed">
               {emptyMessage}

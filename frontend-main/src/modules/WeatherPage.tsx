@@ -127,7 +127,7 @@ export const WeatherPage: React.FC = () => {
         emptyDescription="Marine weather measurements and route evaluation timestamps will display once the digital weather service is connected."
         errorMessage={result?.error}
         onRetry={() => void loadWeather(regionFilter)}
-        onConfigureBackend={() => navigate('settings')}
+
       />
     </div>
   );

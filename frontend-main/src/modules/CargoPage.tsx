@@ -7,7 +7,7 @@ import { FormField, inputBaseClass, inputErrorClass } from '../components/ui/For
 import { Modal } from '../components/ui/Modal';
 import { useApp } from '../context/AppContext';
 import { resolveDataState } from '../hooks/useApiData';
-import { ApiResult } from '../services/apiClient';
+import { apiClient, ApiResult } from '../services/apiClient';
 import { fleetApi } from '../services/fleetApi';
 import { UI_BUTTON_OUTLINE, UI_BUTTON_PRIMARY, UI_BUTTON_SECONDARY } from '../theme/tokens';
 import { Cargo, CargoPayload } from '../types/fleet';
@@ -39,7 +39,7 @@ const EMPTY_FORM: CargoFormState = {
 };
 
 export const CargoPage: React.FC = () => {
-  const { navigate, navigationIntent, clearNavigationIntent, addToast, preferences } = useApp();
+  const { user, setUser, navigate, navigationIntent, clearNavigationIntent, addToast, preferences } = useApp();
   const [loading, setLoading] = useState(true);
   const [result, setResult] = useState<ApiResult<Cargo[]> | null>(null);
   const [typeFilter, setTypeFilter] = useState('ALL');
@@ -144,6 +144,35 @@ export const CargoPage: React.FC = () => {
     return Object.keys(errors).length === 0;
   };
 
+  const resumeSession = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (saving) return;
+    const form = e.currentTarget;
+    const fields = new FormData(form);
+    const identifier = String(fields.get('identifier') || '').trim();
+    const password = String(fields.get('password') || '');
+    if (!identifier || !password) return;
+    setSaving(true);
+    const login = await fleetApi.login({ identifier, password });
+    setSaving(false);
+    if (!form.isConnected) return;
+    form.reset();
+    if (!login.ok || !login.data) {
+      setFormErrors({ session: login.status === 401
+        ? 'Check your username and password and try again.'
+        : login.error || 'Sign-in failed. Try again.' });
+      return;
+    }
+    if (user && login.data.user.id !== user.id) {
+      setFormErrors({ session: 'Use the same account that opened this manifest.' });
+      return;
+    }
+    apiClient.setAuthToken(login.data.token);
+    setUser(login.data.user);
+    setFormErrors({});
+    addToast({ type: 'success', title: 'Signed in', message: 'Review your cargo details and submit again.' });
+  };
+
   const handleSave = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validateForm()) return;
@@ -169,11 +198,15 @@ export const CargoPage: React.FC = () => {
       : await fleetApi.createCargo(payload);
     setSaving(false);
 
+    if (res.status === 401) {
+      setFormErrors({ session: 'Please sign in to continue. Your cargo details are still in this window.' });
+      return;
+    }
     if (!res.ok) {
       addToast({
         type: 'error',
         title: editingCargo ? 'Could not update cargo' : 'Could not add cargo',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -197,7 +230,7 @@ export const CargoPage: React.FC = () => {
       addToast({
         type: 'error',
         title: 'Could not delete cargo',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -353,7 +386,7 @@ export const CargoPage: React.FC = () => {
         onEmptyAction={openAddModal}
         errorMessage={result?.error}
         onRetry={() => void loadCargo()}
-        onConfigureBackend={() => navigate('settings')}
+
         onRowClick={(c) => setDetailCargo(c)}
       />
 
@@ -362,7 +395,7 @@ export const CargoPage: React.FC = () => {
         onClose={() => setFormModalOpen(false)}
         title={editingCargo ? `Edit Cargo: ${editingCargo.cargoId}` : 'Add Cargo Manifest'}
         size="lg"
-        footer={
+        footer={formErrors.session ? null : (
           <>
             <button type="button" onClick={() => setFormModalOpen(false)} className={UI_BUTTON_OUTLINE}>
               Cancel
@@ -371,8 +404,28 @@ export const CargoPage: React.FC = () => {
               {saving ? 'Saving...' : editingCargo ? 'Save Changes' : 'Register Cargo'}
             </button>
           </>
-        }
+        )}
       >
+        {formErrors.session ? (
+          <form id="cargo-session" onSubmit={resumeSession} className="space-y-4">
+            <p role="alert">{formErrors.session}</p>
+            <label className="block">Username or email
+              <input name="identifier" autoComplete="username" defaultValue={user?.username || ''}
+                readOnly={Boolean(user?.username)} required className={inputBaseClass} />
+            </label>
+            <label className="block">Password
+              <input name="password" type="password" autoComplete="current-password" required className={inputBaseClass} />
+            </label>
+            <div className="flex flex-wrap gap-2">
+              <button type="submit" disabled={saving} className={UI_BUTTON_PRIMARY}>
+                {saving ? 'Signing in...' : 'Sign in and review cargo'}
+              </button>
+              <button type="button" disabled={saving} onClick={() => setFormErrors({})} className={UI_BUTTON_OUTLINE}>
+                Back to manifest
+              </button>
+            </div>
+          </form>
+        ) : (
         <form id="cargo-form" onSubmit={handleSave} noValidate className="space-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <FormField id="cargo-id" label="Cargo ID" required error={formErrors.cargoId}>
@@ -511,6 +564,7 @@ export const CargoPage: React.FC = () => {
             </FormField>
           </div>
         </form>
+        )}
       </Modal>
 
       <Modal

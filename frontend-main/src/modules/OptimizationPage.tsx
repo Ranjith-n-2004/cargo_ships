@@ -1,16 +1,17 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { FlaskConical, RefreshCw } from 'lucide-react';
+import { FleetScenario } from './FleetScenario';
+import { RefreshCw } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
 import { DataTable, DataTableColumn } from '../components/ui/DataTable';
 import { useApp } from '../context/AppContext';
 import { resolveDataState } from '../hooks/useApiData';
 import { ApiResult } from '../services/apiClient';
 import { fleetApi } from '../services/fleetApi';
-import { UI_BUTTON_OUTLINE, UI_BUTTON_PRIMARY, UI_CARD } from '../theme/tokens';
+import { UI_BUTTON_OUTLINE } from '../theme/tokens';
 import { OptimizationRun } from '../types/fleet';
 
 export const OptimizationPage: React.FC = () => {
-  const { navigate, preferences } = useApp();
+  const { preferences } = useApp();
   const [loading, setLoading] = useState(true);
   const [result, setResult] = useState<ApiResult<OptimizationRun[]> | null>(null);
 
@@ -34,17 +35,13 @@ export const OptimizationPage: React.FC = () => {
   ];
 
   return <div className="space-y-6">
-    <PageHeader title="Live Fleet Optimization" description="Operational optimization uses only verified live fuel, emissions, price, route and feasibility inputs." actions={<button type="button" onClick={() => void loadRuns()} className={UI_BUTTON_OUTLINE}><RefreshCw className="h-4 w-4" aria-hidden="true" />Refresh</button>} />
+    <PageHeader title="Fleet Optimization" description="Select planned voyages to compare vessel assignments by fuel, emissions, cost and travel time." actions={<button type="button" onClick={() => void loadRuns()} className={UI_BUTTON_OUTLINE}><RefreshCw className="h-4 w-4" aria-hidden="true" />Refresh</button>} />
 
-    <section className={`${UI_CARD} space-y-3 p-5`}>
-      <h2 className="text-xl font-semibold">Live execution is unavailable</h2>
-      <p className="text-sm text-[var(--text-secondary)]">The current system has no validated operational fuel and route inputs for the four optimization objectives. No live optimization run has been submitted or inferred from simulated results.</p>
-      <button type="button" onClick={() => navigate('research-demo')} className={UI_BUTTON_PRIMARY}><FlaskConical className="h-4 w-4" aria-hidden="true" />Open separate simulated research demo</button>
-    </section>
+    {!loading && <FleetScenario />}
 
-    <section className="space-y-3">
-      <h2 className="text-xl font-semibold">Live Optimization Run History</h2>
-      <DataTable rows={runs} columns={columns} getRowKey={(run) => run.id} state={resolveDataState(loading, result)} pageSizeDefault={preferences.defaultPageSize} searchPlaceholder="Search operational runs..." searchFilter={(run, query) => run.id.toLowerCase().includes(query) || run.voyageId.toLowerCase().includes(query) || run.algorithm.toLowerCase().includes(query)} emptyTitle="No optimization results available" emptyDescription="No live operational optimization runs are available." errorMessage={result?.error} onRetry={() => void loadRuns()} onConfigureBackend={() => navigate('settings')} />
-    </section>
+    {(runs.length > 0 || result?.ok === false) && <section className="space-y-3">
+      <h2 className="text-xl font-semibold">Previous assignments</h2>
+      <DataTable rows={runs} columns={columns} getRowKey={(run) => run.id} state={resolveDataState(loading, result)} pageSizeDefault={preferences.defaultPageSize} searchPlaceholder="Search operational runs..." searchFilter={(run, query) => run.id.toLowerCase().includes(query) || run.voyageId.toLowerCase().includes(query) || run.algorithm.toLowerCase().includes(query)} emptyTitle="No optimization results available" emptyDescription="No live operational optimization runs are available." errorMessage={result?.error} onRetry={() => void loadRuns()} />
+    </section>}
   </div>;
 };

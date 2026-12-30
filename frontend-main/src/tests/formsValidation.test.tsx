@@ -67,7 +67,7 @@ describe('Forms, Validation, and Modal Dialog Behavior', () => {
     expect(screen.getByText(/Origin port or terminal is required/i)).toBeInTheDocument();
   });
 
-  it('keeps live route and fuel execution disabled until operational readiness is verified', async () => {
+  it('shows safety limits without exposing internal readiness checks', async () => {
     const user = userEvent.setup();
     apiClient.setBaseUrl('http://localhost:8000/api');
     vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
@@ -81,28 +81,22 @@ describe('Forms, Validation, and Modal Dialog Behavior', () => {
     });
     render(<AppShell initialModule="routes" />);
 
-    expect(screen.getByRole('button', { name: /Operational route planning unavailable/i })).toBeDisabled();
+    expect(screen.getByText(/not been validated for navigation/i)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Saved AIS route evaluation/i })).toBeInTheDocument();
 
     const fuelNav = screen.getByRole('button', { name: /Fuel Prediction/i });
     await user.click(fuelNav);
-    expect(await screen.findByRole('button', { name: /Prediction unavailable until readiness checks pass/i })).toBeDisabled();
+    expect(await screen.findByText(/Cargo vessel accuracy is unverified/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Operational readiness/i)).not.toBeInTheDocument();
     expect(screen.queryByLabelText(/Vessel Speed/i)).not.toBeInTheDocument();
   });
 
-  it('validates Settings URL format and updates theme class', async () => {
+  it('keeps connection details out of settings and updates the theme', async () => {
     const user = userEvent.setup();
     render(<AppShell initialModule="settings" />);
 
-    const urlInput = screen.getByLabelText(/Django REST API Base URL/i);
-    await user.clear(urlInput);
-    await user.type(urlInput, 'ftp://localhost:8000/api');
-    expect(urlInput).toHaveValue('ftp://localhost:8000/api');
-    await user.click(screen.getByRole('button', { name: /Save Settings/i }));
-
-    expect(screen.getByText(/URL must use http:\/\/ or https:\/\//i)).toBeInTheDocument();
-
-    await user.clear(urlInput);
+    expect(screen.queryByText(/API|Django|request timeout/i)).not.toBeInTheDocument();
+    expect(screen.queryByRole('textbox')).not.toBeInTheDocument();
     await user.selectOptions(screen.getByLabelText(/Theme Preference/i), 'dark');
     await user.click(screen.getByRole('button', { name: /Save Settings/i }));
 

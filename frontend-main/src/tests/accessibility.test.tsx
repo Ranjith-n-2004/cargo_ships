@@ -4,6 +4,16 @@ import { describe, expect, it } from 'vitest';
 import { AppShell } from '../App';
 
 describe('Accessibility and Semantic Landmarks', () => {
+  it('shows only the account form before sign-in', async () => {
+    const user = userEvent.setup();
+    render(<AppShell requireAuthentication />);
+    expect(screen.queryByRole('navigation')).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Sign In' })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Create an account' }));
+    expect(screen.getByLabelText('Full Name', { exact: false })).toBeInTheDocument();
+    expect(document.body).not.toHaveTextContent(/API|Django|backend|localhost/i);
+  });
+
   it('renders semantic header, nav, aside, and main landmarks', () => {
     render(<AppShell />);
     expect(screen.getByRole('banner')).toBeInTheDocument();

@@ -53,3 +53,16 @@ class OptimizationApiSeparationTests(TestCase):
         self.assertEqual(response.data["provenance"]["datasetType"], "SIMULATED_PHASE_8_FLEET_DATA")
         self.assertEqual(SimulatedResearchRun.objects.count(), 1)
         self.assertEqual(response.data["objectives"], ["Fuel_kg", "CO2_kg", "Cost_INR", "Duration_hours"])
+
+class RegisteredFleetSearchTests(SimpleTestCase):
+    def test_search_handles_conflicts_tradeoffs_and_dominated_plans(self):
+        from .fleet_search import qiea, moqpso
+        # Missing choices represent overlapping assignments.
+        scores = {(0, 1): (5, 15, 400, 10), (1, 0): (4, 12, 320, 12), (2, 0): (6, 18, 480, 12)}
+        for search in (qiea, moqpso):
+            run = search([3, 2], scores, 20261208)
+            self.assertEqual(run.evaluations, 120)
+            self.assertEqual(run.visited, set(scores))
+            self.assertEqual(set(run.archive), {(0, 1), (1, 0)})
+            self.assertEqual(run.archive, search([3, 2], scores, 20261208).archive)
+            self.assertFalse(search([2, 2], {}, 1).archive)

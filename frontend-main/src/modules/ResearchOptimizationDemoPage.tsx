@@ -68,23 +68,23 @@ export const ResearchOptimizationDemoPage: React.FC = () => {
     }
     setSelectedRun(response.data);
     setRuns((previous) => [response.data!, ...previous.filter((run) => run.id !== response.data!.id)]);
-    addToast({ type: 'success', title: 'Simulated research run completed', message: `${algorithm} returned ${response.data.solutions.length} non-dominated solutions from Phase 9 simulated data.` });
+    addToast({ type: 'success', title: 'Simulated research run completed', message: `${algorithm} returned ${response.data.solutions.length} non-dominated solutions from the simulated fleet.` });
   };
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Research Optimization Demo" description="Run the original Phase 9 research algorithms against the saved simulated fleet benchmark. Outputs are isolated from live operational runs." actions={<button type="button" onClick={() => void loadRuns()} className={UI_BUTTON_OUTLINE}><RefreshCw className="h-4 w-4" aria-hidden="true" />Refresh</button>} />
+      <PageHeader title="Research Optimization Demo" description="Compare algorithms using a simulated fleet. Your saved voyages stay unchanged." actions={<button type="button" onClick={() => void loadRuns()} className={UI_BUTTON_OUTLINE}><RefreshCw className="h-4 w-4" aria-hidden="true" />Refresh</button>} />
 
       <section className="rounded-lg border border-amber-400/60 bg-amber-50 p-4 text-sm text-amber-950 dark:bg-amber-950/30 dark:text-amber-100">
-        <div className="flex items-center gap-2 font-bold"><FlaskConical className="h-4 w-4" aria-hidden="true" />SIMULATED RESEARCH DATA — NOT FOR OPERATIONAL DECISIONS</div>
-        <p className="mt-1">The source benchmark contains six illustrative voyages and five synthetic vessels. Its wind/wave constraints and INR fuel accounting are research assumptions; route safety and real cargo-vessel performance are not validated.</p>
+        <div className="flex items-center gap-2 font-bold"><FlaskConical className="h-4 w-4" aria-hidden="true" />Simulated fleet</div>
+        <p className="mt-1">These six voyages and five vessels are examples. Do not use these results for real sailing decisions.</p>
       </section>
 
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
         <section className={`${UI_CARD} p-5`}>
           <h2 className="mb-4 text-xl font-semibold">Algorithm configuration</h2>
           <form onSubmit={handleRun} className="space-y-4">
-            <FormField id="research-algorithm" label="Original Phase 9 algorithm">
+            <FormField id="research-algorithm" label="Algorithm">
               <select id="research-algorithm" value={algorithm} onChange={(event) => setAlgorithm(event.target.value as ResearchOptimizationAlgorithm)} className={inputBaseClass}>
                 {ALGORITHMS.map((item) => <option key={item} value={item}>{item}</option>)}
               </select>
@@ -104,21 +104,20 @@ export const ResearchOptimizationDemoPage: React.FC = () => {
         </section>
 
         <div className="space-y-4 xl:col-span-2">
-          <BackendChart title="Simulated Pareto trade-off" subtitle="Non-dominated fuel and duration values from the selected research run" state={loading ? 'loading' : result && !result.ok ? 'error' : selectedRun ? 'success' : 'empty'} hasData={Boolean(selectedRun?.solutions.length)} config={chart} emptyTitle="No simulated run selected" emptyDescription="Run one of the Phase 9 algorithms to inspect its simulated Pareto archive." errorMessage={result?.error} onRetry={() => void loadRuns()} />
+          <BackendChart title="Simulated Pareto trade-off" subtitle="Non-dominated fuel and duration values from the selected research run" state={loading ? 'loading' : result && !result.ok ? 'error' : selectedRun ? 'success' : 'empty'} hasData={Boolean(selectedRun?.solutions.length)} config={chart} emptyTitle="No simulated run selected" emptyDescription="Run a simulation to compare plans." errorMessage={result?.error} onRetry={() => void loadRuns()} />
           <section className={`${UI_CARD} p-5`}>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h2 className="text-lg font-semibold">Research run archive</h2>
               <select aria-label="Select simulated research run" value={selectedRun?.id || ''} onChange={(event) => setSelectedRun(runs.find((run) => run.id === event.target.value) || null)} className={inputBaseClass}>
                 <option value="">Select a simulated run</option>
-                {runs.map((run) => <option key={run.id} value={run.id}>{run.algorithm} · {run.createdAt}</option>)}
+                {runs.map((run) => <option key={run.id} value={run.id}>{run.algorithm} · {new Date(run.createdAt).toLocaleString()}</option>)}
               </select>
             </div>
             {selectedRun ? <>
-              <div className="mt-3 grid grid-cols-2 gap-3 text-sm md:grid-cols-4">
+              <div className="mt-3 grid grid-cols-2 gap-3 text-sm md:grid-cols-3">
                 <div><span className="text-[var(--text-secondary)]">Classification</span><p className="font-bold text-amber-700">{selectedRun.dataClassification}</p></div>
                 <div><span className="text-[var(--text-secondary)]">Evaluations</span><p className="font-semibold">{selectedRun.provenance.actualObjectiveEvaluations}</p></div>
                 <div><span className="text-[var(--text-secondary)]">Pareto solutions</span><p className="font-semibold">{selectedRun.solutions.length}</p></div>
-                <div><span className="text-[var(--text-secondary)]">Notebook cell</span><p className="font-semibold">Phase 9 / {selectedRun.provenance.notebookCell}</p></div>
               </div>
               <div className="mt-4 overflow-x-auto">
                 <table className="w-full text-left text-sm">
@@ -126,7 +125,6 @@ export const ResearchOptimizationDemoPage: React.FC = () => {
                   <tbody>{selectedRun.solutions.map((solution) => <tr key={solution.solutionIndex} className="border-b border-[var(--border-color)] align-top"><td className="py-2 pr-3">{solution.solutionIndex}</td><td className="py-2 pr-3">{solution.fuelConsumptionKg.toLocaleString()}</td><td className="py-2 pr-3">{solution.co2EmissionsKg.toLocaleString()}</td><td className="py-2 pr-3">{solution.currency} {solution.voyageCost.toLocaleString()}</td><td className="py-2 pr-3">{solution.durationHours.toFixed(1)}</td><td className="py-2">{solution.assignments.map((assignment) => `${assignment.voyageId}→${assignment.vesselId}`).join(', ')}</td></tr>)}</tbody>
                 </table>
               </div>
-              <details className="mt-3"><summary className="cursor-pointer text-sm font-semibold">Run provenance</summary><pre className="mt-2 overflow-x-auto rounded bg-[var(--bg-elevated)] p-3 text-xs">{JSON.stringify(selectedRun.provenance, null, 2)}</pre></details>
             </> : <StateView compact state={loading ? 'loading' : result && !result.ok ? 'error' : 'empty'} emptyTitle="No simulated research run available" emptyDescription="Run an algorithm to create a clearly labeled demo archive." errorMessage={result?.error} onRetry={() => void loadRuns()} />}
           </section>
         </div>

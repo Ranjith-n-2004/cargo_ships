@@ -6,7 +6,7 @@ class VoyageFeasibilityError(Exception):
         self.message = message
         super().__init__(message)
 
-def validate_assignment(vessel, cargo_items, departure_time, delivery_deadline, origin, destination, voyage=None):
+def validate_assignment(vessel, cargo_items, departure_time, delivery_deadline, origin, destination, voyage=None, *, replanning_ids=()):
     if vessel is None:
         return
 
@@ -23,6 +23,8 @@ def validate_assignment(vessel, cargo_items, departure_time, delivery_deadline, 
     ).exclude(status__in=('Completed', 'Cancelled'))
     if voyage is not None:
         overlap = overlap.exclude(pk=voyage.pk)
+    if replanning_ids:
+        overlap = overlap.exclude(pk__in=replanning_ids)
     if overlap.exists():
         raise VoyageFeasibilityError('vesselId', 'Vessel already has a voyage scheduled during this time.')
 

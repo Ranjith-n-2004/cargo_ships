@@ -216,7 +216,7 @@ export const VesselsPage: React.FC = () => {
       addToast({
         type: 'error',
         title: editingVessel ? 'Could not update vessel' : 'Could not register vessel',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -240,7 +240,7 @@ export const VesselsPage: React.FC = () => {
       addToast({
         type: 'error',
         title: 'Could not delete vessel',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -445,7 +445,7 @@ export const VesselsPage: React.FC = () => {
         onEmptyAction={openAddModal}
         errorMessage={result?.error}
         onRetry={() => void loadVessels()}
-        onConfigureBackend={() => navigate('settings')}
+
         onRowClick={(v) => setDetailVessel(v)}
       />
 

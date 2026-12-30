@@ -35,7 +35,7 @@ export const ProfilePage: React.FC = () => {
       addToast({
         type: 'error',
         title: 'Could not update profile',
-        message: res.error || 'Backend authentication service unavailable.',
+        message: res.error || 'Unable to access your account. Please try again.',
       });
       return;
     }
@@ -65,7 +65,7 @@ export const ProfilePage: React.FC = () => {
       addToast({
         type: 'error',
         title: 'Password update failed',
-        message: res.error || 'Backend authentication service unavailable.',
+        message: res.error || 'Unable to access your account. Please try again.',
       });
       return;
     }
@@ -80,7 +80,7 @@ export const ProfilePage: React.FC = () => {
     <div className="space-y-6">
       <PageHeader
         title="User Profile & Security"
-        description="Manage operator profile details and account password credentials via Django authentication endpoints."
+        description="Update your contact details and password."
         actions={
           user ? (
             <button type="button" onClick={signOut} className={UI_BUTTON_OUTLINE}>

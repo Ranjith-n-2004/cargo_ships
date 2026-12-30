@@ -23,12 +23,11 @@ import { VoyagesPage } from './modules/VoyagesPage';
 import { WeatherPage } from './modules/WeatherPage';
 import { ModuleId } from './types/fleet';
 
-const ModuleRouter: React.FC<{ requireAuthentication: boolean }> = ({ requireAuthentication }) => {
-  const { activeModule, user } = useApp();
-
-  if (requireAuthentication && !user && activeModule !== 'login' && activeModule !== 'settings') {
-    return <LoginPage />;
-  }
+const ModuleRouter: React.FC = () => {
+  const { activeModule } = useApp();
+  React.useLayoutEffect(() => {
+    if (window.scrollY || window.scrollX) window.scrollTo(0, 0);
+  }, [activeModule]);
 
   switch (activeModule) {
     case 'login':
@@ -76,19 +75,33 @@ export const AppShell: React.FC<{ initialModule?: ModuleId; requireAuthenticatio
 }) => {
   return (
     <AppProvider initialModule={initialModule}>
+      <Workspace requireAuthentication={requireAuthentication} />
+      <ToastContainer />
+    </AppProvider>
+  );
+};
+
+function Workspace({ requireAuthentication }: { requireAuthentication: boolean }) {
+  const { user } = useApp();
+  if (requireAuthentication && !user) {
+    return (
+      <main id="main-content" className="min-h-screen grid place-items-center px-4 bg-gradient-to-br from-[#102A43] to-[#10685F] text-[var(--text-primary)]">
+        <LoginPage />
+      </main>
+    );
+  }
+  return (
       <div className="min-h-screen flex bg-[var(--bg-page)] text-[var(--text-primary)] transition-colors duration-150">
         <Sidebar />
         <div className="flex-1 flex flex-col min-w-0">
           <TopBar />
           <main id="main-content" className="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1440px] w-full mx-auto">
-            <ModuleRouter requireAuthentication={requireAuthentication} />
+            <ModuleRouter />
           </main>
         </div>
-        <ToastContainer />
       </div>
-    </AppProvider>
   );
-};
+}
 
 export default function App() {
   return (

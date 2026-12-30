@@ -29,7 +29,7 @@ describe('simulated research optimization workflow', () => {
     render(<AppShell initialModule="research-demo" />);
     await user.click(await screen.findByRole('button', { name: /Run simulated algorithm/i }));
     await waitFor(() => expect(screen.getByText('SIMULATED')).toBeInTheDocument());
-    expect(screen.getByText(/Phase 9 simulated data/i)).toBeInTheDocument();
+    expect(screen.getByText(/from the simulated fleet/i)).toBeInTheDocument();
     const post = calls.find((call) => call.method === 'POST');
     expect(post?.url).toContain('/optimization/research-runs/');
     expect(JSON.parse(post?.body || '{}')).toMatchObject({ algorithm: 'MO-QPSO', populationSize: 12, maxIterations: 10 });

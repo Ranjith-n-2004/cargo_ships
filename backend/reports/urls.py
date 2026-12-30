@@ -1,3 +1,4 @@
+from .scenario_pdf import ScenarioPDF
 from django.urls import path
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
@@ -15,4 +16,4 @@ class ReportView(APIView):
         if end: qs=qs.filter(period_end__lte=end)
         return Response([{'id':str(x.id),'category':x.category,'title':x.title,'generatedAt':x.generated_at.isoformat(),
             'periodStart':x.period_start.isoformat(),'periodEnd':x.period_end.isoformat(),'columns':x.columns,'rows':x.rows} for x in qs])
-urlpatterns=[path('',ReportView.as_view())]
+urlpatterns=[path('scenario-pdf/',ScenarioPDF.as_view()),path('',ReportView.as_view())]

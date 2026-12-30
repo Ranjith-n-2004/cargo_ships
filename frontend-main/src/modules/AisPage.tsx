@@ -151,10 +151,10 @@ export const AisPage: React.FC = () => {
           </form>
         }
         emptyTitle="No AIS position records available"
-        emptyDescription="Digital AIS position logs and route history will appear here once connected to the backend AIS ingestion service."
+        emptyDescription="Vessel positions and routes will appear here when tracking data is available."
         errorMessage={result?.error}
         onRetry={() => void loadAis(mmsiQuery)}
-        onConfigureBackend={() => navigate('settings')}
+
       />
     </div>
   );

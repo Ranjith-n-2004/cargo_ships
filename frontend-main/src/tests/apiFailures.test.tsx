@@ -22,7 +22,7 @@ describe('API Failure and Resilience Handling', () => {
 
     render(<AppShell initialModule="vessels" />);
     await waitFor(() => {
-      expect(screen.getByText(/Unable to reach backend API server/i)).toBeInTheDocument();
+      expect(screen.getByText(/Unable to connect/i)).toBeInTheDocument();
     });
   });
 
@@ -72,7 +72,7 @@ describe('API Failure and Resilience Handling', () => {
 
     render(<AppShell initialModule="cargo" />);
     await waitFor(() => {
-      expect(screen.getByRole('alert')).toHaveTextContent(/Internal database failure/i);
+      expect(screen.getByRole('alert')).toHaveTextContent(/temporarily unavailable/i);
     });
   });
 
@@ -109,7 +109,7 @@ describe('API Failure and Resilience Handling', () => {
     );
 
     render(<AppShell initialModule="vessels" />);
-    expect(screen.getByText(/Loading data from backend/i)).toBeInTheDocument();
+    expect(screen.getByText(/Loading records/i)).toBeInTheDocument();
 
     resolveFetch(
       new Response(JSON.stringify([]), {

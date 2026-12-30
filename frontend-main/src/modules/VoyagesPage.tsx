@@ -104,8 +104,8 @@ export const VoyagesPage: React.FC = () => {
       cargoIds: voyage.cargoIds,
       originPort: voyage.originPort,
       destinationPort: voyage.destinationPort,
-      departureTime: voyage.departureTime,
-      requiredDeliveryDate: voyage.requiredDeliveryDate,
+      departureTime: new Date(voyage.departureTime).toISOString().slice(0, 16),
+      requiredDeliveryDate: new Date(voyage.requiredDeliveryDate).toISOString().slice(0, 16),
       status: voyage.status,
       segments: voyage.segments,
     });
@@ -177,7 +177,7 @@ export const VoyagesPage: React.FC = () => {
       addToast({
         type: 'error',
         title: editingVoyage ? 'Could not update voyage' : 'Could not create voyage',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -201,7 +201,7 @@ export const VoyagesPage: React.FC = () => {
       addToast({
         type: 'error',
         title: 'Could not delete voyage',
-        message: res.error || 'Backend service unavailable.',
+        message: res.error || 'Unable to connect. Please try again.',
       });
       return;
     }
@@ -352,7 +352,7 @@ export const VoyagesPage: React.FC = () => {
         onEmptyAction={openCreateModal}
         errorMessage={result?.error}
         onRetry={() => void loadAll()}
-        onConfigureBackend={() => navigate('settings')}
+
         onRowClick={(v) => setDetailVoyage(v)}
       />
 
@@ -393,7 +393,7 @@ export const VoyagesPage: React.FC = () => {
                 className={inputBaseClass}
               >
                 <option value="">
-                  {vessels.length === 0 ? 'No vessels loaded from backend' : 'Unassigned'}
+                  {vessels.length === 0 ? 'Register a vessel first' : 'Unassigned'}
                 </option>
                 {vessels.map((v) => (
                   <option key={v.id} value={v.id}>
@@ -449,7 +449,7 @@ export const VoyagesPage: React.FC = () => {
 
             <FormField
               id="voyage-departure"
-              label="Departure Date & Time"
+              label="Departure Date & Time (UTC)"
               required
               error={formErrors.departureTime}
             >
@@ -464,13 +464,13 @@ export const VoyagesPage: React.FC = () => {
 
             <FormField
               id="voyage-delivery"
-              label="Required Delivery Date"
+              label="Required Delivery Date & Time (UTC)"
               required
               error={formErrors.requiredDeliveryDate}
             >
               <input
                 id="voyage-delivery"
-                type="date"
+                type="datetime-local"
                 value={formState.requiredDeliveryDate}
                 onChange={(e) =>
                   setFormState((p) => ({ ...p, requiredDeliveryDate: e.target.value }))
@@ -486,7 +486,7 @@ export const VoyagesPage: React.FC = () => {
             </h3>
             {cargoList.length === 0 ? (
               <p className="text-[13px] text-[var(--text-secondary)]">
-                No cargo records available from the backend. Register cargo manifests first to assign them here.
+                Register cargo before assigning it to this voyage.
               </p>
             ) : (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-36 overflow-y-auto p-2 border border-[var(--border-color)] rounded-md">

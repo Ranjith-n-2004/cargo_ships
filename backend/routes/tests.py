@@ -20,3 +20,13 @@ class RouteReadinessTests(SimpleTestCase):
         self.assertEqual(response.data['selectionStatus'], 'PROVISIONAL')
         self.assertIsNone(response.data['navigablePortToPortDistanceNm'])
         self.assertEqual(response.data['originPortAccessStatus'], 'LAND_INTERSECTION')
+
+    def test_alternatives_match_saved_geometry(self):
+        res = ResearchRouteSummary.as_view()(APIRequestFactory().get('/api/routes/research-summary/'))
+        self.assertEqual(len(res.data['paths']), 5)
+        selected = next(p for p in res.data['paths'] if p['number'] == res.data['selectedPath'])
+        self.assertEqual(selected['landSamples'], 0)
+        self.assertEqual(res.data['graphPathNodeCount'], 7)
+        self.assertEqual(selected['points'][0], [26.0985, -79.9385])
+        self.assertAlmostEqual(selected['distanceNm'], 177.086255, places=5)
+        self.assertTrue(all(p['landSamples'] > 0 for p in res.data['paths'] if p != selected))

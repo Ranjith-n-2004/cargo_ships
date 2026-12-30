@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChevronRight, LogIn, Menu, Moon, Sun, UserCheck, Wifi } from 'lucide-react';
+import { ChevronRight, LogIn, Menu, Moon, Sun, UserCheck } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { UI_BUTTON_PRIMARY } from '../../theme/tokens';
 import { NAV_ITEMS } from './Sidebar';
@@ -15,10 +15,6 @@ export const TopBar: React.FC = () => {
   } = useApp();
 
   const currentItem = NAV_ITEMS.find((item) => item.id === activeModule);
-  const apiLabel = preferences.apiBaseUrl
-    ? preferences.apiBaseUrl.replace(/^https?:\/\//, '').replace(/\/api\/?$/, '')
-    : 'API Not Configured';
-
   return (
     <header className="sticky top-0 z-30 h-14 bg-[var(--bg-card)] border-b border-[var(--border-color)] px-4 lg:px-6 flex items-center justify-between gap-4 transition-colors duration-150">
       <div className="flex items-center gap-3 min-w-0">
@@ -54,7 +50,7 @@ export const TopBar: React.FC = () => {
           {currentItem?.id === 'dashboard' && (
             <>
               <ChevronRight className="w-3.5 h-3.5 text-[#7B8996] shrink-0" aria-hidden="true" />
-              <span className="font-semibold text-[var(--text-primary)] whitespace-nowrap shrink-0">
+              <span className="font-semibold text-[var(--text-primary)] truncate">
                 Dashboard
               </span>
             </>
@@ -63,15 +59,6 @@ export const TopBar: React.FC = () => {
       </div>
 
       <div className="flex items-center gap-2.5 shrink-0">
-        <button
-          type="button"
-          onClick={() => navigate('settings')}
-          title={`API: ${preferences.apiBaseUrl || 'Not configured'}`}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[var(--border-color)] bg-[var(--bg-card)] text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] text-[13px] font-semibold transition-colors whitespace-nowrap shrink-0"
-        >
-          <Wifi className={`w-4 h-4 ${preferences.apiBaseUrl ? 'text-[#27AE60]' : 'text-[#C0392B]'}`} aria-hidden="true" />
-          <span className="hidden md:inline">API: {apiLabel}</span>
-        </button>
         <button
           type="button"
           onClick={() =>
@@ -105,7 +92,7 @@ export const TopBar: React.FC = () => {
             className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-[var(--border-color)] bg-[var(--bg-card)] text-sm font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] transition-colors whitespace-nowrap shrink-0"
           >
             <UserCheck className="w-4 h-4 text-[#27AE60]" aria-hidden="true" />
-            <span>{user.fullName || user.username}</span>
+            <span className="max-w-24 truncate sm:max-w-48">{user.fullName || user.username}</span>
           </button>
         ) : (
           <button

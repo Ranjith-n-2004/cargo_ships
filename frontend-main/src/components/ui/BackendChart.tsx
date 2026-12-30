@@ -32,7 +32,7 @@ export const BackendChart: React.FC<BackendChartProps> = ({
   hasData,
   config,
   emptyTitle = 'No chart data available',
-  emptyDescription = 'Chart analytics will render once backend records are returned.',
+  emptyDescription = 'The chart will appear when records are available.',
   errorMessage,
   onRetry,
   heightClass = 'h-64',

@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { ScenarioAccounting } from './ScenarioAccounting';
 import { RefreshCw } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
 import { BackendChart } from '../components/ui/BackendChart';
@@ -135,7 +136,7 @@ export const EmissionsCostPage: React.FC = () => {
     <div className="space-y-6">
       <PageHeader
         title="CO2 Emissions & Fuel Cost Accounting"
-        description="Backend-calculated voyage and segment fuel expenditure, fuel-specific emission factors, and CO2 emission totals."
+        description="Check fuel use, CO2 emissions and cost for a voyage or fleet plan. Operational records appear separately below."
         actions={
           <button type="button" onClick={() => void loadAccounting()} className={UI_BUTTON_OUTLINE}>
             <RefreshCw className="w-4 h-4" aria-hidden="true" />
@@ -144,15 +145,18 @@ export const EmissionsCostPage: React.FC = () => {
         }
       />
 
+      <ScenarioAccounting />
+      {(summary?.hasRecords || rows.length > 0 || summaryRes?.ok === false || voyagesRes?.ok === false) && <>
+      <h2 className="text-xl font-semibold">Saved accounting records</h2>
       {(summaryState !== 'success' || summaryRes?.data?.hasRecords === false) && (
         <StateView
           compact
           state={summaryState === 'success' ? 'empty' : summaryState}
           emptyTitle="No accounting summary available"
-          emptyDescription="Accounting summaries, fuel prices, emission factors, and expenditures will display once calculated by the backend."
+          emptyDescription="No saved costs or emissions for this period."
           errorMessage={summaryRes?.error}
           onRetry={() => void loadAccounting()}
-          onConfigureBackend={() => navigate('settings')}
+
         />
       )}
 
@@ -190,12 +194,12 @@ export const EmissionsCostPage: React.FC = () => {
 
       <BackendChart
         title="Voyage Fuel vs. CO2 Emissions"
-        subtitle="Backend accounting breakdown by voyage (kg and expenditure)"
+        subtitle="Fuel use and costs by voyage"
         state={voyagesState}
         hasData={rows.length > 0}
         config={chartConfig}
         emptyTitle="No accounting chart data available"
-        emptyDescription="Voyage fuel and CO2 accounting charts render when backend records exist."
+        emptyDescription="Your recorded fuel and emissions will appear here."
         errorMessage={voyagesRes?.error}
         onRetry={() => void loadAccounting()}
       />
@@ -217,14 +221,15 @@ export const EmissionsCostPage: React.FC = () => {
             r.fuelType.toLowerCase().includes(q)
           }
           emptyTitle="No voyage accounting records available"
-          emptyDescription="Backend-computed fuel expenditure and CO2 accounting records will appear here."
+          emptyDescription="Your saved costs and emissions will appear here."
           errorMessage={voyagesRes?.error}
           onRetry={() => void loadAccounting()}
-          onConfigureBackend={() => navigate('settings')}
+
           onRowClick={(r) => setSelectedVoyage(r)}
         />
       </section>
 
+      </>}
       <Modal
         open={Boolean(selectedVoyage)}
         onClose={() => setSelectedVoyage(null)}

@@ -200,7 +200,7 @@ export const BenchmarkingPage: React.FC = () => {
 
       {rawRows.some((row) => row.dataClassification === 'SIMULATED') && (
         <div className="rounded-lg border border-amber-400/60 bg-amber-50 p-4 text-sm text-amber-950 dark:bg-amber-950/30 dark:text-amber-100">
-          Saved Phase 9 benchmark outputs are labeled SIMULATED. They use an illustrative fleet and do not validate operational cargo-vessel performance. Convergence histories were not saved.
+          Simulated results use a sample fleet. Actual vessel performance may differ.
         </div>
       )}
 
@@ -246,12 +246,12 @@ export const BenchmarkingPage: React.FC = () => {
                 ? 'Execution Runtime (s)'
                 : 'Pareto Front Size & Scalability'
         }`}
-        subtitle="Backend-computed algorithm evaluation metrics"
+        subtitle="Performance by algorithm"
         state={dataState}
         hasData={filteredRows.length > 0}
         config={primaryChartConfig}
         emptyTitle="No benchmark results available"
-        emptyDescription="Benchmark comparisons across QIEA, Multi-objective QPSO, NSGA-II, GA, and PSO will display once backend benchmark experiments are available."
+        emptyDescription="No results are available for this comparison."
         errorMessage={result?.error}
         onRetry={() => void loadBenchmarks()}
       />
@@ -284,10 +284,10 @@ export const BenchmarkingPage: React.FC = () => {
           </select>
         }
         emptyTitle="No benchmark results available"
-        emptyDescription="Execute algorithm benchmarks on the backend service to populate hypervolume, convergence, runtime, and scalability metrics."
+        emptyDescription="Check back when benchmark results are available."
         errorMessage={result?.error}
         onRetry={() => void loadBenchmarks()}
-        onConfigureBackend={() => navigate('settings')}
+
       />
     </div>
   );

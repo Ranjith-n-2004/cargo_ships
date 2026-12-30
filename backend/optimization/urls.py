@@ -1,3 +1,4 @@
+from .fleet_scenario import FleetScenarioView
 from django.urls import path
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
@@ -97,4 +98,4 @@ class ParetoView(APIView):
             'vesselName':solution.vessel.name,'fuelConsumptionKg':float(solution.fuel_consumption_kg),'co2EmissionsKg':float(solution.co2_emissions_kg),
             'voyageCost':float(solution.voyage_cost),'currency':solution.currency,'durationHours':float(solution.duration_hours),
             'feasible':solution.feasible,'constraintNotes':solution.constraint_notes,'isSelected':solution.is_selected})
-urlpatterns=[path('runs/',RunView.as_view()),path('research-runs/',ResearchRunView.as_view()),path('pareto/',ParetoView.as_view()),path('pareto/<uuid:solution_id>/select/',ParetoView.as_view())]
+urlpatterns=[path('fleet-scenario/',FleetScenarioView.as_view()),path('runs/',RunView.as_view()),path('research-runs/',ResearchRunView.as_view()),path('pareto/',ParetoView.as_view()),path('pareto/<uuid:solution_id>/select/',ParetoView.as_view())]

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Eye, EyeOff, Lock, LogIn, UserPlus } from 'lucide-react';
+import { Eye, EyeOff, Anchor, LogIn, UserPlus } from 'lucide-react';
 import { FormField, inputBaseClass, inputErrorClass } from '../components/ui/FormField';
 import { useApp } from '../context/AppContext';
 import { apiClient } from '../services/apiClient';
@@ -60,8 +60,8 @@ export const LoginPage: React.FC = () => {
       setApiError(result.error || (isRegistering ? 'Account registration failed.' : 'Authentication failed.'));
       addToast({
         type: 'error',
-        title: isRegistering ? 'Account could not be created' : 'Sign-in request could not complete',
-        message: result.error || 'Backend authentication endpoint unavailable.',
+        title: isRegistering ? 'Account could not be created' : 'Unable to sign in',
+        message: result.error || 'Unable to sign in. Please try again.',
       });
       return;
     }
@@ -71,26 +71,26 @@ export const LoginPage: React.FC = () => {
     addToast({
       type: 'success',
       title: isRegistering ? 'Account created' : 'Signed in',
-      message: `${isRegistering ? 'Registered' : 'Authenticated'} as ${result.data.user.fullName || result.data.user.username}.`,
+      message: `${isRegistering ? 'Registered' : 'Signed in'} as ${result.data.user.fullName || result.data.user.username}.`,
     });
     navigate('dashboard');
   };
 
   return (
-    <div className="max-w-md mx-auto py-8">
+    <div className="w-full max-w-md mx-auto py-8">
       <div className={`${UI_CARD} p-6 sm:p-8`}>
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-10 h-10 rounded-lg bg-[#102A43] flex items-center justify-center shrink-0">
-            <Lock className="w-5 h-5 text-[#F4F7FA]" aria-hidden="true" />
+          <div className="w-10 h-10 rounded-lg bg-[#10685F] flex items-center justify-center shrink-0">
+            <Anchor className="w-5 h-5 text-[#F4F7FA]" aria-hidden="true" />
           </div>
           <div>
             <h1 className="text-[28px] font-bold text-[var(--text-primary)] leading-tight">
-              {isRegistering ? 'Create Your Fleet Account' : 'Fleet Portal Sign In'}
+              {isRegistering ? 'Create Your Fleet Account' : 'Green Fleet'}
             </h1>
             <p className="text-[13px] text-[var(--text-secondary)] mt-0.5">
               {isRegistering
                 ? 'Register as a fleet operator to get started'
-                : 'Authenticate with your Django fleet operator account'}
+                : 'Sign in to manage your fleet and plan voyages.'}
             </p>
           </div>
         </div>
@@ -228,16 +228,7 @@ export const LoginPage: React.FC = () => {
           </button>
         </p>
 
-        <div className="mt-6 pt-5 border-t border-[var(--border-color)] flex items-center justify-between text-[13px] text-[var(--text-secondary)]">
-          <span>Backend API: {apiClient.isConfigured() ? 'Configured' : 'Not configured'}</span>
-          <button
-            type="button"
-            onClick={() => navigate('settings')}
-            className="font-semibold text-[#176B87] dark:text-[#18A999] hover:underline"
-          >
-            API Settings
-          </button>
-        </div>
+
       </div>
     </div>
   );

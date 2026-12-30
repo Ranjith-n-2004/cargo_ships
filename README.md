@@ -35,9 +35,11 @@ Open the Vite URL, register a local account, then sign in. You can also configur
 
 ## Teacher demonstration workflow
 
+Follow the [mini-project demo guide](docs/MINI_PROJECT_DEMO.md) for sample inputs, expected totals and model evaluation results.
+
 1. Open Dashboard and the vessel/cargo/voyage pages. These read the development database; empty pages remain empty until you enter records.
 2. Open Route Planning. The live planner stays disabled. Review the saved Port Everglades–Nassau AIS research evaluation, marked provisional; its port access has land intersections and navigable port-to-port distance is not established.
-3. Open Fuel Prediction. Review the 28 required feature statuses. Operational prediction is unavailable and its POST API remains HTTP 503.
+3. Open Fuel Prediction. Run fuel evaluation on the saved chronological test set and use Voyage estimate for a separate constant-rate scenario. Review the 28 required feature statuses. Operational prediction is unavailable and its POST API remains HTTP 503.
 4. Open **Research Demo (Simulated)**. Choose QIEA, MO-QPSO, NSGA-II, GA or PSO, then run the Phase 9 benchmark. The results use the repository's six synthetic voyages and five synthetic vessels, and are marked `SIMULATED` throughout.
 5. Inspect the simulated Pareto scatter, four objective values, vessel assignments and notebook/dataset/configuration provenance. These are research demonstrations, not live fleet recommendations.
 6. Open Benchmarking to inspect saved Phase 9 measurements. Missing runtime or convergence values are shown as unrecorded.

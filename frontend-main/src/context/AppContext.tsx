@@ -1,7 +1,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { apiClient } from '../services/apiClient';
 import { fleetApi } from '../services/fleetApi';
-import { AppPreferences, ModuleId, ToastMessage, UserProfile } from '../types/fleet';
+import { VoyageEstimateSnapshot, FleetPriority, Scenario, AppPreferences, ModuleId, ToastMessage, UserProfile } from '../types/fleet';
 
 const PREFS_STORAGE_KEY = 'gfms_ui_preferences';
 
@@ -38,6 +38,16 @@ export interface NavigationIntent {
 }
 
 interface AppContextValue {
+  inspectedPlan: number | null;
+  setInspectedPlan: (index: number | null) => void;
+  voyageEstimate: VoyageEstimateSnapshot | null;
+  setVoyageEstimate: (estimate: VoyageEstimateSnapshot | null) => void;
+  accountingSource: 'fleet' | 'voyage';
+  setAccountingSource: (source: 'fleet' | 'voyage') => void;
+  fleetSnapshot: Scenario | null;
+  setFleetSnapshot: (scenario: Scenario | null) => void;
+  fleetPriority: FleetPriority;
+  setFleetPriority: (priority: FleetPriority) => void;
   activeModule: ModuleId;
   navigate: (module: ModuleId, intent?: NavigationIntent) => void;
   navigationIntent: NavigationIntent | null;
@@ -62,6 +72,11 @@ export const AppProvider: React.FC<{
   children: React.ReactNode;
   initialModule?: ModuleId;
 }> = ({ children, initialModule = 'dashboard' }) => {
+  const [inspectedPlan, setInspectedPlan] = useState<number | null>(null);
+  const [voyageEstimate, setVoyageEstimate] = useState<VoyageEstimateSnapshot | null>(null);
+  const [accountingSource, setAccountingSource] = useState<'fleet' | 'voyage'>('fleet');
+  const [fleetSnapshot, setFleetSnapshot] = useState<Scenario | null>(null);
+  const [fleetPriority, setFleetPriority] = useState<FleetPriority>('balanced');
   const [activeModule, setActiveModule] = useState<ModuleId>(initialModule);
   const [navigationIntent, setNavigationIntent] = useState<NavigationIntent | null>(null);
   const [user, setUser] = useState<UserProfile | null>(null);
@@ -125,7 +140,16 @@ export const AppProvider: React.FC<{
     setNavigationIntent(null);
   }, []);
 
+  useEffect(() => {
+    setInspectedPlan(null);
+    setVoyageEstimate(null);
+    setAccountingSource('fleet');
+    setFleetSnapshot(null);
+    setFleetPriority('balanced');
+  }, [user?.id, preferences.apiBaseUrl]);
+
   const signOut = useCallback(() => {
+    void fleetApi.logout();
     apiClient.setAuthToken(null);
     setUser(null);
     addToast({
@@ -157,6 +181,8 @@ export const AppProvider: React.FC<{
   return (
     <AppContext.Provider
       value={{
+        inspectedPlan, setInspectedPlan, voyageEstimate, setVoyageEstimate, accountingSource, setAccountingSource,
+        fleetSnapshot, setFleetSnapshot, fleetPriority, setFleetPriority,
         activeModule,
         navigate,
         navigationIntent,

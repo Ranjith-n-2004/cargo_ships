@@ -41,9 +41,9 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'weather', label: 'Weather Information', group: 'Analytics & Telemetry', icon: CloudSun },
   { id: 'ais', label: 'AIS Information', group: 'Analytics & Telemetry', icon: Radio },
   { id: 'optimization', label: 'Fleet Optimization', group: 'Optimization & Reports', icon: Cpu },
-  { id: 'research-demo', label: 'Research Demo (Simulated)', group: 'Optimization & Reports', icon: FlaskConical },
+  { id: 'research-demo', label: 'Research Demo (Simulated)', group: 'Research tools', icon: FlaskConical },
   { id: 'pareto', label: 'Pareto Comparison', group: 'Optimization & Reports', icon: GitCompare },
-  { id: 'benchmarking', label: 'Benchmarking', group: 'Optimization & Reports', icon: BarChart3 },
+  { id: 'benchmarking', label: 'Benchmarking', group: 'Research tools', icon: BarChart3 },
   { id: 'reports', label: 'Reports', group: 'Optimization & Reports', icon: FileText },
   { id: 'profile', label: 'User Profile', group: 'Account', icon: User },
   { id: 'settings', label: 'Settings', group: 'Account', icon: Settings },
@@ -55,11 +55,12 @@ const GROUPS = [
   'Fleet Operations',
   'Analytics & Telemetry',
   'Optimization & Reports',
+  'Research tools',
   'Account',
 ];
 
 export const Sidebar: React.FC = () => {
-  const { activeModule, navigate, mobileMenuOpen, setMobileMenuOpen } = useApp();
+  const { activeModule, navigate, user, mobileMenuOpen, setMobileMenuOpen } = useApp();
 
   const renderNavContent = (isMobileDrawer: boolean) => (
     <div className="flex flex-col h-full bg-[#102A43] text-[#F4F7FA] select-none">
@@ -90,12 +91,8 @@ export const Sidebar: React.FC = () => {
 
       <nav aria-label="Primary Sidebar Navigation" className="flex-1 overflow-y-auto px-3 py-4 space-y-5">
         {GROUPS.map((group) => {
-          const items = NAV_ITEMS.filter((item) => item.group === group);
-          return (
-            <div key={group}>
-              <p className="px-2.5 mb-1.5 text-[12px] font-medium text-[#A9BAC9]">
-                {group}
-              </p>
+          const items = NAV_ITEMS.filter((item) => item.group === group && !(user && item.id === 'login'));
+          const links = (
               <ul className="space-y-0.5">
                 {items.map((item) => {
                   const Icon = item.icon;
@@ -119,6 +116,19 @@ export const Sidebar: React.FC = () => {
                   );
                 })}
               </ul>
+          );
+          if (group === 'Research tools') {
+            return (
+              <details key={group} open={items.some(item => item.id === activeModule)}>
+                <summary className="cursor-pointer px-2.5 mb-1.5 text-[13px] text-[#DCE5EC]">{group}</summary>
+                {links}
+              </details>
+            );
+          }
+          return (
+            <div key={group}>
+              <p className="px-2.5 mb-1.5 text-[12px] font-medium text-[#A9BAC9]">{group}</p>
+              {links}
             </div>
           );
         })}

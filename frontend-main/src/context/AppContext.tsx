@@ -1,7 +1,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { apiClient } from '../services/apiClient';
 import { fleetApi } from '../services/fleetApi';
-import { VoyageEstimateSnapshot, FleetPriority, Scenario, AppPreferences, ModuleId, ToastMessage, UserProfile } from '../types/fleet';
+import { Voyage, VoyageEstimateSnapshot, FleetPriority, Scenario, AppPreferences, ModuleId, ToastMessage, UserProfile } from '../types/fleet';
 
 const PREFS_STORAGE_KEY = 'gfms_ui_preferences';
 
@@ -35,6 +35,7 @@ function loadPreferences(): AppPreferences {
 
 export interface NavigationIntent {
   openCreateModal?: boolean;
+  routeVoyage?: Voyage;
 }
 
 interface AppContextValue {

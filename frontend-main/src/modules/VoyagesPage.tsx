@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Eye, Pencil, Plus, RefreshCw, Trash2 } from 'lucide-react';
+import { Eye, Map, Pencil, Plus, RefreshCw, Trash2 } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
 import { ConfirmDialog } from '../components/ui/ConfirmDialog';
 import { DataTable, DataTableColumn } from '../components/ui/DataTable';
@@ -261,6 +261,15 @@ export const VoyagesPage: React.FC = () => {
       label: 'Actions',
       render: (v) => (
         <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
+          <button
+            type="button"
+            onClick={() => navigate('routes', { routeVoyage: v })}
+            aria-label={'Map voyage ' + v.voyageId}
+            title="Show sea route"
+            className="p-1.5 rounded text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)]"
+          >
+            <Map className="w-4 h-4" aria-hidden="true" />
+          </button>
           <button
             type="button"
             onClick={() => setDetailVoyage(v)}

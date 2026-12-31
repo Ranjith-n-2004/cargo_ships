@@ -30,3 +30,32 @@ class RouteReadinessTests(SimpleTestCase):
         self.assertEqual(selected['points'][0], [26.0985, -79.9385])
         self.assertAlmostEqual(selected['distanceNm'], 177.086255, places=5)
         self.assertTrue(all(p['landSamples'] > 0 for p in res.data['paths'] if p != selected))
+
+class SeaPreviewTests(SimpleTestCase):
+    def request(self, origin, destination):
+        from types import SimpleNamespace
+        from rest_framework.test import force_authenticate
+        from .preview import RoutePreview
+        request = APIRequestFactory().get('/api/routes/preview/', dict(origin=origin, destination=destination))
+        force_authenticate(request, user=SimpleNamespace(is_authenticated=True))
+        return RoutePreview.as_view()(request)
+
+    def test_examples_and_reverse(self):
+        for a, b, expected in [('49030', '7640', 8567), ('7640', '49030', 8567), ('49480', '59970', 3786)]:
+            result = self.request(a, b)
+            self.assertEqual(result.status_code, 200)
+            self.assertFalse(result.data['operationallyValidated'])
+            self.assertAlmostEqual(result.data['distanceNm'], expected, delta=5)
+            self.assertGreater(len(result.data['points']), 10)
+            self.assertTrue(all(gap < 50 for gap in result.data['gapsNm']))
+
+    def test_invalid_or_same_port(self):
+        for dest in ['49030', 'missing', '']:
+            self.assertEqual(self.request('49030', dest).status_code, 400)
+
+    def test_date_line(self):
+        from .preview import directory
+        d = directory()
+        start, end = [next(p['id'] for p in d.values() if p['name'] == name) for name in ('Shanghai', 'Los Angeles')]
+        points = self.request(start, end).data['points']
+        self.assertTrue(all(abs(a[1] - b[1]) < 180 for a, b in zip(points, points[1:])))

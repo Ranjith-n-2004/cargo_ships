@@ -82,6 +82,7 @@ describe('Forms, Validation, and Modal Dialog Behavior', () => {
     render(<AppShell initialModule="routes" />);
 
     expect(screen.getByText(/not been validated for navigation/i)).toBeInTheDocument();
+    await user.click(screen.getByText(/Research example/i));
     expect(screen.getByRole('heading', { name: /Saved AIS route evaluation/i })).toBeInTheDocument();
 
     const fuelNav = screen.getByRole('button', { name: /Fuel Prediction/i });

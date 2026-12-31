@@ -9,6 +9,9 @@ from django.urls import path
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 from rest_framework.views import APIView
+from .preview import PortDirectory, RoutePreview
+
+
 class RouteUnavailable(APIView):
     authentication_classes=()
     permission_classes=(AllowAny,)
@@ -73,4 +76,9 @@ class ResearchRouteSummary(APIView):
         })
 
 
-urlpatterns=[path('plan/',RouteUnavailable.as_view()),path('research-summary/',ResearchRouteSummary.as_view())]
+urlpatterns = [
+    path('ports/', PortDirectory.as_view()),
+    path('preview/', RoutePreview.as_view()),
+    path('plan/', RouteUnavailable.as_view()),
+    path('research-summary/', ResearchRouteSummary.as_view()),
+]

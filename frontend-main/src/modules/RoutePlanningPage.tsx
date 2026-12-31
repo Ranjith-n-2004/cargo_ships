@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { SeaRoutePreview } from './SeaRoutePreview';
 import { ResearchPathMap } from './ResearchPathMap';
 import { RefreshCw } from 'lucide-react';
 import { PageHeader } from '../components/layout/PageHeader';
@@ -10,7 +11,8 @@ import { UI_BUTTON_OUTLINE, UI_CARD } from '../theme/tokens';
 import { ResearchRouteSummary } from '../types/fleet';
 
 export const RoutePlanningPage: React.FC = () => {
-  const { navigate, user } = useApp();
+  const { user } = useApp();
+  const [study, setStudy] = useState(false);
   const [loading, setLoading] = useState(true);
   const [result, setResult] = useState<ApiResult<ResearchRouteSummary> | null>(null);
 
@@ -24,9 +26,12 @@ export const RoutePlanningPage: React.FC = () => {
   const data = result?.ok && result.data && !Array.isArray(result.data) && result.data.routeId ? result.data : null;
 
   return <div className="space-y-6">
-    <PageHeader title="Maritime Route Planning" description="Explore saved research paths and travel times. The paths have not been validated for navigation." actions={<button type="button" onClick={() => void loadSummary()} className={UI_BUTTON_OUTLINE}><RefreshCw className="h-4 w-4" aria-hidden="true" />Refresh</button>} />
-
-    {data?.paths?.length ? <ResearchPathMap data={data} signedIn={Boolean(user)} /> : null}
+    <PageHeader title="Maritime Route Planning" description="Choose two ports or open a saved voyage to estimate sailing distance and time." />
+    <SeaRoutePreview />
+    <details onToggle={e => setStudy(e.currentTarget.open)} className="space-y-4">
+      <summary className="cursor-pointer font-semibold">Research example / Port Everglades to Nassau</summary>
+      <button type="button" onClick={() => void loadSummary()} className={UI_BUTTON_OUTLINE}><RefreshCw className="h-4 w-4" aria-hidden="true" />Refresh example</button>
+        {study && data?.paths?.length ? <ResearchPathMap data={data} signedIn={Boolean(user)} /> : null}
 
     <section className={`${UI_CARD} space-y-4 p-5`}>
       <div>
@@ -43,5 +48,6 @@ export const RoutePlanningPage: React.FC = () => {
         <p className="rounded bg-[var(--bg-elevated)] p-3 text-sm">{data.limitation}</p>
       </> : <StateView compact state={loading ? 'loading' : result && !result.ok ? 'error' : 'empty'} emptyTitle="No route alternatives loaded" emptyDescription={result?.error || 'The saved provisional route research summary is unavailable.'} errorMessage={result?.error} onRetry={() => void loadSummary()} />}
     </section>
+    </details>
   </div>;
 };
